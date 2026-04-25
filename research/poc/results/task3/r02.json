@@ -1,0 +1,163 @@
+{
+  "recipe_id": "r02",
+  "recipe_label": "Blog-style rambling \u2014 Chicken Tikka Masala",
+  "task": "task3",
+  "substitution_applied": "full-fat coconut milk",
+  "raw_response": "{\n  \"substitution_notes\": \"Heavy cream was replaced with full-fat coconut milk to maintain the dish's richness and creamy texture. This substitution is excellent for complementing the Indian spices, though it will introduce a subtle tropical flavor note.\",\n  \"id\": \"\",\n  \"title\": \"Tikka Masala Chicken\",\n  \"cuisine\": \"Indian\",\n  \"difficulty_score\": 3,\n  \"techniques\": [\n    \"marinate\",\n    \"saut\u00e9\",\n    \"caramelize\",\n    \"simmer\",\n    \"broil\"\n  ],\n  \"ingredients\": [\n    {\n      \"id\": \"boneless-skinless-chicken-breast\",\n      \"name\": \"boneless skinless chicken breasts\",\n      \"quantity\": 1.5,\n      \"unit\": \"pounds\"\n    },\n    {\n      \"id\": \"plain-yogurt\",\n      \"name\": \"plain yogurt\",\n      \"quantity\": 1,\n      \"unit\": \"cup\"\n    },\n    {\n      \"id\": \"lemon-juice\",\n      \"name\": \"lemon juice\",\n      \"quantity\": 1,\n      \"unit\": \"tbsp\"\n    },\n    {\n      \"id\": \"cumin\",\n      \"name\": \"cumin\",\n      \"quantity\": 2,\n      \"unit\": \"teaspoons\"\n    },\n    {\n      \"id\": \"paprika\",\n      \"name\": \"paprika\",\n      \"quantity\": 2,\n      \"unit\": \"teaspoons\"\n    },\n    {\n      \"id\": \"turmeric\",\n      \"name\": \"turmeric\",\n      \"quantity\": 1,\n      \"unit\": \"teaspoon\"\n    },\n    {\n      \"id\": \"garam-masala\",\n      \"name\": \"garam masala\",\n      \"quantity\": 1,\n      \"unit\": \"teaspoon\"\n    },\n    {\n      \"id\": \"salt\",\n      \"name\": \"salt\",\n      \"quantity\": 1,\n      \"unit\": \"teaspoon\"\n    },\n    {\n      \"id\": \"cayenne-pepper\",\n      \"name\": \"cayenne pepper\",\n      \"quantity\": 0.5,\n      \"unit\": \"teaspoon\"\n    },\n    {\n      \"id\": \"neutral-oil\",\n      \"name\": \"neutral oil\",\n      \"quantity\": 2,\n      \"unit\": \"tbsp\"\n    },\n    {\n      \"id\": \"onion\",\n      \"name\": \"diced onion\",\n      \"quantity\": 1,\n      \"unit\": null\n    },\n    {\n      \"id\": \"garlic-clove\",\n      \"name\": \"minced garlic cloves\",\n      \"quantity\": 4,\n      \"unit\": \"cloves\"\n    },\n    {\n      \"id\": \"ginger\",\n      \"name\": \"fresh grated ginger\",\n      \"quantity\": 1,\n      \"unit\": \"tbsp\"\n    },\n    {\n      \"id\": \"tomato-paste\",\n      \"name\": \"tomato paste\",\n      \"quantity\": 6,\n      \"unit\": \"oz\"\n    },\n    {\n      \"id\": \"coriander\",\n      \"name\": \"coriander\",\n      \"quantity\": 1,\n      \"unit\": \"teaspoon\"\n    },\n    {\n      \"id\": \"crushed-tomatoes\",\n      \"name\": \"crushed tomatoes\",\n      \"quantity\": 14,\n      \"unit\": \"oz\"\n    },\n    {\n      \"id\": \"full-fat-coconut-milk\",\n      \"name\": \"full-fat coconut milk\",\n      \"quantity\": 1,\n      \"unit\": \"cup\"\n    },\n    {\n      \"id\": \"basmati-rice\",\n      \"name\": \"basmati rice\",\n      \"quantity\": null,\n      \"unit\": null\n    },\n    {\n      \"id\": \"naan\",\n      \"name\": \"naan\",\n      \"quantity\": null,\n      \"unit\": null\n    }\n  ],\n  \"steps\": [\n    \"Cut boneless skinless chicken breasts into roughly 1-inch chunks.\",\n    \"For the marinade, mix together plain yogurt, lemon juice, cumin, paprika, turmeric, garam masala, salt, and cayenne pepper. Coat the chicken and let it sit for at least 30 minutes (overnight is better).\",\n    \"Heat neutral oil in a big pan or dutch oven. Add a diced onion and cook until really soft and golden (10-12 minutes).\",\n    \"Add 4 minced garlic cloves and about a tablespoon of fresh grated ginger. Cook for another minute.\",\n    \"Add a 6oz can of tomato paste and cook for 2-3 minutes, stirring frequently, until caramelized.\",\n    \"Add a teaspoon each of cumin, paprika, garam masala, and coriander, plus half a teaspoon of turmeric. Stir to combine.\",\n    \"Pour in a 14oz can of crushed tomatoes and 1 cup of full-fat coconut milk. Let it simmer for 10-15 minutes.\",\n    \"Meanwhile, broil the marinated chicken on a foil-lined baking sheet for about 12-15 minutes until it gets some char.\",\n    \"Add the chicken to the sauce and simmer together for another 5 minutes.\",\n    \"Serve over basmati rice with naan.\"\n  ],\n  \"equipment\": [\n    \"big pan\",\n    \"dutch oven\",\n    \"baking sheet\"\n  ],\n  \"dietary_tags\": [\n    \"vegetarian\",\n    \"gluten-free\",\n    \"nut-free\"\n  ],\n  \"total_time_minutes\": 150\n}",
+  "parsed": {
+    "substitution_notes": "Heavy cream was replaced with full-fat coconut milk to maintain the dish's richness and creamy texture. This substitution is excellent for complementing the Indian spices, though it will introduce a subtle tropical flavor note.",
+    "id": "",
+    "title": "Tikka Masala Chicken",
+    "cuisine": "Indian",
+    "difficulty_score": 3,
+    "techniques": [
+      "marinate",
+      "saut\u00e9",
+      "caramelize",
+      "simmer",
+      "broil"
+    ],
+    "ingredients": [
+      {
+        "id": "boneless-skinless-chicken-breast",
+        "name": "boneless skinless chicken breasts",
+        "quantity": 1.5,
+        "unit": "pounds"
+      },
+      {
+        "id": "plain-yogurt",
+        "name": "plain yogurt",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      {
+        "id": "lemon-juice",
+        "name": "lemon juice",
+        "quantity": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "cumin",
+        "name": "cumin",
+        "quantity": 2,
+        "unit": "teaspoons"
+      },
+      {
+        "id": "paprika",
+        "name": "paprika",
+        "quantity": 2,
+        "unit": "teaspoons"
+      },
+      {
+        "id": "turmeric",
+        "name": "turmeric",
+        "quantity": 1,
+        "unit": "teaspoon"
+      },
+      {
+        "id": "garam-masala",
+        "name": "garam masala",
+        "quantity": 1,
+        "unit": "teaspoon"
+      },
+      {
+        "id": "salt",
+        "name": "salt",
+        "quantity": 1,
+        "unit": "teaspoon"
+      },
+      {
+        "id": "cayenne-pepper",
+        "name": "cayenne pepper",
+        "quantity": 0.5,
+        "unit": "teaspoon"
+      },
+      {
+        "id": "neutral-oil",
+        "name": "neutral oil",
+        "quantity": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "onion",
+        "name": "diced onion",
+        "quantity": 1,
+        "unit": null
+      },
+      {
+        "id": "garlic-clove",
+        "name": "minced garlic cloves",
+        "quantity": 4,
+        "unit": "cloves"
+      },
+      {
+        "id": "ginger",
+        "name": "fresh grated ginger",
+        "quantity": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "tomato-paste",
+        "name": "tomato paste",
+        "quantity": 6,
+        "unit": "oz"
+      },
+      {
+        "id": "coriander",
+        "name": "coriander",
+        "quantity": 1,
+        "unit": "teaspoon"
+      },
+      {
+        "id": "crushed-tomatoes",
+        "name": "crushed tomatoes",
+        "quantity": 14,
+        "unit": "oz"
+      },
+      {
+        "id": "full-fat-coconut-milk",
+        "name": "full-fat coconut milk",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      {
+        "id": "basmati-rice",
+        "name": "basmati rice",
+        "quantity": null,
+        "unit": null
+      },
+      {
+        "id": "naan",
+        "name": "naan",
+        "quantity": null,
+        "unit": null
+      }
+    ],
+    "steps": [
+      "Cut boneless skinless chicken breasts into roughly 1-inch chunks.",
+      "For the marinade, mix together plain yogurt, lemon juice, cumin, paprika, turmeric, garam masala, salt, and cayenne pepper. Coat the chicken and let it sit for at least 30 minutes (overnight is better).",
+      "Heat neutral oil in a big pan or dutch oven. Add a diced onion and cook until really soft and golden (10-12 minutes).",
+      "Add 4 minced garlic cloves and about a tablespoon of fresh grated ginger. Cook for another minute.",
+      "Add a 6oz can of tomato paste and cook for 2-3 minutes, stirring frequently, until caramelized.",
+      "Add a teaspoon each of cumin, paprika, garam masala, and coriander, plus half a teaspoon of turmeric. Stir to combine.",
+      "Pour in a 14oz can of crushed tomatoes and 1 cup of full-fat coconut milk. Let it simmer for 10-15 minutes.",
+      "Meanwhile, broil the marinated chicken on a foil-lined baking sheet for about 12-15 minutes until it gets some char.",
+      "Add the chicken to the sauce and simmer together for another 5 minutes.",
+      "Serve over basmati rice with naan."
+    ],
+    "equipment": [
+      "big pan",
+      "dutch oven",
+      "baking sheet"
+    ],
+    "dietary_tags": [
+      "vegetarian",
+      "gluten-free",
+      "nut-free"
+    ],
+    "total_time_minutes": 150
+  },
+  "parse_error": null,
+  "elapsed_sec": 46.45,
+  "eval_count": 1316
+}

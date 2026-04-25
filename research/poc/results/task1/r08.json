@@ -1,0 +1,85 @@
+{
+  "recipe_id": "r08",
+  "recipe_label": "Equipment-heavy \u2014 Sous Vide Steak",
+  "task": "task1",
+  "raw_response": "{\n  \"id\": \"\",\n  \"title\": \"Sous Vide Ribeye Steak\",\n  \"cuisine\": \"American\",\n  \"difficulty_score\": 3,\n  \"techniques\": [\"marinate\", \"sear\", \"baste\"],\n  \"ingredients\": [\n    {\"id\": \"ribeye-steak\", \"name\": \"ribeye steaks\", \"quantity\": 2, \"unit\": \"whole\"},\n    {\"id\": \"kosher-salt\", \"name\": \"kosher salt\", \"quantity\": 2, \"unit\": \"tsp\"},\n    {\"id\": \"black-pepper\", \"name\": \"black pepper\", \"quantity\": 1, \"unit\": \"tsp\"},\n    {\"id\": \"fresh-thyme\", \"name\": \"fresh thyme\", \"quantity\": 2, \"unit\": \"sprigs\"},\n    {\"id\": \"garlic-clove\", \"name\": \"garlic\", \"quantity\": 2, \"unit\": \"cloves\"},\n    {\"id\": \"unsalted-butter\", \"name\": \"unsalted butter\", \"quantity\": 2, \"unit\": \"tbsp\"},\n    {\"id\": \"neutral-oil\", \"name\": \"neutral oil\", \"quantity\": 1, \"unit\": \"tbsp\"}\n  ],\n  \"steps\": [\n    \"Season steaks generously with salt and pepper on both sides at least 45 minutes before cooking (or up to overnight in the fridge uncovered).\",\n    \"Set sous vide circulator to 130\u00b0F (54\u00b0C) for medium-rare. Preheat your water bath.\",\n    \"Place each steak in a vacuum seal bag with a sprig of thyme and a clove of garlic. Vacuum seal.\",\n    \"Submerge bags in water bath. Cook 1 to 4 hours (1 hour minimum for 1.5-inch steaks).\",\n    \"Remove steaks from bags and pat completely dry with paper towels. Moisture is the enemy of a good sear.\",\n    \"Heat a cast iron skillet over the highest heat possible until smoking. Add neutral oil.\",\n    \"Sear steaks 45-60 seconds per side until a deep brown crust forms. Add butter, thyme, and garlic during the last 30 seconds; baste continuously.\",\n    \"Rest 5 minutes before serving.\"\n  ],\n  \"equipment\": [\"sous vide circulator\", \"vacuum sealer\", \"cast iron skillet\", \"paper towels\"],\n  \"dietary_tags\": [\"gluten-free\", \"nut-free\"],\n  \"total_time_minutes\": 300\n}",
+  "parsed": {
+    "id": "",
+    "title": "Sous Vide Ribeye Steak",
+    "cuisine": "American",
+    "difficulty_score": 3,
+    "techniques": [
+      "marinate",
+      "sear",
+      "baste"
+    ],
+    "ingredients": [
+      {
+        "id": "ribeye-steak",
+        "name": "ribeye steaks",
+        "quantity": 2,
+        "unit": "whole"
+      },
+      {
+        "id": "kosher-salt",
+        "name": "kosher salt",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "id": "black-pepper",
+        "name": "black pepper",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "fresh-thyme",
+        "name": "fresh thyme",
+        "quantity": 2,
+        "unit": "sprigs"
+      },
+      {
+        "id": "garlic-clove",
+        "name": "garlic",
+        "quantity": 2,
+        "unit": "cloves"
+      },
+      {
+        "id": "unsalted-butter",
+        "name": "unsalted butter",
+        "quantity": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "neutral-oil",
+        "name": "neutral oil",
+        "quantity": 1,
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      "Season steaks generously with salt and pepper on both sides at least 45 minutes before cooking (or up to overnight in the fridge uncovered).",
+      "Set sous vide circulator to 130\u00b0F (54\u00b0C) for medium-rare. Preheat your water bath.",
+      "Place each steak in a vacuum seal bag with a sprig of thyme and a clove of garlic. Vacuum seal.",
+      "Submerge bags in water bath. Cook 1 to 4 hours (1 hour minimum for 1.5-inch steaks).",
+      "Remove steaks from bags and pat completely dry with paper towels. Moisture is the enemy of a good sear.",
+      "Heat a cast iron skillet over the highest heat possible until smoking. Add neutral oil.",
+      "Sear steaks 45-60 seconds per side until a deep brown crust forms. Add butter, thyme, and garlic during the last 30 seconds; baste continuously.",
+      "Rest 5 minutes before serving."
+    ],
+    "equipment": [
+      "sous vide circulator",
+      "vacuum sealer",
+      "cast iron skillet",
+      "paper towels"
+    ],
+    "dietary_tags": [
+      "gluten-free",
+      "nut-free"
+    ],
+    "total_time_minutes": 300
+  },
+  "parse_error": null,
+  "elapsed_sec": 30.8,
+  "eval_count": 559
+}

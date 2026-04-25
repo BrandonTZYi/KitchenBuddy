@@ -1,0 +1,33 @@
+{
+  "recipe_id": "r10",
+  "recipe_label": "Multi-technique / intermediate \u2014 Shakshuka",
+  "task": "task2",
+  "missing_ingredient": "feta cheese",
+  "raw_response": "{\n  \"missing_ingredient\": \"feta cheese\",\n  \"substitutions\": [\n    {\n      \"substitute\": \"goat cheese or halloumi cheese\",\n      \"quantity_adjustment\": \"use same amount (100g)\",\n      \"impact\": \"These cheeses are salty and creamy, providing a similar tangy, slightly firmer texture to feta. Halloumi will hold its shape better when baked.\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"substitute\": \"cream cheese or ricotta cheese\",\n      \"quantity_adjustment\": \"use same amount (100g)\",\n      \"impact\": \"This will make the topping creamier and less salty, giving the dish a softer, more custardy finish. It will lose some of the characteristic Mediterranean tang.\",\n      \"confidence\": \"medium\"\n    },\n    {\n      \"substitute\": \"crumbled goat cheese mixed with a pinch of nutritional yeast\",\n      \"quantity_adjustment\": \"use same amount (100g)\",\n      \"impact\": \"Nutritional yeast adds a cheesy, umami depth, helping to mimic the savory depth of feta while keeping the flavor profile intact.\",\n      \"confidence\": \"medium\"\n    }\n  ]\n}",
+  "parsed": {
+    "missing_ingredient": "feta cheese",
+    "substitutions": [
+      {
+        "substitute": "goat cheese or halloumi cheese",
+        "quantity_adjustment": "use same amount (100g)",
+        "impact": "These cheeses are salty and creamy, providing a similar tangy, slightly firmer texture to feta. Halloumi will hold its shape better when baked.",
+        "confidence": "high"
+      },
+      {
+        "substitute": "cream cheese or ricotta cheese",
+        "quantity_adjustment": "use same amount (100g)",
+        "impact": "This will make the topping creamier and less salty, giving the dish a softer, more custardy finish. It will lose some of the characteristic Mediterranean tang.",
+        "confidence": "medium"
+      },
+      {
+        "substitute": "crumbled goat cheese mixed with a pinch of nutritional yeast",
+        "quantity_adjustment": "use same amount (100g)",
+        "impact": "Nutritional yeast adds a cheesy, umami depth, helping to mimic the savory depth of feta while keeping the flavor profile intact.",
+        "confidence": "medium"
+      }
+    ]
+  },
+  "parse_error": null,
+  "elapsed_sec": 15.56,
+  "eval_count": 272
+}

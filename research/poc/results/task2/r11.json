@@ -1,0 +1,33 @@
+{
+  "recipe_id": "r11",
+  "recipe_label": "Asian / stir-fry technique \u2014 Kung Pao Chicken",
+  "task": "task2",
+  "missing_ingredient": "Shaoxing wine",
+  "raw_response": "{\n  \"missing_ingredient\": \"Shaoxing wine\",\n  \"substitutions\": [\n    {\n      \"substitute\": \"dry sherry or dry cooking wine (e.g., dry vermouth)\",\n      \"quantity_adjustment\": \"use same amount (1 tbsp)\",\n      \"impact\": \"This is the closest flavor profile. It adds depth and complexity without overpowering the dish.\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"substitute\": \"dry rice wine vinegar or mirin (if you prefer a sweeter note)\",\n      \"quantity_adjustment\": \"use same amount (1 tbsp)\",\n      \"impact\": \"It will slightly change the aromatic profile, making the marinade taste less savory and more floral. Use sparingly.\",\n      \"confidence\": \"medium\"\n    },\n    {\n      \"substitute\": \"chicken broth or soy sauce mixed with a dash of sesame oil\",\n      \"quantity_adjustment\": \"use same amount (1 tbsp)\",\n      \"impact\": \"This is a functional substitute that provides liquid and umami, though it lacks the distinct, complex aroma of Shaoxing wine.\",\n      \"confidence\": \"medium\"\n    }\n  ]\n}",
+  "parsed": {
+    "missing_ingredient": "Shaoxing wine",
+    "substitutions": [
+      {
+        "substitute": "dry sherry or dry cooking wine (e.g., dry vermouth)",
+        "quantity_adjustment": "use same amount (1 tbsp)",
+        "impact": "This is the closest flavor profile. It adds depth and complexity without overpowering the dish.",
+        "confidence": "high"
+      },
+      {
+        "substitute": "dry rice wine vinegar or mirin (if you prefer a sweeter note)",
+        "quantity_adjustment": "use same amount (1 tbsp)",
+        "impact": "It will slightly change the aromatic profile, making the marinade taste less savory and more floral. Use sparingly.",
+        "confidence": "medium"
+      },
+      {
+        "substitute": "chicken broth or soy sauce mixed with a dash of sesame oil",
+        "quantity_adjustment": "use same amount (1 tbsp)",
+        "impact": "This is a functional substitute that provides liquid and umami, though it lacks the distinct, complex aroma of Shaoxing wine.",
+        "confidence": "medium"
+      }
+    ]
+  },
+  "parse_error": null,
+  "elapsed_sec": 15.87,
+  "eval_count": 259
+}

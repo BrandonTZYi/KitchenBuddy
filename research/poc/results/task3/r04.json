@@ -1,0 +1,148 @@
+{
+  "recipe_id": "r04",
+  "recipe_label": "Multi-component / advanced \u2014 Beef Bourguignon",
+  "task": "task3",
+  "substitution_applied": "any dry red wine (Merlot, Cabernet, C\u00f4tes du Rh\u00f4ne)",
+  "raw_response": "{\n  \"substitution_notes\": \"The Burgundy wine was substituted with any dry red wine (Merlot, Cabernet, C\u00f4tes du Rh\u00f4ne). Since the substitution is minimal and the quantity remains the same (1 bottle/750ml), no changes were required to the cooking steps, quantities, or techniques.\",\n  \"id\": \"\",\n  \"title\": \"Beef Bourguignon\",\n  \"cuisine\": \"French\",\n  \"difficulty_score\": 3,\n  \"techniques\": [\n    \"marinate\",\n    \"braise\",\n    \"caramelize\",\n    \"saut\\u00e9\",\n    \"reduce\"\n  ],\n  \"ingredients\": [\n    {\n      \"id\": \"beef-chuck\",\n      \"name\": \"beef chuck\",\n      \"quantity\": 2,\n      \"unit\": \"lbs\"\n    },\n    {\n      \"id\": \"dry-red-wine\",\n      \"name\": \"dry red wine (Merlot, Cabernet, C\u00f4tes du Rh\u00f4ne)\",\n      \"quantity\": 1,\n      \"unit\": \"bottle\"\n    },\n    {\n      \"id\": \"thick-cut-bacon\",\n      \"name\": \"thick-cut bacon\",\n      \"quantity\": 4,\n      \"unit\": \"strips\"\n    },\n    {\n      \"id\": \"large-onion\",\n      \"name\": \"large onion\",\n      \"quantity\": 1,\n      \"unit\": null\n    },\n    {\n      \"id\": \"carrot\",\n      \"name\": \"carrots\",\n      \"quantity\": 2,\n      \"unit\": null\n    },\n    {\n      \"id\": \"garlic-clove\",\n      \"name\": \"garlic\",\n      \"quantity\": 4,\n      \"unit\": \"cloves\"\n    },\n    {\n      \"id\": \"tomato-paste\",\n      \"name\": \"tomato paste\",\n      \"quantity\": 2,\n      \"unit\": \"tbsp\"\n    },\n    {\n      \"id\": \"all-purpose-flour\",\n      \"name\": \"all-purpose flour\",\n      \"quantity\": 2,\n      \"unit\": \"tbsp\"\n    },\n    {\n      \"id\": \"beef-stock\",\n      \"name\": \"beef stock\",\n      \"quantity\": 2,\n      \"unit\": \"cups\"\n    },\n    {\n      \"id\": \"bouquet-garni\",\n      \"name\": \"bouquet garni\",\n      \"quantity\": 1,\n      \"unit\": null\n    },\n    {\n      \"id\": \"salt\",\n      \"name\": \"salt\",\n      \"quantity\": null,\n      \"unit\": null\n    },\n    {\n      \"id\": \"black-pepper\",\n      \"name\": \"black pepper\",\n      \"quantity\": null,\n      \"unit\": null\n    },\n    {\n      \"id\": \"pearl-onion\",\n      \"name\": \"pearl onions\",\n      \"quantity\": 1,\n      \"unit\": \"cup\"\n    },\n    {\n      \"id\": \"unsalted-butter\",\n      \"name\": \"butter\",\n      \"quantity\": 1,\n      \"unit\": \"tbsp\"\n    },\n    {\n      \"id\": \"sugar\",\n      \"name\": \"sugar\",\n      \"quantity\": 1,\n      \"unit\": \"tsp\"\n    },\n    {\n      \"id\": \"cremini-mushroom\",\n      \"name\": \"cremini mushrooms\",\n      \"quantity\": 8,\n      \"unit\": \"oz\"\n    },\n    {\n      \"id\": \"olive-oil\",\n      \"name\": \"olive oil\",\n      \"quantity\": 1,\n      \"unit\": \"tbsp\"\n    }\n  ],\n  \"steps\": [\n    \"Marinate beef in the wine overnight with the onion, carrots, garlic, and bouquet garni. Remove beef and pat dry. Reserve marinade.\",\n    \"In a large Dutch oven over medium-high heat, cook lardons until crispy. Remove. In the rendered fat, brown the beef in batches \\u2014 do not crowd the pan. Remove.\",\n    \"Add marinated vegetables to the pot; cook 5 minutes. Add tomato paste; cook 2 minutes. Add flour; stir to coat. Pour in reserved marinade and beef stock. Bring to a simmer.\",\n    \"Return beef and lardons to the pot. Cover and braise in a 325\\u00b0F oven for 2.5-3 hours until beef is fork-tender.\",\n    \"Pearl onions: while braise cooks, caramelize pearl onions in butter with sugar and salt until golden.\",\n    \"Mushrooms: saut\\u00e9 mushrooms in butter and oil over high heat until browned.\",\n    \"Remove beef from braise. Strain and reduce sauce on the stovetop until slightly thickened. Return beef, add pearl onions and mushrooms. Adjust seasoning.\",\n    \"Serve with crusty bread or mashed potatoes.\"\n  ],\n  \"equipment\": [\n    \"Dutch oven\",\n    \"large skillet\",\n    \"oven\"\n  ],\n  \"dietary_tags\": [\n    \"gluten-free\",\n    \"nut-free\"\n  ],\n  \"total_time_minutes\": 240\n}",
+  "parsed": {
+    "substitution_notes": "The Burgundy wine was substituted with any dry red wine (Merlot, Cabernet, C\u00f4tes du Rh\u00f4ne). Since the substitution is minimal and the quantity remains the same (1 bottle/750ml), no changes were required to the cooking steps, quantities, or techniques.",
+    "id": "",
+    "title": "Beef Bourguignon",
+    "cuisine": "French",
+    "difficulty_score": 3,
+    "techniques": [
+      "marinate",
+      "braise",
+      "caramelize",
+      "saut\u00e9",
+      "reduce"
+    ],
+    "ingredients": [
+      {
+        "id": "beef-chuck",
+        "name": "beef chuck",
+        "quantity": 2,
+        "unit": "lbs"
+      },
+      {
+        "id": "dry-red-wine",
+        "name": "dry red wine (Merlot, Cabernet, C\u00f4tes du Rh\u00f4ne)",
+        "quantity": 1,
+        "unit": "bottle"
+      },
+      {
+        "id": "thick-cut-bacon",
+        "name": "thick-cut bacon",
+        "quantity": 4,
+        "unit": "strips"
+      },
+      {
+        "id": "large-onion",
+        "name": "large onion",
+        "quantity": 1,
+        "unit": null
+      },
+      {
+        "id": "carrot",
+        "name": "carrots",
+        "quantity": 2,
+        "unit": null
+      },
+      {
+        "id": "garlic-clove",
+        "name": "garlic",
+        "quantity": 4,
+        "unit": "cloves"
+      },
+      {
+        "id": "tomato-paste",
+        "name": "tomato paste",
+        "quantity": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "all-purpose-flour",
+        "name": "all-purpose flour",
+        "quantity": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "beef-stock",
+        "name": "beef stock",
+        "quantity": 2,
+        "unit": "cups"
+      },
+      {
+        "id": "bouquet-garni",
+        "name": "bouquet garni",
+        "quantity": 1,
+        "unit": null
+      },
+      {
+        "id": "salt",
+        "name": "salt",
+        "quantity": null,
+        "unit": null
+      },
+      {
+        "id": "black-pepper",
+        "name": "black pepper",
+        "quantity": null,
+        "unit": null
+      },
+      {
+        "id": "pearl-onion",
+        "name": "pearl onions",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      {
+        "id": "unsalted-butter",
+        "name": "butter",
+        "quantity": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "sugar",
+        "name": "sugar",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "cremini-mushroom",
+        "name": "cremini mushrooms",
+        "quantity": 8,
+        "unit": "oz"
+      },
+      {
+        "id": "olive-oil",
+        "name": "olive oil",
+        "quantity": 1,
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      "Marinate beef in the wine overnight with the onion, carrots, garlic, and bouquet garni. Remove beef and pat dry. Reserve marinade.",
+      "In a large Dutch oven over medium-high heat, cook lardons until crispy. Remove. In the rendered fat, brown the beef in batches \u2014 do not crowd the pan. Remove.",
+      "Add marinated vegetables to the pot; cook 5 minutes. Add tomato paste; cook 2 minutes. Add flour; stir to coat. Pour in reserved marinade and beef stock. Bring to a simmer.",
+      "Return beef and lardons to the pot. Cover and braise in a 325\u00b0F oven for 2.5-3 hours until beef is fork-tender.",
+      "Pearl onions: while braise cooks, caramelize pearl onions in butter with sugar and salt until golden.",
+      "Mushrooms: saut\u00e9 mushrooms in butter and oil over high heat until browned.",
+      "Remove beef from braise. Strain and reduce sauce on the stovetop until slightly thickened. Return beef, add pearl onions and mushrooms. Adjust seasoning.",
+      "Serve with crusty bread or mashed potatoes."
+    ],
+    "equipment": [
+      "Dutch oven",
+      "large skillet",
+      "oven"
+    ],
+    "dietary_tags": [
+      "gluten-free",
+      "nut-free"
+    ],
+    "total_time_minutes": 240
+  },
+  "parse_error": null,
+  "elapsed_sec": 50.77,
+  "eval_count": 1202
+}

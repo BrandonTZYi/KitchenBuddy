@@ -1,0 +1,489 @@
+{
+  "model": "gemma4:e4b",
+  "total_recipes": 15,
+  "task1": {
+    "pass": 15,
+    "total": 15,
+    "pass_rate": 1.0,
+    "json_valid": 15,
+    "all_fields_present": 15
+  },
+  "task2": {
+    "pass": 15,
+    "total": 15,
+    "pass_rate": 1.0
+  },
+  "task3": {
+    "pass": 15,
+    "total": 15,
+    "skipped": 0,
+    "pass_rate": 1.0
+  },
+  "individual_scores": [
+    {
+      "recipe_id": "r01",
+      "task": "task1",
+      "json_valid": true,
+      "fields_present": 9,
+      "fields_total": 9,
+      "has_ingredients": true,
+      "has_steps": true,
+      "difficulty_in_range": true,
+      "ingredient_ids_hyphenated": false,
+      "pass": true
+    },
+    {
+      "recipe_id": "r01",
+      "task": "task2",
+      "json_valid": true,
+      "has_substitutions": true,
+      "substitution_count": 2,
+      "has_impact": true,
+      "has_confidence": true,
+      "pass": true
+    },
+    {
+      "recipe_id": "r01",
+      "task": "task3",
+      "json_valid": true,
+      "has_notes": true,
+      "has_steps": true,
+      "has_ingredients": true,
+      "pass": true
+    },
+    {
+      "recipe_id": "r02",
+      "task": "task1",
+      "json_valid": true,
+      "fields_present": 9,
+      "fields_total": 9,
+      "has_ingredients": true,
+      "has_steps": true,
+      "difficulty_in_range": true,
+      "ingredient_ids_hyphenated": false,
+      "pass": true
+    },
+    {
+      "recipe_id": "r02",
+      "task": "task2",
+      "json_valid": true,
+      "has_substitutions": true,
+      "substitution_count": 3,
+      "has_impact": true,
+      "has_confidence": true,
+      "pass": true
+    },
+    {
+      "recipe_id": "r02",
+      "task": "task3",
+      "json_valid": true,
+      "has_notes": true,
+      "has_steps": true,
+      "has_ingredients": true,
+      "pass": true
+    },
+    {
+      "recipe_id": "r03",
+      "task": "task1",
+      "json_valid": true,
+      "fields_present": 9,
+      "fields_total": 9,
+      "has_ingredients": true,
+      "has_steps": true,
+      "difficulty_in_range": true,
+      "ingredient_ids_hyphenated": false,
+      "pass": true
+    },
+    {
+      "recipe_id": "r03",
+      "task": "task2",
+      "json_valid": true,
+      "has_substitutions": true,
+      "substitution_count": 3,
+      "has_impact": true,
+      "has_confidence": true,
+      "pass": true
+    },
+    {
+      "recipe_id": "r03",
+      "task": "task3",
+      "json_valid": true,
+      "has_notes": true,
+      "has_steps": true,
+      "has_ingredients": true,
+      "pass": true
+    },
+    {
+      "recipe_id": "r04",
+      "task": "task1",
+      "json_valid": true,
+      "fields_present": 9,
+      "fields_total": 9,
+      "has_ingredients": true,
+      "has_steps": true,
+      "difficulty_in_range": true,
+      "ingredient_ids_hyphenated": false,
+      "pass": true
+    },
+    {
+      "recipe_id": "r04",
+      "task": "task2",
+      "json_valid": true,
+      "has_substitutions": true,
+      "substitution_count": 2,
+      "has_impact": true,
+      "has_confidence": true,
+      "pass": true
+    },
+    {
+      "recipe_id": "r04",
+      "task": "task3",
+      "json_valid": true,
+      "has_notes": true,
+      "has_steps": true,
+      "has_ingredients": true,
+      "pass": true
+    },
+    {
+      "recipe_id": "r05",
+      "task": "task1",
+      "json_valid": true,
+      "fields_present": 9,
+      "fields_total": 9,
+      "has_ingredients": true,
+      "has_steps": true,
+      "difficulty_in_range": true,
+      "ingredient_ids_hyphenated": false,
+      "pass": true
+    },
+    {
+      "recipe_id": "r05",
+      "task": "task2",
+      "json_valid": true,
+      "has_substitutions": true,
+      "substitution_count": 3,
+      "has_impact": true,
+      "has_confidence": true,
+      "pass": true
+    },
+    {
+      "recipe_id": "r05",
+      "task": "task3",
+      "json_valid": true,
+      "has_notes": true,
+      "has_steps": true,
+      "has_ingredients": true,
+      "pass": true
+    },
+    {
+      "recipe_id": "r06",
+      "task": "task1",
+      "json_valid": true,
+      "fields_present": 9,
+      "fields_total": 9,
+      "has_ingredients": true,
+      "has_steps": true,
+      "difficulty_in_range": true,
+      "ingredient_ids_hyphenated": false,
+      "pass": true
+    },
+    {
+      "recipe_id": "r06",
+      "task": "task2",
+      "json_valid": true,
+      "has_substitutions": true,
+      "substitution_count": 2,
+      "has_impact": true,
+      "has_confidence": true,
+      "pass": true
+    },
+    {
+      "recipe_id": "r06",
+      "task": "task3",
+      "json_valid": true,
+      "has_notes": true,
+      "has_steps": true,
+      "has_ingredients": true,
+      "pass": true
+    },
+    {
+      "recipe_id": "r07",
+      "task": "task1",
+      "json_valid": true,
+      "fields_present": 9,
+      "fields_total": 9,
+      "has_ingredients": true,
+      "has_steps": true,
+      "difficulty_in_range": true,
+      "ingredient_ids_hyphenated": false,
+      "pass": true
+    },
+    {
+      "recipe_id": "r07",
+      "task": "task2",
+      "json_valid": true,
+      "has_substitutions": true,
+      "substitution_count": 2,
+      "has_impact": true,
+      "has_confidence": true,
+      "pass": true
+    },
+    {
+      "recipe_id": "r07",
+      "task": "task3",
+      "json_valid": true,
+      "has_notes": true,
+      "has_steps": true,
+      "has_ingredients": true,
+      "pass": true
+    },
+    {
+      "recipe_id": "r08",
+      "task": "task1",
+      "json_valid": true,
+      "fields_present": 9,
+      "fields_total": 9,
+      "has_ingredients": true,
+      "has_steps": true,
+      "difficulty_in_range": true,
+      "ingredient_ids_hyphenated": true,
+      "pass": true
+    },
+    {
+      "recipe_id": "r08",
+      "task": "task2",
+      "json_valid": true,
+      "has_substitutions": true,
+      "substitution_count": 3,
+      "has_impact": true,
+      "has_confidence": true,
+      "pass": true
+    },
+    {
+      "recipe_id": "r08",
+      "task": "task3",
+      "json_valid": true,
+      "has_notes": true,
+      "has_steps": true,
+      "has_ingredients": true,
+      "pass": true
+    },
+    {
+      "recipe_id": "r09",
+      "task": "task1",
+      "json_valid": true,
+      "fields_present": 9,
+      "fields_total": 9,
+      "has_ingredients": true,
+      "has_steps": true,
+      "difficulty_in_range": true,
+      "ingredient_ids_hyphenated": false,
+      "pass": true
+    },
+    {
+      "recipe_id": "r09",
+      "task": "task2",
+      "json_valid": true,
+      "has_substitutions": true,
+      "substitution_count": 3,
+      "has_impact": true,
+      "has_confidence": true,
+      "pass": true
+    },
+    {
+      "recipe_id": "r09",
+      "task": "task3",
+      "json_valid": true,
+      "has_notes": true,
+      "has_steps": true,
+      "has_ingredients": true,
+      "pass": true
+    },
+    {
+      "recipe_id": "r10",
+      "task": "task1",
+      "json_valid": true,
+      "fields_present": 9,
+      "fields_total": 9,
+      "has_ingredients": true,
+      "has_steps": true,
+      "difficulty_in_range": true,
+      "ingredient_ids_hyphenated": false,
+      "pass": true
+    },
+    {
+      "recipe_id": "r10",
+      "task": "task2",
+      "json_valid": true,
+      "has_substitutions": true,
+      "substitution_count": 3,
+      "has_impact": true,
+      "has_confidence": true,
+      "pass": true
+    },
+    {
+      "recipe_id": "r10",
+      "task": "task3",
+      "json_valid": true,
+      "has_notes": true,
+      "has_steps": true,
+      "has_ingredients": true,
+      "pass": true
+    },
+    {
+      "recipe_id": "r11",
+      "task": "task1",
+      "json_valid": true,
+      "fields_present": 9,
+      "fields_total": 9,
+      "has_ingredients": true,
+      "has_steps": true,
+      "difficulty_in_range": true,
+      "ingredient_ids_hyphenated": false,
+      "pass": true
+    },
+    {
+      "recipe_id": "r11",
+      "task": "task2",
+      "json_valid": true,
+      "has_substitutions": true,
+      "substitution_count": 3,
+      "has_impact": true,
+      "has_confidence": true,
+      "pass": true
+    },
+    {
+      "recipe_id": "r11",
+      "task": "task3",
+      "json_valid": true,
+      "has_notes": true,
+      "has_steps": true,
+      "has_ingredients": true,
+      "pass": true
+    },
+    {
+      "recipe_id": "r12",
+      "task": "task1",
+      "json_valid": true,
+      "fields_present": 9,
+      "fields_total": 9,
+      "has_ingredients": true,
+      "has_steps": true,
+      "difficulty_in_range": true,
+      "ingredient_ids_hyphenated": false,
+      "pass": true
+    },
+    {
+      "recipe_id": "r12",
+      "task": "task2",
+      "json_valid": true,
+      "has_substitutions": true,
+      "substitution_count": 3,
+      "has_impact": true,
+      "has_confidence": true,
+      "pass": true
+    },
+    {
+      "recipe_id": "r12",
+      "task": "task3",
+      "json_valid": true,
+      "has_notes": true,
+      "has_steps": true,
+      "has_ingredients": true,
+      "pass": true
+    },
+    {
+      "recipe_id": "r13",
+      "task": "task1",
+      "json_valid": true,
+      "fields_present": 9,
+      "fields_total": 9,
+      "has_ingredients": true,
+      "has_steps": true,
+      "difficulty_in_range": true,
+      "ingredient_ids_hyphenated": false,
+      "pass": true
+    },
+    {
+      "recipe_id": "r13",
+      "task": "task2",
+      "json_valid": true,
+      "has_substitutions": true,
+      "substitution_count": 3,
+      "has_impact": true,
+      "has_confidence": true,
+      "pass": true
+    },
+    {
+      "recipe_id": "r13",
+      "task": "task3",
+      "json_valid": true,
+      "has_notes": true,
+      "has_steps": true,
+      "has_ingredients": true,
+      "pass": true
+    },
+    {
+      "recipe_id": "r14",
+      "task": "task1",
+      "json_valid": true,
+      "fields_present": 9,
+      "fields_total": 9,
+      "has_ingredients": true,
+      "has_steps": true,
+      "difficulty_in_range": true,
+      "ingredient_ids_hyphenated": false,
+      "pass": true
+    },
+    {
+      "recipe_id": "r14",
+      "task": "task2",
+      "json_valid": true,
+      "has_substitutions": true,
+      "substitution_count": 3,
+      "has_impact": true,
+      "has_confidence": true,
+      "pass": true
+    },
+    {
+      "recipe_id": "r14",
+      "task": "task3",
+      "json_valid": true,
+      "has_notes": true,
+      "has_steps": true,
+      "has_ingredients": true,
+      "pass": true
+    },
+    {
+      "recipe_id": "r15",
+      "task": "task1",
+      "json_valid": true,
+      "fields_present": 9,
+      "fields_total": 9,
+      "has_ingredients": true,
+      "has_steps": true,
+      "difficulty_in_range": true,
+      "ingredient_ids_hyphenated": false,
+      "pass": true
+    },
+    {
+      "recipe_id": "r15",
+      "task": "task2",
+      "json_valid": true,
+      "has_substitutions": true,
+      "substitution_count": 3,
+      "has_impact": true,
+      "has_confidence": true,
+      "pass": true
+    },
+    {
+      "recipe_id": "r15",
+      "task": "task3",
+      "json_valid": true,
+      "has_notes": true,
+      "has_steps": true,
+      "has_ingredients": true,
+      "pass": true
+    }
+  ]
+}

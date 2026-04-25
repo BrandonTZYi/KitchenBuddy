@@ -1,0 +1,33 @@
+{
+  "recipe_id": "r05",
+  "recipe_label": "Baking / precise \u2014 Classic Chocolate Chip Cookies",
+  "task": "task2",
+  "missing_ingredient": "unsalted butter",
+  "raw_response": "{\n  \"missing_ingredient\": \"unsalted butter\",\n  \"substitutions\": [\n    {\n      \"substitute\": \"creamed shortening (like Crisco)\",\n      \"quantity_adjustment\": \"use same amount\",\n      \"impact\": \"The cookies will be slightly more tender and have a cleaner, less rich flavor than butter. Use the same creaming method.\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"substitute\": \"vegan butter sticks\",\n      \"quantity_adjustment\": \"use same amount\",\n      \"impact\": \"This is the closest substitute, maintaining the flavor and structure of the original recipe. Ensure it is softened to room temperature.\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"substitute\": \"coconut oil\",\n      \"quantity_adjustment\": \"use same amount\",\n      \"impact\": \"The cookies will have a distinct coconut flavor and may spread slightly differently. Melt the oil before creaming it with the sugars.\",\n      \"confidence\": \"medium\"\n    }\n  ]\n}",
+  "parsed": {
+    "missing_ingredient": "unsalted butter",
+    "substitutions": [
+      {
+        "substitute": "creamed shortening (like Crisco)",
+        "quantity_adjustment": "use same amount",
+        "impact": "The cookies will be slightly more tender and have a cleaner, less rich flavor than butter. Use the same creaming method.",
+        "confidence": "high"
+      },
+      {
+        "substitute": "vegan butter sticks",
+        "quantity_adjustment": "use same amount",
+        "impact": "This is the closest substitute, maintaining the flavor and structure of the original recipe. Ensure it is softened to room temperature.",
+        "confidence": "high"
+      },
+      {
+        "substitute": "coconut oil",
+        "quantity_adjustment": "use same amount",
+        "impact": "The cookies will have a distinct coconut flavor and may spread slightly differently. Melt the oil before creaming it with the sugars.",
+        "confidence": "medium"
+      }
+    ]
+  },
+  "parse_error": null,
+  "elapsed_sec": 13.66,
+  "eval_count": 233
+}

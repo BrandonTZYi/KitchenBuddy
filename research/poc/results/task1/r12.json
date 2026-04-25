@@ -1,0 +1,91 @@
+{
+  "recipe_id": "r12",
+  "recipe_label": "Gluten-free / clearly tagged \u2014 Lemon Herb Baked Salmon",
+  "task": "task1",
+  "raw_response": "{\n  \"id\": \"\",\n  \"title\": \"Lemon Herb Baked Salmon\",\n  \"cuisine\": \"American\",\n  \"difficulty_score\": 2,\n  \"techniques\": [\"bake\"],\n  \"ingredients\": [\n    {\"id\": \"salmon-fillet\", \"name\": \"salmon fillets\", \"quantity\": 4, \"unit\": \"whole\"},\n    {\"id\": \"olive-oil\", \"name\": \"olive oil\", \"quantity\": 3, \"unit\": \"tbsp\"},\n    {\"id\": \"garlic-clove\", \"name\": \"garlic\", \"quantity\": 3, \"unit\": \"clove\"},\n    {\"id\": \"lemon-zest\", \"name\": \"lemon zest\", \"quantity\": null, \"unit\": \"whole\"},\n    {\"id\": \"lemon-juice\", \"name\": \"lemon juice\", \"quantity\": null, \"unit\": \"whole\"},\n    {\"id\": \"fresh-dill\", \"name\": \"fresh dill\", \"quantity\": 2, \"unit\": \"tbsp\"},\n    {\"id\": \"fresh-parsley\", \"name\": \"fresh parsley\", \"quantity\": 2, \"unit\": \"tbsp\"},\n    {\"id\": \"salt\", \"name\": \"salt\", \"quantity\": 0.5, \"unit\": \"tsp\"},\n    {\"id\": \"black-pepper\", \"name\": \"black pepper\", \"quantity\": 0.25, \"unit\": \"tsp\"}\n  ],\n  \"steps\": [\n    \"Preheat oven to 400\u00b0F (200\u00b0C). Line a baking sheet with parchment paper or foil.\",\n    \"Mix olive oil, garlic, lemon zest, lemon juice, dill, parsley, salt, and pepper together in a small bowl.\",\n    \"Place salmon fillets skin-side down on the prepared baking sheet. Spoon the herb mixture over each fillet.\",\n    \"Bake 12-15 minutes until salmon flakes easily with a fork. Internal temperature should read 145\u00b0F.\",\n    \"Serve immediately with lemon wedges and your choice of sides.\"\n  ],\n  \"equipment\": [\"baking sheet\", \"small bowl\"],\n  \"dietary_tags\": [\"gluten-free\", \"dairy-free\", \"nut-free\"],\n  \"total_time_minutes\": 25\n}",
+  "parsed": {
+    "id": "",
+    "title": "Lemon Herb Baked Salmon",
+    "cuisine": "American",
+    "difficulty_score": 2,
+    "techniques": [
+      "bake"
+    ],
+    "ingredients": [
+      {
+        "id": "salmon-fillet",
+        "name": "salmon fillets",
+        "quantity": 4,
+        "unit": "whole"
+      },
+      {
+        "id": "olive-oil",
+        "name": "olive oil",
+        "quantity": 3,
+        "unit": "tbsp"
+      },
+      {
+        "id": "garlic-clove",
+        "name": "garlic",
+        "quantity": 3,
+        "unit": "clove"
+      },
+      {
+        "id": "lemon-zest",
+        "name": "lemon zest",
+        "quantity": null,
+        "unit": "whole"
+      },
+      {
+        "id": "lemon-juice",
+        "name": "lemon juice",
+        "quantity": null,
+        "unit": "whole"
+      },
+      {
+        "id": "fresh-dill",
+        "name": "fresh dill",
+        "quantity": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "fresh-parsley",
+        "name": "fresh parsley",
+        "quantity": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "salt",
+        "name": "salt",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "black-pepper",
+        "name": "black pepper",
+        "quantity": 0.25,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      "Preheat oven to 400\u00b0F (200\u00b0C). Line a baking sheet with parchment paper or foil.",
+      "Mix olive oil, garlic, lemon zest, lemon juice, dill, parsley, salt, and pepper together in a small bowl.",
+      "Place salmon fillets skin-side down on the prepared baking sheet. Spoon the herb mixture over each fillet.",
+      "Bake 12-15 minutes until salmon flakes easily with a fork. Internal temperature should read 145\u00b0F.",
+      "Serve immediately with lemon wedges and your choice of sides."
+    ],
+    "equipment": [
+      "baking sheet",
+      "small bowl"
+    ],
+    "dietary_tags": [
+      "gluten-free",
+      "dairy-free",
+      "nut-free"
+    ],
+    "total_time_minutes": 25
+  },
+  "parse_error": null,
+  "elapsed_sec": 29.03,
+  "eval_count": 513
+}

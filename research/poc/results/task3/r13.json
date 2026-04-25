@@ -1,0 +1,90 @@
+{
+  "recipe_id": "r13",
+  "recipe_label": "Dessert / temperature-sensitive \u2014 Creme Brulee",
+  "task": "task3",
+  "substitution_applied": "whole milk",
+  "raw_response": "{\n  \"substitution_notes\": \"Heavy cream was replaced with a combination of whole milk and sour cream/half-and-half. The total liquid volume is adjusted to 1 cup of whole milk plus 1/2 cup of sour cream/half-and-half. The steps involving heating the liquid are updated to reflect the use of milk and sour cream.\",\n  \"id\": \"\",\n  \"title\": \"Classic Cr\u00e8me Br\u00fbl\u00e9e\",\n  \"cuisine\": \"French\",\n  \"difficulty_score\": 3,\n  \"techniques\": [\n    \"whisk\",\n    \"temper\",\n    \"bake\",\n    \"caramelize\"\n  ],\n  \"ingredients\": [\n    {\n      \"id\": \"whole-milk\",\n      \"name\": \"whole milk\",\n      \"quantity\": 1,\n      \"unit\": \"cup\"\n    },\n    {\n      \"id\": \"sour-cream\",\n      \"name\": \"sour cream or half-and-half\",\n      \"quantity\": 0.5,\n      \"unit\": \"cup\"\n    },\n    {\n      \"id\": \"vanilla-bean\",\n      \"name\": \"vanilla bean\",\n      \"quantity\": 1,\n      \"unit\": \"whole\"\n    },\n    {\n      \"id\": \"large-egg-yolk\",\n      \"name\": \"large egg yolks\",\n      \"quantity\": 5,\n      \"unit\": null\n    },\n    {\n      \"id\": \"granulated-sugar\",\n      \"name\": \"granulated sugar\",\n      \"quantity\": 0.5,\n      \"unit\": \"cup\"\n    },\n    {\n      \"id\": \"salt\",\n      \"name\": \"salt\",\n      \"quantity\": null,\n      \"unit\": \"pinch\"\n    },\n    {\n      \"id\": \"granulated-sugar\",\n      \"name\": \"granulated sugar\",\n      \"quantity\": 4,\n      \"unit\": \"tsp\"\n    }\n  ],\n  \"steps\": [\n    \"Preheat oven to 325\\u00b0F (165\\u00b0C). Place 4-6 ramekins in a deep baking dish.\",\n    \"Heat the whole milk and sour cream (or half-and-half) with vanilla bean and scraped seeds in a saucepan over medium heat until steaming \\u2014 do not boil. Remove from heat, let steep 15 minutes. Discard vanilla pod.\",\n    \"Whisk egg yolks with 1/4 cup of the sugar and salt until pale and slightly thickened.\",\n    \"Slowly pour the warm milk/sour cream mixture into the yolk mixture in a thin stream, whisking constantly \\u2014 this is tempering. If you add it too fast the eggs will scramble.\",\n    \"Strain custard through a fine mesh sieve. Skim any foam from the surface.\",\n    \"Pour custard into ramekins, filling about 3/4 full. Pour enough hot water into the baking dish to reach halfway up the sides of the ramekins (bain-marie).\",\n    \"Bake 30-40 minutes until custard is just set \\u2014 it should jiggle like Jell-O in the center when you shake the pan. The edges should not be puffed or cracked.\",\n    \"Remove ramekins from water bath. Cool to room temperature, then refrigerate at least 4 hours, up to 2 days.\",\n    \"When ready to serve: sprinkle 1 tsp sugar evenly over each custard. Using a kitchen torch, caramelize the sugar in a circular motion until deep amber. Serve immediately.\"\n  ],\n  \"equipment\": [\n    \"ramekins\",\n    \"deep baking dish\",\n    \"fine mesh sieve\",\n    \"kitchen torch\"\n  ],\n  \"dietary_tags\": [\n    \"vegetarian\",\n    \"gluten-free\",\n    \"nut-free\"\n  ],\n  \"total_time_minutes\": 240\n}",
+  "parsed": {
+    "substitution_notes": "Heavy cream was replaced with a combination of whole milk and sour cream/half-and-half. The total liquid volume is adjusted to 1 cup of whole milk plus 1/2 cup of sour cream/half-and-half. The steps involving heating the liquid are updated to reflect the use of milk and sour cream.",
+    "id": "",
+    "title": "Classic Cr\u00e8me Br\u00fbl\u00e9e",
+    "cuisine": "French",
+    "difficulty_score": 3,
+    "techniques": [
+      "whisk",
+      "temper",
+      "bake",
+      "caramelize"
+    ],
+    "ingredients": [
+      {
+        "id": "whole-milk",
+        "name": "whole milk",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      {
+        "id": "sour-cream",
+        "name": "sour cream or half-and-half",
+        "quantity": 0.5,
+        "unit": "cup"
+      },
+      {
+        "id": "vanilla-bean",
+        "name": "vanilla bean",
+        "quantity": 1,
+        "unit": "whole"
+      },
+      {
+        "id": "large-egg-yolk",
+        "name": "large egg yolks",
+        "quantity": 5,
+        "unit": null
+      },
+      {
+        "id": "granulated-sugar",
+        "name": "granulated sugar",
+        "quantity": 0.5,
+        "unit": "cup"
+      },
+      {
+        "id": "salt",
+        "name": "salt",
+        "quantity": null,
+        "unit": "pinch"
+      },
+      {
+        "id": "granulated-sugar",
+        "name": "granulated sugar",
+        "quantity": 4,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      "Preheat oven to 325\u00b0F (165\u00b0C). Place 4-6 ramekins in a deep baking dish.",
+      "Heat the whole milk and sour cream (or half-and-half) with vanilla bean and scraped seeds in a saucepan over medium heat until steaming \u2014 do not boil. Remove from heat, let steep 15 minutes. Discard vanilla pod.",
+      "Whisk egg yolks with 1/4 cup of the sugar and salt until pale and slightly thickened.",
+      "Slowly pour the warm milk/sour cream mixture into the yolk mixture in a thin stream, whisking constantly \u2014 this is tempering. If you add it too fast the eggs will scramble.",
+      "Strain custard through a fine mesh sieve. Skim any foam from the surface.",
+      "Pour custard into ramekins, filling about 3/4 full. Pour enough hot water into the baking dish to reach halfway up the sides of the ramekins (bain-marie).",
+      "Bake 30-40 minutes until custard is just set \u2014 it should jiggle like Jell-O in the center when you shake the pan. The edges should not be puffed or cracked.",
+      "Remove ramekins from water bath. Cool to room temperature, then refrigerate at least 4 hours, up to 2 days.",
+      "When ready to serve: sprinkle 1 tsp sugar evenly over each custard. Using a kitchen torch, caramelize the sugar in a circular motion until deep amber. Serve immediately."
+    ],
+    "equipment": [
+      "ramekins",
+      "deep baking dish",
+      "fine mesh sieve",
+      "kitchen torch"
+    ],
+    "dietary_tags": [
+      "vegetarian",
+      "gluten-free",
+      "nut-free"
+    ],
+    "total_time_minutes": 240
+  },
+  "parse_error": null,
+  "elapsed_sec": 45.01,
+  "eval_count": 896
+}

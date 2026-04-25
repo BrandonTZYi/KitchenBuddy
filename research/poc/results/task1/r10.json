@@ -1,0 +1,129 @@
+{
+  "recipe_id": "r10",
+  "recipe_label": "Multi-technique / intermediate \u2014 Shakshuka",
+  "task": "task1",
+  "raw_response": "{\n  \"id\": \"\",\n  \"title\": \"Shakshuka\",\n  \"cuisine\": \"Middle Eastern\",\n  \"difficulty_score\": 2,\n  \"techniques\": [\"simmer\", \"bake\"],\n  \"ingredients\": [\n    {\"id\": \"olive-oil\", \"name\": \"olive oil\", \"quantity\": 2, \"unit\": \"tbsp\"},\n    {\"id\": \"large-onion\", \"name\": \"large onion\", \"quantity\": 1, \"unit\": null},\n    {\"id\": \"red-bell-pepper\", \"name\": \"red bell pepper\", \"quantity\": 1, \"unit\": null},\n    {\"id\": \"garlic-clove\", \"name\": \"garlic\", \"quantity\": 4, \"unit\": \"clove\"},\n    {\"id\": \"cumin\", \"name\": \"cumin\", \"quantity\": 1, \"unit\": \"tsp\"},\n    {\"id\": \"paprika\", \"name\": \"paprika\", \"quantity\": 1, \"unit\": \"tsp\"},\n    {\"id\": \"coriander\", \"name\": \"coriander\", \"quantity\": 0.5, \"unit\": \"tsp\"},\n    {\"id\": \"cayenne-pepper\", \"name\": \"cayenne pepper\", \"quantity\": null, \"unit\": \"pinch\"},\n    {\"id\": \"canned-tomatoes\", \"name\": \"whole peeled tomatoes\", \"quantity\": 28, \"unit\": \"oz\"},\n    {\"id\": \"salt\", \"name\": \"salt\", \"quantity\": null, \"unit\": null},\n    {\"id\": \"black-pepper\", \"name\": \"black pepper\", \"quantity\": null, \"unit\": null},\n    {\"id\": \"large-egg\", \"name\": \"large eggs\", \"quantity\": 4, \"unit\": \"whole\"},\n    {\"id\": \"feta-cheese\", \"name\": \"feta cheese\", \"quantity\": 100, \"unit\": \"g\"},\n    {\"id\": \"fresh-parsley\", \"name\": \"fresh parsley\", \"quantity\": null, \"unit\": \"handful\"},\n    {\"id\": \"crusty-bread\", \"name\": \"crusty bread\", \"quantity\": null, \"unit\": null}\n  ],\n  \"steps\": [\n    \"Heat olive oil in a large, deep skillet or braiser over medium heat. Add onion and bell pepper; cook until softened, 8-10 minutes.\",\n    \"Add garlic and all spices; cook 1 minute until fragrant.\",\n    \"Add crushed tomatoes with their juices. Season with salt and pepper. Simmer 10-15 minutes until sauce thickens slightly.\",\n    \"Make 4-6 wells in the sauce using the back of a spoon. Crack an egg into each well. Cover the skillet with a lid.\",\n    \"Cook until whites are set but yolks are still runny, 5-8 minutes. Check frequently \u2014 they can overcook fast.\",\n    \"Remove from heat. Scatter feta and fresh herbs over the top. Serve directly from the skillet with crusty bread.\"\n  ],\n  \"equipment\": [\"large deep skillet\", \"lid\"],\n  \"dietary_tags\": [\"vegetarian\", \"gluten-free\", \"nut-free\"],\n  \"total_time_minutes\": 35\n}",
+  "parsed": {
+    "id": "",
+    "title": "Shakshuka",
+    "cuisine": "Middle Eastern",
+    "difficulty_score": 2,
+    "techniques": [
+      "simmer",
+      "bake"
+    ],
+    "ingredients": [
+      {
+        "id": "olive-oil",
+        "name": "olive oil",
+        "quantity": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "large-onion",
+        "name": "large onion",
+        "quantity": 1,
+        "unit": null
+      },
+      {
+        "id": "red-bell-pepper",
+        "name": "red bell pepper",
+        "quantity": 1,
+        "unit": null
+      },
+      {
+        "id": "garlic-clove",
+        "name": "garlic",
+        "quantity": 4,
+        "unit": "clove"
+      },
+      {
+        "id": "cumin",
+        "name": "cumin",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "paprika",
+        "name": "paprika",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "coriander",
+        "name": "coriander",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "cayenne-pepper",
+        "name": "cayenne pepper",
+        "quantity": null,
+        "unit": "pinch"
+      },
+      {
+        "id": "canned-tomatoes",
+        "name": "whole peeled tomatoes",
+        "quantity": 28,
+        "unit": "oz"
+      },
+      {
+        "id": "salt",
+        "name": "salt",
+        "quantity": null,
+        "unit": null
+      },
+      {
+        "id": "black-pepper",
+        "name": "black pepper",
+        "quantity": null,
+        "unit": null
+      },
+      {
+        "id": "large-egg",
+        "name": "large eggs",
+        "quantity": 4,
+        "unit": "whole"
+      },
+      {
+        "id": "feta-cheese",
+        "name": "feta cheese",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "id": "fresh-parsley",
+        "name": "fresh parsley",
+        "quantity": null,
+        "unit": "handful"
+      },
+      {
+        "id": "crusty-bread",
+        "name": "crusty bread",
+        "quantity": null,
+        "unit": null
+      }
+    ],
+    "steps": [
+      "Heat olive oil in a large, deep skillet or braiser over medium heat. Add onion and bell pepper; cook until softened, 8-10 minutes.",
+      "Add garlic and all spices; cook 1 minute until fragrant.",
+      "Add crushed tomatoes with their juices. Season with salt and pepper. Simmer 10-15 minutes until sauce thickens slightly.",
+      "Make 4-6 wells in the sauce using the back of a spoon. Crack an egg into each well. Cover the skillet with a lid.",
+      "Cook until whites are set but yolks are still runny, 5-8 minutes. Check frequently \u2014 they can overcook fast.",
+      "Remove from heat. Scatter feta and fresh herbs over the top. Serve directly from the skillet with crusty bread."
+    ],
+    "equipment": [
+      "large deep skillet",
+      "lid"
+    ],
+    "dietary_tags": [
+      "vegetarian",
+      "gluten-free",
+      "nut-free"
+    ],
+    "total_time_minutes": 35
+  },
+  "parse_error": null,
+  "elapsed_sec": 38.15,
+  "eval_count": 731
+}

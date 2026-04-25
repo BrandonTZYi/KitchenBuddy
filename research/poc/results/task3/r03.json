@@ -1,0 +1,96 @@
+{
+  "recipe_id": "r03",
+  "recipe_label": "Vague quantities \u2014 Grandma's Tomato Soup",
+  "task": "task3",
+  "substitution_applied": "full-fat coconut milk",
+  "raw_response": "{\n  \"substitution_notes\": \"Heavy cream was replaced with full-fat coconut milk to maintain the creamy texture while adding a subtle tropical note. Ensure the coconut milk used is unsweetened.\",\n  \"id\": \"\",\n  \"title\": \"Grandma's Tomato Soup\",\n  \"cuisine\": \"American\",\n  \"difficulty_score\": 2,\n  \"techniques\": [\n    \"roast\",\n    \"caramelize\",\n    \"blend\"\n  ],\n  \"ingredients\": [\n    {\n      \"id\": \"ripe-tomatoes\",\n      \"name\": \"ripe tomatoes\",\n      \"quantity\": \"a couple pounds\",\n      \"unit\": null\n    },\n    {\n      \"id\": \"large-onion\",\n      \"name\": \"big onion\",\n      \"quantity\": 1,\n      \"unit\": null\n    },\n    {\n      \"id\": \"garlic-clove\",\n      \"name\": \"garlic\",\n      \"quantity\": \"a few\",\n      \"unit\": \"cloves\"\n    },\n    {\n      \"id\": \"olive-oil\",\n      \"name\": \"olive oil\",\n      \"quantity\": null,\n      \"unit\": null\n    },\n    {\n      \"id\": \"fresh-basil\",\n      \"name\": \"fresh basil\",\n      \"quantity\": \"a handful\",\n      \"unit\": null\n    },\n    {\n      \"id\": \"full-fat-coconut-milk\",\n      \"name\": \"full-fat coconut milk\",\n      \"quantity\": null,\n      \"unit\": \"splash\"\n    },\n    {\n      \"id\": \"salt\",\n      \"name\": \"salt\",\n      \"quantity\": null,\n      \"unit\": null\n    },\n    {\n      \"id\": \"black-pepper\",\n      \"name\": \"black pepper\",\n      \"quantity\": null,\n      \"unit\": null\n    },\n    {\n      \"id\": \"sugar\",\n      \"name\": \"sugar\",\n      \"quantity\": \"a pinch\",\n      \"unit\": null\n    }\n  ],\n  \"steps\": [\n    \"Preheat oven to 400 degrees.\",\n    \"Toss the tomatoes (halved), onion halves, and garlic (skin on is fine) with olive oil, salt, and a generous pinch of salt. Roast until everything is soft and slightly caramelized (35-40 minutes).\",\n    \"Squeeze the garlic out of its skins.\",\n    \"Blend everything together, adding the basil, and blend again.\",\n    \"Taste and adjust salt.\",\n    \"Add a splash of full-fat coconut milk and a pinch of sugar if needed. Heat through and serve.\"\n  ],\n  \"equipment\": [\n    \"oven\",\n    \"blender\"\n  ],\n  \"dietary_tags\": [\n    \"vegetarian\",\n    \"gluten-free\",\n    \"nut-free\"\n  ],\n  \"total_time_minutes\": 50\n}",
+  "parsed": {
+    "substitution_notes": "Heavy cream was replaced with full-fat coconut milk to maintain the creamy texture while adding a subtle tropical note. Ensure the coconut milk used is unsweetened.",
+    "id": "",
+    "title": "Grandma's Tomato Soup",
+    "cuisine": "American",
+    "difficulty_score": 2,
+    "techniques": [
+      "roast",
+      "caramelize",
+      "blend"
+    ],
+    "ingredients": [
+      {
+        "id": "ripe-tomatoes",
+        "name": "ripe tomatoes",
+        "quantity": "a couple pounds",
+        "unit": null
+      },
+      {
+        "id": "large-onion",
+        "name": "big onion",
+        "quantity": 1,
+        "unit": null
+      },
+      {
+        "id": "garlic-clove",
+        "name": "garlic",
+        "quantity": "a few",
+        "unit": "cloves"
+      },
+      {
+        "id": "olive-oil",
+        "name": "olive oil",
+        "quantity": null,
+        "unit": null
+      },
+      {
+        "id": "fresh-basil",
+        "name": "fresh basil",
+        "quantity": "a handful",
+        "unit": null
+      },
+      {
+        "id": "full-fat-coconut-milk",
+        "name": "full-fat coconut milk",
+        "quantity": null,
+        "unit": "splash"
+      },
+      {
+        "id": "salt",
+        "name": "salt",
+        "quantity": null,
+        "unit": null
+      },
+      {
+        "id": "black-pepper",
+        "name": "black pepper",
+        "quantity": null,
+        "unit": null
+      },
+      {
+        "id": "sugar",
+        "name": "sugar",
+        "quantity": "a pinch",
+        "unit": null
+      }
+    ],
+    "steps": [
+      "Preheat oven to 400 degrees.",
+      "Toss the tomatoes (halved), onion halves, and garlic (skin on is fine) with olive oil, salt, and a generous pinch of salt. Roast until everything is soft and slightly caramelized (35-40 minutes).",
+      "Squeeze the garlic out of its skins.",
+      "Blend everything together, adding the basil, and blend again.",
+      "Taste and adjust salt.",
+      "Add a splash of full-fat coconut milk and a pinch of sugar if needed. Heat through and serve."
+    ],
+    "equipment": [
+      "oven",
+      "blender"
+    ],
+    "dietary_tags": [
+      "vegetarian",
+      "gluten-free",
+      "nut-free"
+    ],
+    "total_time_minutes": 50
+  },
+  "parse_error": null,
+  "elapsed_sec": 26.97,
+  "eval_count": 676
+}

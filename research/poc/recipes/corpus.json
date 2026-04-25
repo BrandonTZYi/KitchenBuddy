@@ -1,0 +1,122 @@
+[
+  {
+    "id": "r01",
+    "label": "Simple / well-structured — Garlic Butter Pasta",
+    "format": "clean",
+    "cuisine": "Italian",
+    "difficulty": "beginner",
+    "text": "Garlic Butter Pasta\n\nIngredients:\n- 200g spaghetti\n- 4 cloves garlic, minced\n- 3 tbsp unsalted butter\n- 2 tbsp olive oil\n- 1/4 tsp red pepper flakes\n- Salt and black pepper to taste\n- Fresh parsley, chopped (for garnish)\n- Parmesan cheese, grated (for serving)\n\nInstructions:\n1. Bring a large pot of salted water to a boil. Cook spaghetti according to package directions until al dente. Reserve 1/2 cup pasta water before draining.\n2. While pasta cooks, heat olive oil in a large skillet over medium heat. Add garlic and red pepper flakes; cook 1-2 minutes until fragrant, stirring constantly. Do not let garlic brown.\n3. Add butter to skillet and let it melt.\n4. Add drained pasta to the skillet. Toss to coat, adding pasta water a splash at a time to loosen the sauce.\n5. Season with salt and pepper. Serve topped with parsley and Parmesan.\n\nTotal time: 20 minutes\nServes: 2\nEquipment: large pot, large skillet"
+  },
+  {
+    "id": "r02",
+    "label": "Blog-style rambling — Chicken Tikka Masala",
+    "format": "blog",
+    "cuisine": "Indian",
+    "difficulty": "intermediate",
+    "text": "OK so this is my absolute favorite recipe that I make at least twice a month and honestly it tastes better than most restaurants I've been to. I first had tikka masala in London back in 2019 and I've been trying to recreate it ever since. Anyway, enough about me, let's get into it!\n\nSo you're going to need about 1.5 pounds of boneless skinless chicken breasts (or thighs if you prefer, I actually like thighs better). Cut them into roughly 1-inch chunks. For the marinade, mix together a cup of plain yogurt, a tablespoon of lemon juice, two teaspoons of cumin, two teaspoons of paprika — I use smoked paprika but regular is fine — a teaspoon of turmeric, a teaspoon of garam masala, a teaspoon of salt, and like half a teaspoon of cayenne (adjust to your heat tolerance). Coat the chicken and let it sit for at least 30 minutes, overnight is way better.\n\nFor the sauce: heat a couple tablespoons of neutral oil in a big pan or dutch oven. Add a diced onion and cook until really soft and golden, like 10-12 minutes, don't rush this part. Then add 4 minced garlic cloves and about a tablespoon of fresh grated ginger. Cook another minute. Add a 6oz can of tomato paste and cook it for 2-3 minutes, stirring frequently — this caramelizes it a bit and deepens the flavor a lot. Add a teaspoon each of cumin, paprika, garam masala, and coriander, plus half a teaspoon of turmeric. Stir to combine. Pour in a 14oz can of crushed tomatoes and a cup of heavy cream. Let it simmer for 10-15 minutes.\n\nMeanwhile, cook the marinated chicken — I usually broil it on a foil-lined baking sheet for about 12-15 minutes until it gets some char. Then add the chicken to the sauce and simmer together for another 5 minutes. Serve over basmati rice with naan. Serves 4 people easily.\n\nTotal time is like an hour to an hour and a half depending on marinade time."
+  },
+  {
+    "id": "r03",
+    "label": "Vague quantities — Grandma's Tomato Soup",
+    "format": "vague",
+    "cuisine": "American",
+    "difficulty": "beginner",
+    "text": "Grandma's Tomato Soup\n\nThis is the recipe my grandmother made every Sunday. She never measured anything so I've tried to write it down as best I can.\n\nYou need a good amount of ripe tomatoes — she'd use whatever was in the garden, probably a couple pounds worth. A big onion, halved. A few cloves of garlic. Some olive oil. A handful of fresh basil. A splash of cream if you have it. Salt and pepper. A pinch of sugar if the tomatoes are too acidic.\n\nGet your oven hot — around 400 degrees. Toss the tomatoes (halved) and the onion halves and garlic (skin on is fine) with a good glug of olive oil and a generous pinch of salt. Roast until everything is soft and slightly caramelized — 35-40 minutes or so. Squeeze the garlic out of its skins. Blend everything together, add the basil, blend again. Taste and adjust salt. Add a splash of cream and a pinch of sugar if needed. Heat through and serve.\n\nMakes enough for a family, roughly 4-6 bowls."
+  },
+  {
+    "id": "r04",
+    "label": "Multi-component / advanced — Beef Bourguignon",
+    "format": "multi-component",
+    "cuisine": "French",
+    "difficulty": "advanced",
+    "text": "Beef Bourguignon\n\nFor the braise:\n- 2 lbs beef chuck, cut into 2-inch cubes\n- 1 bottle (750ml) Burgundy or Pinot Noir\n- 4 strips thick-cut bacon, cut into lardons\n- 1 large onion, roughly chopped\n- 2 carrots, roughly chopped\n- 4 cloves garlic, smashed\n- 2 tbsp tomato paste\n- 2 tbsp all-purpose flour\n- 2 cups beef stock\n- 1 bouquet garni (thyme, bay leaf, parsley tied together)\n- Salt and pepper\n\nFor the pearl onions:\n- 1 cup pearl onions, peeled\n- 1 tbsp butter\n- 1 tsp sugar\n- Pinch of salt\n\nFor the mushrooms:\n- 8 oz cremini mushrooms, quartered\n- 1 tbsp butter\n- 1 tbsp olive oil\n- Salt\n\nInstructions:\n1. Marinate beef in the wine overnight with the onion, carrots, garlic, and bouquet garni. Remove beef and pat dry. Reserve marinade.\n2. In a large Dutch oven over medium-high heat, cook lardons until crispy. Remove. In the rendered fat, brown the beef in batches — do not crowd the pan. Remove.\n3. Add marinated vegetables to the pot; cook 5 minutes. Add tomato paste; cook 2 minutes. Add flour; stir to coat. Pour in reserved marinade and beef stock. Bring to a simmer.\n4. Return beef and lardons to the pot. Cover and braise in a 325°F oven for 2.5-3 hours until beef is fork-tender.\n5. Pearl onions: while braise cooks, caramelize pearl onions in butter with sugar and salt until golden.\n6. Mushrooms: sauté mushrooms in butter and oil over high heat until browned.\n7. Remove beef from braise. Strain and reduce sauce on the stovetop until slightly thickened. Return beef, add pearl onions and mushrooms. Adjust seasoning.\n8. Serve with crusty bread or mashed potatoes.\n\nTotal time: 4 hours (plus overnight marinade)\nServes: 4-6\nEquipment: Dutch oven, large skillet, oven"
+  },
+  {
+    "id": "r05",
+    "label": "Baking / precise — Classic Chocolate Chip Cookies",
+    "format": "clean",
+    "cuisine": "American",
+    "difficulty": "beginner",
+    "text": "Classic Chocolate Chip Cookies\n\nIngredients:\n- 2 1/4 cups (280g) all-purpose flour\n- 1 tsp baking soda\n- 1 tsp salt\n- 1 cup (225g) unsalted butter, softened to room temperature\n- 3/4 cup (150g) granulated sugar\n- 3/4 cup (165g) packed brown sugar\n- 2 large eggs\n- 2 tsp pure vanilla extract\n- 2 cups (340g) semi-sweet chocolate chips\n\nInstructions:\n1. Preheat oven to 375°F (190°C). Line baking sheets with parchment paper.\n2. Whisk flour, baking soda, and salt together in a bowl. Set aside.\n3. Beat butter and both sugars together with an electric mixer on medium speed until light and fluffy, about 3-4 minutes.\n4. Add eggs one at a time, beating well after each addition. Beat in vanilla.\n5. Reduce mixer speed to low. Add flour mixture and mix just until combined — do not overmix.\n6. Fold in chocolate chips by hand with a spatula.\n7. Drop rounded tablespoons of dough onto prepared baking sheets, spacing 2 inches apart.\n8. Bake 9-11 minutes until edges are golden but centers still look slightly underdone. They will firm up as they cool.\n9. Cool on baking sheet 5 minutes before transferring to a wire rack.\n\nMakes: approximately 48 cookies\nTotal time: 30 minutes active + 11 minutes baking per batch\nEquipment: stand mixer or hand mixer, baking sheets, wire cooling rack"
+  },
+  {
+    "id": "r06",
+    "label": "Uncommon ingredients — Miso-Glazed Black Cod",
+    "format": "clean",
+    "cuisine": "Japanese",
+    "difficulty": "intermediate",
+    "text": "Miso-Glazed Black Cod (Sablefish)\n\nIngredients:\n- 4 black cod fillets (about 6 oz each), also called sablefish\n- 1/2 cup white miso (shiro miso)\n- 1/4 cup mirin\n- 1/4 cup sake\n- 3 tbsp sugar\n- Pickled ginger for serving\n- Steamed rice for serving\n\nInstructions:\n1. Make the marinade: combine miso, mirin, sake, and sugar in a small saucepan. Heat over medium-low, stirring, until sugar dissolves (2-3 minutes). Do not boil. Cool completely.\n2. Pat cod fillets dry. Place in a shallow dish or zip-lock bag. Pour cooled marinade over fish. Marinate in refrigerator for 2-3 days for best results (minimum 24 hours).\n3. When ready to cook, remove cod from marinade and scrape off excess (do not rinse). The miso will burn if too thick.\n4. Set oven to broil. Place fillets on a foil-lined, lightly oiled baking sheet.\n5. Broil 6-8 inches from heat source for 6-8 minutes until fish is caramelized and just cooked through. Watch carefully — miso burns fast.\n6. Serve immediately with pickled ginger and rice.\n\nTotal time: 30 minutes active, 2-3 days marinade\nServes: 4\nEquipment: small saucepan, baking sheet"
+  },
+  {
+    "id": "r07",
+    "label": "Clearly vegan / untagged — Dal Tadka",
+    "format": "clean",
+    "cuisine": "Indian",
+    "difficulty": "beginner",
+    "text": "Dal Tadka\n\nIngredients:\n- 1 cup red lentils (masoor dal), rinsed\n- 3 cups water\n- 1 medium tomato, diced\n- 1/2 tsp turmeric\n- Salt to taste\n\nFor the tadka (tempering):\n- 2 tbsp coconut oil\n- 1 tsp cumin seeds\n- 1/2 tsp mustard seeds\n- 1 medium onion, finely diced\n- 4 cloves garlic, minced\n- 1 green chili, slit\n- 1 tsp coriander powder\n- 1/2 tsp cumin powder\n- 1/4 tsp cayenne\n- Fresh cilantro for garnish\n- Lemon juice to finish\n\nInstructions:\n1. Combine lentils, water, tomato, turmeric, and salt in a pot. Bring to a boil, skim foam, then reduce heat and simmer 20-25 minutes until lentils are completely soft and falling apart. Add more water if it thickens too much.\n2. For the tadka: heat coconut oil in a small pan over medium-high heat. Add mustard seeds and wait until they pop. Add cumin seeds; let sizzle 15 seconds. Add onion; cook until golden, 7-8 minutes. Add garlic and chili; cook 1 minute. Add powdered spices; stir 30 seconds.\n3. Pour the hot tadka over the lentils. Stir to combine. Taste and adjust salt and lemon juice.\n4. Garnish with fresh cilantro. Serve with rice or roti.\n\nTotal time: 40 minutes\nServes: 3-4"
+  },
+  {
+    "id": "r08",
+    "label": "Equipment-heavy — Sous Vide Steak",
+    "format": "clean",
+    "cuisine": "American",
+    "difficulty": "intermediate",
+    "text": "Sous Vide Ribeye Steak\n\nIngredients:\n- 2 ribeye steaks, 1.5 inches thick (about 12 oz each)\n- 2 tsp kosher salt\n- 1 tsp black pepper\n- 2 sprigs fresh thyme\n- 2 cloves garlic, smashed\n- 2 tbsp unsalted butter\n- 1 tbsp neutral oil (for searing)\n\nInstructions:\n1. Season steaks generously with salt and pepper on both sides at least 45 minutes before cooking (or up to overnight in the fridge uncovered).\n2. Set sous vide circulator to 130°F (54°C) for medium-rare. Preheat your water bath.\n3. Place each steak in a vacuum seal bag with a sprig of thyme and a clove of garlic. Vacuum seal.\n4. Submerge bags in water bath. Cook 1 to 4 hours (1 hour minimum for 1.5-inch steaks).\n5. Remove steaks from bags and pat completely dry with paper towels. Moisture is the enemy of a good sear.\n6. Heat a cast iron skillet over the highest heat possible until smoking. Add neutral oil.\n7. Sear steaks 45-60 seconds per side until a deep brown crust forms. Add butter, thyme, and garlic during the last 30 seconds; baste continuously.\n8. Rest 5 minutes before serving.\n\nTotal time: 1.5-5 hours\nServes: 2\nEquipment: sous vide circulator, vacuum sealer, cast iron skillet"
+  },
+  {
+    "id": "r09",
+    "label": "Simple / fast — Avocado Toast",
+    "format": "clean",
+    "cuisine": "American",
+    "difficulty": "beginner",
+    "text": "Avocado Toast\n\nIngredients:\n- 2 slices sourdough bread\n- 1 ripe avocado\n- 1/2 lemon, juiced\n- 1/4 tsp red pepper flakes\n- Flaky sea salt\n- Black pepper\n- Optional toppings: 2 soft-boiled or poached eggs, everything bagel seasoning, cherry tomatoes, microgreens\n\nInstructions:\n1. Toast the bread until golden and crispy.\n2. Halve the avocado, remove the pit, and scoop the flesh into a bowl. Add lemon juice, a pinch of flaky salt, and black pepper. Mash to your preferred texture — chunky or smooth.\n3. Spread mashed avocado generously over the toast.\n4. Top with red pepper flakes, a pinch of flaky salt, and any optional toppings.\n5. Serve immediately.\n\nTotal time: 5 minutes\nServes: 1-2\nEquipment: toaster"
+  },
+  {
+    "id": "r10",
+    "label": "Multi-technique / intermediate — Shakshuka",
+    "format": "clean",
+    "cuisine": "Middle Eastern",
+    "difficulty": "intermediate",
+    "text": "Shakshuka\n\nIngredients:\n- 2 tbsp olive oil\n- 1 large onion, diced\n- 1 red bell pepper, diced\n- 4 cloves garlic, minced\n- 1 tsp cumin\n- 1 tsp paprika\n- 1/2 tsp coriander\n- Pinch cayenne\n- 1 can (28 oz) whole peeled tomatoes, crushed by hand\n- Salt and pepper to taste\n- 4-6 large eggs\n- 100g feta cheese, crumbled\n- Fresh parsley or cilantro, chopped\n- Crusty bread for serving\n\nInstructions:\n1. Heat olive oil in a large, deep skillet or braiser over medium heat. Add onion and bell pepper; cook until softened, 8-10 minutes.\n2. Add garlic and all spices; cook 1 minute until fragrant.\n3. Add crushed tomatoes with their juices. Season with salt and pepper. Simmer 10-15 minutes until sauce thickens slightly.\n4. Make 4-6 wells in the sauce using the back of a spoon. Crack an egg into each well. Cover the skillet with a lid.\n5. Cook until whites are set but yolks are still runny, 5-8 minutes. Check frequently — they can overcook fast.\n6. Remove from heat. Scatter feta and fresh herbs over the top. Serve directly from the skillet with crusty bread.\n\nTotal time: 35 minutes\nServes: 2-3\nEquipment: large deep skillet with lid"
+  },
+  {
+    "id": "r11",
+    "label": "Asian / stir-fry technique — Kung Pao Chicken",
+    "format": "clean",
+    "cuisine": "Chinese",
+    "difficulty": "intermediate",
+    "text": "Kung Pao Chicken\n\nFor the chicken and marinade:\n- 1 lb boneless skinless chicken thighs, cut into 3/4-inch cubes\n- 1 tbsp soy sauce\n- 1 tbsp Shaoxing wine (or dry sherry)\n- 1 tsp cornstarch\n- 1 tsp sesame oil\n\nFor the sauce:\n- 2 tbsp soy sauce\n- 1 tbsp dark soy sauce\n- 1 tbsp Chinkiang black vinegar\n- 1 tbsp sugar\n- 1 tsp cornstarch\n- 2 tbsp water\n\nFor the stir-fry:\n- 3 tbsp neutral oil, divided\n- 8-10 dried Sichuan chilies, seeds shaken out\n- 1 tsp Sichuan peppercorns\n- 4 cloves garlic, minced\n- 1-inch ginger, minced\n- 3 scallions, cut into 1-inch pieces (white and green parts separated)\n- 1/2 cup roasted peanuts\n\nInstructions:\n1. Marinate chicken in soy sauce, Shaoxing wine, cornstarch, and sesame oil for 15 minutes.\n2. Mix all sauce ingredients together in a small bowl. Set aside.\n3. Heat wok over highest heat until smoking. Add 2 tbsp oil. Sear chicken in a single layer without stirring for 1 minute, then stir-fry until cooked through, 2-3 more minutes. Remove from wok.\n4. Add remaining 1 tbsp oil to wok. Add dried chilies and Sichuan peppercorns; stir-fry 15-20 seconds until fragrant and darkened (not burnt). Add garlic, ginger, and white parts of scallions; stir-fry 30 seconds.\n5. Return chicken to wok. Pour sauce over everything. Toss until sauce thickens and coats the chicken, 30-60 seconds.\n6. Add peanuts and green scallion parts. Toss once. Serve immediately over steamed rice.\n\nTotal time: 30 minutes\nServes: 2-3\nEquipment: wok"
+  },
+  {
+    "id": "r12",
+    "label": "Gluten-free / clearly tagged — Lemon Herb Baked Salmon",
+    "format": "clean",
+    "cuisine": "American",
+    "difficulty": "beginner",
+    "text": "Lemon Herb Baked Salmon (Gluten-Free, Dairy-Free)\n\nIngredients:\n- 4 salmon fillets (about 6 oz each), skin-on\n- 3 tbsp olive oil\n- 3 cloves garlic, minced\n- Zest and juice of 1 lemon\n- 2 tbsp fresh dill, chopped (or 1 tsp dried)\n- 2 tbsp fresh parsley, chopped\n- 1/2 tsp salt\n- 1/4 tsp black pepper\n\nInstructions:\n1. Preheat oven to 400°F (200°C). Line a baking sheet with parchment paper or foil.\n2. Mix olive oil, garlic, lemon zest, lemon juice, dill, parsley, salt, and pepper together in a small bowl.\n3. Place salmon fillets skin-side down on the prepared baking sheet. Spoon the herb mixture over each fillet.\n4. Bake 12-15 minutes until salmon flakes easily with a fork. Internal temperature should read 145°F.\n5. Serve immediately with lemon wedges and your choice of sides.\n\nTotal time: 25 minutes\nServes: 4\nEquipment: baking sheet, oven thermometer optional"
+  },
+  {
+    "id": "r13",
+    "label": "Dessert / temperature-sensitive — Creme Brulee",
+    "format": "clean",
+    "cuisine": "French",
+    "difficulty": "advanced",
+    "text": "Classic Crème Brûlée\n\nIngredients:\n- 2 cups (480ml) heavy cream\n- 1 vanilla bean, split and scraped (or 1 tsp pure vanilla extract)\n- 5 large egg yolks\n- 1/2 cup (100g) granulated sugar, divided\n- Pinch of salt\n- 4-6 tsp sugar (for the brulee topping, about 1 tsp per ramekin)\n\nInstructions:\n1. Preheat oven to 325°F (165°C). Place 4-6 ramekins in a deep baking dish.\n2. Heat cream with vanilla bean and scraped seeds in a saucepan over medium heat until steaming — do not boil. Remove from heat, let steep 15 minutes. Discard vanilla pod.\n3. Whisk egg yolks with 1/4 cup of the sugar and salt until pale and slightly thickened.\n4. Slowly pour the warm cream into the yolk mixture in a thin stream, whisking constantly — this is tempering. If you add it too fast the eggs will scramble.\n5. Strain custard through a fine mesh sieve. Skim any foam from the surface.\n6. Pour custard into ramekins, filling about 3/4 full. Pour enough hot water into the baking dish to reach halfway up the sides of the ramekins (bain-marie).\n7. Bake 30-40 minutes until custard is just set — it should jiggle like Jell-O in the center when you shake the pan. The edges should not be puffed or cracked.\n8. Remove ramekins from water bath. Cool to room temperature, then refrigerate at least 4 hours, up to 2 days.\n9. When ready to serve: sprinkle 1 tsp sugar evenly over each custard. Using a kitchen torch, caramelize the sugar in a circular motion until deep amber. Serve immediately.\n\nTotal time: 1 hour active + 4 hours chill\nServes: 4-6\nEquipment: ramekins, deep baking dish, fine mesh sieve, kitchen torch"
+  },
+  {
+    "id": "r14",
+    "label": "Mexican / layered steps — Chicken Enchiladas",
+    "format": "clean",
+    "cuisine": "Mexican",
+    "difficulty": "intermediate",
+    "text": "Chicken Enchiladas with Red Sauce\n\nFor the red enchilada sauce:\n- 3 tbsp neutral oil\n- 3 tbsp all-purpose flour\n- 3 tbsp chili powder\n- 1 tsp cumin\n- 1/2 tsp garlic powder\n- 2 cups chicken stock\n- 1/2 tsp salt\n\nFor the filling:\n- 2 cups shredded cooked chicken (rotisserie works great)\n- 1 cup shredded Mexican cheese blend, plus more for topping\n- 1/2 cup sour cream\n- 1/4 cup green onions, sliced\n- Salt and pepper\n\nFor assembly:\n- 8 medium flour tortillas (8-inch)\n- Remaining enchilada sauce\n- Remaining cheese\n\nToppings:\n- Sour cream, sliced avocado, fresh cilantro, lime wedges\n\nInstructions:\n1. Make the sauce: heat oil in a saucepan over medium heat. Whisk in flour and cook 1-2 minutes. Add chili powder, cumin, garlic powder; cook 30 seconds. Whisk in stock gradually until smooth. Simmer 5-7 minutes until slightly thickened. Season with salt.\n2. Make the filling: combine chicken, 1 cup cheese, sour cream, and green onions. Season.\n3. Preheat oven to 375°F. Spread 1/2 cup enchilada sauce on the bottom of a 9x13 baking dish.\n4. Dip each tortilla briefly in the remaining sauce. Place about 1/3 cup filling down the center, roll tightly, place seam-side down in the dish.\n5. Pour remaining sauce over the enchiladas. Top with remaining cheese.\n6. Cover with foil and bake 20 minutes. Uncover and bake another 10 minutes until cheese is bubbly.\n7. Let cool 5 minutes before serving with toppings.\n\nTotal time: 50 minutes\nServes: 4\nEquipment: saucepan, 9x13 baking dish"
+  },
+  {
+    "id": "r15",
+    "label": "Fermented / long process — Classic Sourdough Bread",
+    "format": "clean",
+    "cuisine": "American",
+    "difficulty": "advanced",
+    "text": "Classic Sourdough Bread\n\nIngredients:\n- 450g bread flour\n- 325g water, room temperature (divided: 300g + 25g for salt mix)\n- 100g active sourdough starter (100% hydration, recently fed)\n- 9g fine sea salt\n\nInstructions (Day 1 evening):\n1. Mix 300g water and starter together. Add flour and mix until no dry flour remains. Cover and rest 30-60 minutes (autolyse).\n2. Dissolve salt in remaining 25g water. Add to dough and incorporate by squeezing through your fingers until fully absorbed.\n3. Over the next 4 hours, perform 4 sets of stretch and folds, 45 minutes apart. Each set: grab one side of the dough, stretch it up, fold over. Rotate bowl 90 degrees and repeat — 4 folds per set.\n4. After the final fold, let dough rise until it has grown about 50-75% and looks airy. (Timing varies — 3-5 hours total at 75°F depending on your starter activity.)\n5. Shape: turn dough onto an unfloured surface. Pre-shape into a round, rest 20 minutes. Then do a final shape (batard or boule), building surface tension.\n6. Place seam-side up in a floured banneton or a bowl lined with a well-floured kitchen towel. Cover and refrigerate overnight (8-16 hours).\n\nInstructions (Day 2):\n7. Place a Dutch oven in your oven. Preheat to 500°F (260°C) for at least 1 hour.\n8. Turn dough onto parchment paper. Score the top with a lame or sharp razor blade at a 30-45 degree angle.\n9. Carefully lower dough (on parchment) into the screaming-hot Dutch oven. Cover and bake 20 minutes.\n10. Remove lid, reduce oven to 450°F, bake another 20-25 minutes until deep mahogany crust forms. Internal temperature should reach 205-210°F.\n11. Cool on a wire rack at least 1 hour before cutting. The inside continues to cook as it cools.\n\nTotal time: 24-36 hours\nServes: 1 loaf\nEquipment: Dutch oven, banneton or bowl, bench scraper, lame or razor blade, kitchen thermometer"
+  }
+]

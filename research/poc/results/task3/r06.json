@@ -1,0 +1,83 @@
+{
+  "recipe_id": "r06",
+  "recipe_label": "Uncommon ingredients \u2014 Miso-Glazed Black Cod",
+  "task": "task3",
+  "substitution_applied": "rice wine vinegar (or dry white wine)",
+  "raw_response": "{\n  \"substitution_notes\": \"Mirin was replaced with rice wine vinegar (or dry white wine) to maintain the necessary acidity and liquid volume. The quantity remains 1/4 cup, and the cooking steps do not require significant changes.\",\n  \"id\": \"\",\n  \"title\": \"Miso-Glazed Black Cod (Sablefish)\",\n  \"cuisine\": \"Japanese\",\n  \"difficulty_score\": 2,\n  \"techniques\": [\n    \"simmer\",\n    \"marinate\",\n    \"broil\"\n  ],\n  \"ingredients\": [\n    {\n      \"id\": \"black-cod-fillets\",\n      \"name\": \"black cod fillets\",\n      \"quantity\": 4,\n      \"unit\": null\n    },\n    {\n      \"id\": \"white-miso\",\n      \"name\": \"white miso\",\n      \"quantity\": 0.5,\n      \"unit\": \"cup\"\n    },\n    {\n      \"id\": \"rice-wine-vinegar\",\n      \"name\": \"rice wine vinegar (or dry white wine)\",\n      \"quantity\": 0.25,\n      \"unit\": \"cup\"\n    },\n    {\n      \"id\": \"sake\",\n      \"name\": \"sake\",\n      \"quantity\": 0.25,\n      \"unit\": \"cup\"\n    },\n    {\n      \"id\": \"sugar\",\n      \"name\": \"sugar\",\n      \"quantity\": 3,\n      \"unit\": \"tbsp\"\n    },\n    {\n      \"id\": \"pickled-ginger\",\n      \"name\": \"pickled ginger\",\n      \"quantity\": null,\n      \"unit\": \"for serving\"\n    },\n    {\n      \"id\": \"rice\",\n      \"name\": \"steamed rice\",\n      \"quantity\": null,\n      \"unit\": \"for serving\"\n    }\n  ],\n  \"steps\": [\n    \"Make the marinade: combine miso, rice wine vinegar (or dry white wine), sake, and sugar in a small saucepan. Heat over medium-low, stirring, until sugar dissolves (2-3 minutes). Do not boil. Cool completely.\",\n    \"Pat cod fillets dry. Place in a shallow dish or zip-lock bag. Pour cooled marinade over fish. Marinate in refrigerator for 2-3 days for best results (minimum 24 hours).\",\n    \"When ready to cook, remove cod from marinade and scrape off excess (do not rinse). The miso will burn if too thick.\",\n    \"Set oven to broil. Place fillets on a foil-lined, lightly oiled baking sheet.\",\n    \"Broil 6-8 inches from heat source for 6-8 minutes until fish is caramelized and just cooked through. Watch carefully \u2014 miso burns fast.\",\n    \"Serve immediately with pickled ginger and rice.\"\n  ],\n  \"equipment\": [\n    \"small saucepan\",\n    \"baking sheet\"\n  ],\n  \"dietary_tags\": [\n    \"gluten-free\",\n    \"nut-free\"\n  ],\n  \"total_time_minutes\": 30\n}",
+  "parsed": {
+    "substitution_notes": "Mirin was replaced with rice wine vinegar (or dry white wine) to maintain the necessary acidity and liquid volume. The quantity remains 1/4 cup, and the cooking steps do not require significant changes.",
+    "id": "",
+    "title": "Miso-Glazed Black Cod (Sablefish)",
+    "cuisine": "Japanese",
+    "difficulty_score": 2,
+    "techniques": [
+      "simmer",
+      "marinate",
+      "broil"
+    ],
+    "ingredients": [
+      {
+        "id": "black-cod-fillets",
+        "name": "black cod fillets",
+        "quantity": 4,
+        "unit": null
+      },
+      {
+        "id": "white-miso",
+        "name": "white miso",
+        "quantity": 0.5,
+        "unit": "cup"
+      },
+      {
+        "id": "rice-wine-vinegar",
+        "name": "rice wine vinegar (or dry white wine)",
+        "quantity": 0.25,
+        "unit": "cup"
+      },
+      {
+        "id": "sake",
+        "name": "sake",
+        "quantity": 0.25,
+        "unit": "cup"
+      },
+      {
+        "id": "sugar",
+        "name": "sugar",
+        "quantity": 3,
+        "unit": "tbsp"
+      },
+      {
+        "id": "pickled-ginger",
+        "name": "pickled ginger",
+        "quantity": null,
+        "unit": "for serving"
+      },
+      {
+        "id": "rice",
+        "name": "steamed rice",
+        "quantity": null,
+        "unit": "for serving"
+      }
+    ],
+    "steps": [
+      "Make the marinade: combine miso, rice wine vinegar (or dry white wine), sake, and sugar in a small saucepan. Heat over medium-low, stirring, until sugar dissolves (2-3 minutes). Do not boil. Cool completely.",
+      "Pat cod fillets dry. Place in a shallow dish or zip-lock bag. Pour cooled marinade over fish. Marinate in refrigerator for 2-3 days for best results (minimum 24 hours).",
+      "When ready to cook, remove cod from marinade and scrape off excess (do not rinse). The miso will burn if too thick.",
+      "Set oven to broil. Place fillets on a foil-lined, lightly oiled baking sheet.",
+      "Broil 6-8 inches from heat source for 6-8 minutes until fish is caramelized and just cooked through. Watch carefully \u2014 miso burns fast.",
+      "Serve immediately with pickled ginger and rice."
+    ],
+    "equipment": [
+      "small saucepan",
+      "baking sheet"
+    ],
+    "dietary_tags": [
+      "gluten-free",
+      "nut-free"
+    ],
+    "total_time_minutes": 30
+  },
+  "parse_error": null,
+  "elapsed_sec": 32.96,
+  "eval_count": 701
+}

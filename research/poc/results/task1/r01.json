@@ -1,0 +1,93 @@
+{
+  "recipe_id": "r01",
+  "recipe_label": "Simple / well-structured \u2014 Garlic Butter Pasta",
+  "task": "task1",
+  "raw_response": "{\n  \"id\": \"\",\n  \"title\": \"Garlic Butter Pasta\",\n  \"cuisine\": \"Italian\",\n  \"difficulty_score\": 2,\n  \"techniques\": [\"boil\", \"saut\u00e9\", \"toss\"],\n  \"ingredients\": [\n    {\"id\": \"spaghetti\", \"name\": \"spaghetti\", \"quantity\": 200, \"unit\": \"g\"},\n    {\"id\": \"garlic-clove\", \"name\": \"garlic\", \"quantity\": 4, \"unit\": \"cloves\"},\n    {\"id\": \"unsalted-butter\", \"name\": \"unsalted butter\", \"quantity\": 3, \"unit\": \"tbsp\"},\n    {\"id\": \"olive-oil\", \"name\": \"olive oil\", \"quantity\": 2, \"unit\": \"tbsp\"},\n    {\"id\": \"red-pepper-flakes\", \"name\": \"red pepper flakes\", \"quantity\": 0.25, \"unit\": \"tsp\"},\n    {\"id\": \"salt\", \"name\": \"salt\", \"quantity\": null, \"unit\": null},\n    {\"id\": \"black-pepper\", \"name\": \"black pepper\", \"quantity\": null, \"unit\": null},\n    {\"id\": \"fresh-parsley\", \"name\": \"fresh parsley\", \"quantity\": null, \"unit\": \"handful\"},\n    {\"id\": \"parmesan-cheese\", \"name\": \"parmesan cheese\", \"quantity\": null, \"unit\": \"grated\"}\n  ],\n  \"steps\": [\n    \"Bring a large pot of salted water to a boil. Cook spaghetti according to package directions until al dente. Reserve 1/2 cup pasta water before draining.\",\n    \"While pasta cooks, heat olive oil in a large skillet over medium heat. Add garlic and red pepper flakes; cook 1-2 minutes until fragrant, stirring constantly. Do not let garlic brown.\",\n    \"Add butter to skillet and let it melt.\",\n    \"Add drained pasta to the skillet. Toss to coat, adding pasta water a splash at a time to loosen the sauce.\",\n    \"Season with salt and pepper. Serve topped with parsley and Parmesan.\"\n  ],\n  \"equipment\": [\"large pot\", \"large skillet\"],\n  \"dietary_tags\": [\"vegetarian\", \"gluten-free\", \"nut-free\"],\n  \"total_time_minutes\": 20\n}",
+  "parsed": {
+    "id": "",
+    "title": "Garlic Butter Pasta",
+    "cuisine": "Italian",
+    "difficulty_score": 2,
+    "techniques": [
+      "boil",
+      "saut\u00e9",
+      "toss"
+    ],
+    "ingredients": [
+      {
+        "id": "spaghetti",
+        "name": "spaghetti",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "id": "garlic-clove",
+        "name": "garlic",
+        "quantity": 4,
+        "unit": "cloves"
+      },
+      {
+        "id": "unsalted-butter",
+        "name": "unsalted butter",
+        "quantity": 3,
+        "unit": "tbsp"
+      },
+      {
+        "id": "olive-oil",
+        "name": "olive oil",
+        "quantity": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "red-pepper-flakes",
+        "name": "red pepper flakes",
+        "quantity": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "id": "salt",
+        "name": "salt",
+        "quantity": null,
+        "unit": null
+      },
+      {
+        "id": "black-pepper",
+        "name": "black pepper",
+        "quantity": null,
+        "unit": null
+      },
+      {
+        "id": "fresh-parsley",
+        "name": "fresh parsley",
+        "quantity": null,
+        "unit": "handful"
+      },
+      {
+        "id": "parmesan-cheese",
+        "name": "parmesan cheese",
+        "quantity": null,
+        "unit": "grated"
+      }
+    ],
+    "steps": [
+      "Bring a large pot of salted water to a boil. Cook spaghetti according to package directions until al dente. Reserve 1/2 cup pasta water before draining.",
+      "While pasta cooks, heat olive oil in a large skillet over medium heat. Add garlic and red pepper flakes; cook 1-2 minutes until fragrant, stirring constantly. Do not let garlic brown.",
+      "Add butter to skillet and let it melt.",
+      "Add drained pasta to the skillet. Toss to coat, adding pasta water a splash at a time to loosen the sauce.",
+      "Season with salt and pepper. Serve topped with parsley and Parmesan."
+    ],
+    "equipment": [
+      "large pot",
+      "large skillet"
+    ],
+    "dietary_tags": [
+      "vegetarian",
+      "gluten-free",
+      "nut-free"
+    ],
+    "total_time_minutes": 20
+  },
+  "parse_error": null,
+  "elapsed_sec": 24.0,
+  "eval_count": 527
+}

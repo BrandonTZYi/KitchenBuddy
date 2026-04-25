@@ -1,0 +1,33 @@
+{
+  "recipe_id": "r03",
+  "recipe_label": "Vague quantities \u2014 Grandma's Tomato Soup",
+  "task": "task2",
+  "missing_ingredient": "heavy cream",
+  "raw_response": "{\n  \"missing_ingredient\": \"heavy cream\",\n  \"substitutions\": [\n    {\n      \"substitute\": \"full-fat coconut milk\",\n      \"quantity_adjustment\": \"use same amount (a splash)\",\n      \"impact\": \"Adds a creamy texture and subtle tropical sweetness, which pairs surprisingly well with tomatoes. Use unsweetened variety.\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"substitute\": \"Greek yogurt (plain, full-fat)\",\n      \"quantity_adjustment\": \"use same amount (a splash)\",\n      \"impact\": \"Provides tang and richness, giving the soup a slightly more acidic, yogurt-like finish. Stir in just before serving to prevent curdling.\",\n      \"confidence\": \"medium\"\n    },\n    {\n      \"substitute\": \"cashew cream (soaked cashews blended with water)\",\n      \"quantity_adjustment\": \"use same amount (a splash)\",\n      \"impact\": \"Creates a neutral, rich creaminess without dairy flavor. Soak cashews for at least 4 hours to ensure a smooth blend.\",\n      \"confidence\": \"medium\"\n    }\n  ]\n}",
+  "parsed": {
+    "missing_ingredient": "heavy cream",
+    "substitutions": [
+      {
+        "substitute": "full-fat coconut milk",
+        "quantity_adjustment": "use same amount (a splash)",
+        "impact": "Adds a creamy texture and subtle tropical sweetness, which pairs surprisingly well with tomatoes. Use unsweetened variety.",
+        "confidence": "high"
+      },
+      {
+        "substitute": "Greek yogurt (plain, full-fat)",
+        "quantity_adjustment": "use same amount (a splash)",
+        "impact": "Provides tang and richness, giving the soup a slightly more acidic, yogurt-like finish. Stir in just before serving to prevent curdling.",
+        "confidence": "medium"
+      },
+      {
+        "substitute": "cashew cream (soaked cashews blended with water)",
+        "quantity_adjustment": "use same amount (a splash)",
+        "impact": "Creates a neutral, rich creaminess without dairy flavor. Soak cashews for at least 4 hours to ensure a smooth blend.",
+        "confidence": "medium"
+      }
+    ]
+  },
+  "parse_error": null,
+  "elapsed_sec": 11.17,
+  "eval_count": 254
+}

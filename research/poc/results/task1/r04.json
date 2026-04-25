@@ -1,0 +1,146 @@
+{
+  "recipe_id": "r04",
+  "recipe_label": "Multi-component / advanced \u2014 Beef Bourguignon",
+  "task": "task1",
+  "raw_response": "{\n  \"id\": \"\",\n  \"title\": \"Beef Bourguignon\",\n  \"cuisine\": \"French\",\n  \"difficulty_score\": 3,\n  \"techniques\": [\"marinate\", \"braise\", \"caramelize\", \"saut\u00e9\", \"reduce\"],\n  \"ingredients\": [\n    {\"id\": \"beef-chuck\", \"name\": \"beef chuck\", \"quantity\": 2, \"unit\": \"lbs\"},\n    {\"id\": \"burgundy-wine\", \"name\": \"Burgundy or Pinot Noir\", \"quantity\": 1, \"unit\": \"bottle\"},\n    {\"id\": \"thick-cut-bacon\", \"name\": \"thick-cut bacon\", \"quantity\": 4, \"unit\": \"strips\"},\n    {\"id\": \"large-onion\", \"name\": \"large onion\", \"quantity\": 1, \"unit\": null},\n    {\"id\": \"carrot\", \"name\": \"carrots\", \"quantity\": 2, \"unit\": null},\n    {\"id\": \"garlic-clove\", \"name\": \"garlic\", \"quantity\": 4, \"unit\": \"cloves\"},\n    {\"id\": \"tomato-paste\", \"name\": \"tomato paste\", \"quantity\": 2, \"unit\": \"tbsp\"},\n    {\"id\": \"all-purpose-flour\", \"name\": \"all-purpose flour\", \"quantity\": 2, \"unit\": \"tbsp\"},\n    {\"id\": \"beef-stock\", \"name\": \"beef stock\", \"quantity\": 2, \"unit\": \"cups\"},\n    {\"id\": \"bouquet-garni\", \"name\": \"bouquet garni\", \"quantity\": 1, \"unit\": null},\n    {\"id\": \"salt\", \"name\": \"salt\", \"quantity\": null, \"unit\": null},\n    {\"id\": \"black-pepper\", \"name\": \"black pepper\", \"quantity\": null, \"unit\": null},\n    {\"id\": \"pearl-onion\", \"name\": \"pearl onions\", \"quantity\": 1, \"unit\": \"cup\"},\n    {\"id\": \"unsalted-butter\", \"name\": \"butter\", \"quantity\": 1, \"unit\": \"tbsp\"},\n    {\"id\": \"sugar\", \"name\": \"sugar\", \"quantity\": 1, \"unit\": \"tsp\"},\n    {\"id\": \"cremini-mushroom\", \"name\": \"cremini mushrooms\", \"quantity\": 8, \"unit\": \"oz\"},\n    {\"id\": \"olive-oil\", \"name\": \"olive oil\", \"quantity\": 1, \"unit\": \"tbsp\"}\n  ],\n  \"steps\": [\n    \"Marinate beef in the wine overnight with the onion, carrots, garlic, and bouquet garni. Remove beef and pat dry. Reserve marinade.\",\n    \"In a large Dutch oven over medium-high heat, cook lardons until crispy. Remove. In the rendered fat, brown the beef in batches \u2014 do not crowd the pan. Remove.\",\n    \"Add marinated vegetables to the pot; cook 5 minutes. Add tomato paste; cook 2 minutes. Add flour; stir to coat. Pour in reserved marinade and beef stock. Bring to a simmer.\",\n    \"Return beef and lardons to the pot. Cover and braise in a 325\u00b0F oven for 2.5-3 hours until beef is fork-tender.\",\n    \"Pearl onions: while braise cooks, caramelize pearl onions in butter with sugar and salt until golden.\",\n    \"Mushrooms: saut\u00e9 mushrooms in butter and oil over high heat until browned.\",\n    \"Remove beef from braise. Strain and reduce sauce on the stovetop until slightly thickened. Return beef, add pearl onions and mushrooms. Adjust seasoning.\",\n    \"Serve with crusty bread or mashed potatoes.\"\n  ],\n  \"equipment\": [\"Dutch oven\", \"large skillet\", \"oven\"],\n  \"dietary_tags\": [\"gluten-free\", \"nut-free\"],\n  \"total_time_minutes\": 240\n}",
+  "parsed": {
+    "id": "",
+    "title": "Beef Bourguignon",
+    "cuisine": "French",
+    "difficulty_score": 3,
+    "techniques": [
+      "marinate",
+      "braise",
+      "caramelize",
+      "saut\u00e9",
+      "reduce"
+    ],
+    "ingredients": [
+      {
+        "id": "beef-chuck",
+        "name": "beef chuck",
+        "quantity": 2,
+        "unit": "lbs"
+      },
+      {
+        "id": "burgundy-wine",
+        "name": "Burgundy or Pinot Noir",
+        "quantity": 1,
+        "unit": "bottle"
+      },
+      {
+        "id": "thick-cut-bacon",
+        "name": "thick-cut bacon",
+        "quantity": 4,
+        "unit": "strips"
+      },
+      {
+        "id": "large-onion",
+        "name": "large onion",
+        "quantity": 1,
+        "unit": null
+      },
+      {
+        "id": "carrot",
+        "name": "carrots",
+        "quantity": 2,
+        "unit": null
+      },
+      {
+        "id": "garlic-clove",
+        "name": "garlic",
+        "quantity": 4,
+        "unit": "cloves"
+      },
+      {
+        "id": "tomato-paste",
+        "name": "tomato paste",
+        "quantity": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "all-purpose-flour",
+        "name": "all-purpose flour",
+        "quantity": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "beef-stock",
+        "name": "beef stock",
+        "quantity": 2,
+        "unit": "cups"
+      },
+      {
+        "id": "bouquet-garni",
+        "name": "bouquet garni",
+        "quantity": 1,
+        "unit": null
+      },
+      {
+        "id": "salt",
+        "name": "salt",
+        "quantity": null,
+        "unit": null
+      },
+      {
+        "id": "black-pepper",
+        "name": "black pepper",
+        "quantity": null,
+        "unit": null
+      },
+      {
+        "id": "pearl-onion",
+        "name": "pearl onions",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      {
+        "id": "unsalted-butter",
+        "name": "butter",
+        "quantity": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "sugar",
+        "name": "sugar",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "cremini-mushroom",
+        "name": "cremini mushrooms",
+        "quantity": 8,
+        "unit": "oz"
+      },
+      {
+        "id": "olive-oil",
+        "name": "olive oil",
+        "quantity": 1,
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      "Marinate beef in the wine overnight with the onion, carrots, garlic, and bouquet garni. Remove beef and pat dry. Reserve marinade.",
+      "In a large Dutch oven over medium-high heat, cook lardons until crispy. Remove. In the rendered fat, brown the beef in batches \u2014 do not crowd the pan. Remove.",
+      "Add marinated vegetables to the pot; cook 5 minutes. Add tomato paste; cook 2 minutes. Add flour; stir to coat. Pour in reserved marinade and beef stock. Bring to a simmer.",
+      "Return beef and lardons to the pot. Cover and braise in a 325\u00b0F oven for 2.5-3 hours until beef is fork-tender.",
+      "Pearl onions: while braise cooks, caramelize pearl onions in butter with sugar and salt until golden.",
+      "Mushrooms: saut\u00e9 mushrooms in butter and oil over high heat until browned.",
+      "Remove beef from braise. Strain and reduce sauce on the stovetop until slightly thickened. Return beef, add pearl onions and mushrooms. Adjust seasoning.",
+      "Serve with crusty bread or mashed potatoes."
+    ],
+    "equipment": [
+      "Dutch oven",
+      "large skillet",
+      "oven"
+    ],
+    "dietary_tags": [
+      "gluten-free",
+      "nut-free"
+    ],
+    "total_time_minutes": 240
+  },
+  "parse_error": null,
+  "elapsed_sec": 38.45,
+  "eval_count": 877
+}

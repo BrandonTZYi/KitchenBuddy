@@ -1,0 +1,33 @@
+{
+  "recipe_id": "r14",
+  "recipe_label": "Mexican / layered steps \u2014 Chicken Enchiladas",
+  "task": "task2",
+  "missing_ingredient": "sour cream",
+  "raw_response": "{\n  \"missing_ingredient\": \"sour cream\",\n  \"substitutions\": [\n    {\n      \"substitute\": \"Greek yogurt (plain, full-fat)\",\n      \"quantity_adjustment\": \"use 1/2 cup\",\n      \"impact\": \"This is the closest substitute, providing similar tang and creaminess. Use full-fat to maintain the richness and prevent curdling.\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"substitute\": \"mayonnaise (full-fat)\",\n      \"quantity_adjustment\": \"use 1/2 cup\",\n      \"impact\": \"It will provide a creamy binder, but the flavor profile will be more tangy and less traditional Mexican. Add a squeeze of lime juice to balance the taste.\",\n      \"confidence\": \"medium\"\n    },\n    {\n      \"substitute\": \"crema Mexicana\",\n      \"quantity_adjustment\": \"use 1/2 cup\",\n      \"impact\": \"This is the most authentic substitute, as it is specifically designed for Mexican cuisine. If unavailable, use sour cream or Greek yogurt.\",\n      \"confidence\": \"high\"\n    }\n  ]\n}",
+  "parsed": {
+    "missing_ingredient": "sour cream",
+    "substitutions": [
+      {
+        "substitute": "Greek yogurt (plain, full-fat)",
+        "quantity_adjustment": "use 1/2 cup",
+        "impact": "This is the closest substitute, providing similar tang and creaminess. Use full-fat to maintain the richness and prevent curdling.",
+        "confidence": "high"
+      },
+      {
+        "substitute": "mayonnaise (full-fat)",
+        "quantity_adjustment": "use 1/2 cup",
+        "impact": "It will provide a creamy binder, but the flavor profile will be more tangy and less traditional Mexican. Add a squeeze of lime juice to balance the taste.",
+        "confidence": "medium"
+      },
+      {
+        "substitute": "crema Mexicana",
+        "quantity_adjustment": "use 1/2 cup",
+        "impact": "This is the most authentic substitute, as it is specifically designed for Mexican cuisine. If unavailable, use sour cream or Greek yogurt.",
+        "confidence": "high"
+      }
+    ]
+  },
+  "parse_error": null,
+  "elapsed_sec": 16.67,
+  "eval_count": 255
+}

@@ -1,0 +1,33 @@
+{
+  "recipe_id": "r09",
+  "recipe_label": "Simple / fast \u2014 Avocado Toast",
+  "task": "task2",
+  "missing_ingredient": "sourdough bread",
+  "raw_response": "{\n  \"missing_ingredient\": \"sourdough bread\",\n  \"substitutions\": [\n    {\n      \"substitute\": \"whole wheat bread or rustic Italian loaf\",\n      \"quantity_adjustment\": \"use 2 slices\",\n      \"impact\": \"These breads provide a similar hearty texture and slight tang, though the distinct sour notes of sourdough will be missed.\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"substitute\": \"ciabatta bread\",\n      \"quantity_adjustment\": \"use 2 slices\",\n      \"impact\": \"Ciabatta is softer and has a more open crumb structure, which works well for spreading but may be less sturdy than sourdough.\",\n      \"confidence\": \"medium\"\n    },\n    {\n      \"substitute\": \"baguette slices\",\n      \"quantity_adjustment\": \"use 2 slices\",\n      \"impact\": \"Baguette slices are crisp and chewy, offering a great contrast to the creamy avocado. They are excellent for toasting.\",\n      \"confidence\": \"medium\"\n    }\n  ]\n}",
+  "parsed": {
+    "missing_ingredient": "sourdough bread",
+    "substitutions": [
+      {
+        "substitute": "whole wheat bread or rustic Italian loaf",
+        "quantity_adjustment": "use 2 slices",
+        "impact": "These breads provide a similar hearty texture and slight tang, though the distinct sour notes of sourdough will be missed.",
+        "confidence": "high"
+      },
+      {
+        "substitute": "ciabatta bread",
+        "quantity_adjustment": "use 2 slices",
+        "impact": "Ciabatta is softer and has a more open crumb structure, which works well for spreading but may be less sturdy than sourdough.",
+        "confidence": "medium"
+      },
+      {
+        "substitute": "baguette slices",
+        "quantity_adjustment": "use 2 slices",
+        "impact": "Baguette slices are crisp and chewy, offering a great contrast to the creamy avocado. They are excellent for toasting.",
+        "confidence": "medium"
+      }
+    ]
+  },
+  "parse_error": null,
+  "elapsed_sec": 13.4,
+  "eval_count": 238
+}

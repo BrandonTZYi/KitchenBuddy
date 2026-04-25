@@ -1,0 +1,230 @@
+{
+  "version": "1.2",
+  "description": "Common ingredients tap-list for Kitchen Buddy onboarding. ~142 staples across 9 categories, trimmed to 15–20 items per category to reduce onboarding friction. Each item represents something a typical home cook is likely to already own.",
+  "categories": [
+    {
+      "id": "proteins",
+      "name": "Proteins",
+      "items": [
+        { "id": "eggs", "name": "Eggs" },
+        { "id": "boneless-skinless-chicken-breast", "name": "Chicken Breast" },
+        { "id": "chicken-thighs", "name": "Chicken Thighs" },
+        { "id": "ground-beef", "name": "Ground Beef" },
+        { "id": "ground-turkey", "name": "Ground Turkey" },
+        { "id": "pork-chops", "name": "Pork Chops" },
+        { "id": "bacon", "name": "Bacon" },
+        { "id": "italian-sausage", "name": "Italian Sausage" },
+        { "id": "deli-ham", "name": "Deli Ham" },
+        { "id": "hot-dogs", "name": "Hot Dogs" },
+        { "id": "salmon-fillet", "name": "Salmon Fillet" },
+        { "id": "shrimp", "name": "Shrimp" },
+        { "id": "canned-tuna", "name": "Canned Tuna" },
+        { "id": "canned-chickpeas", "name": "Canned Chickpeas" },
+        { "id": "firm-tofu", "name": "Firm Tofu" }
+      ]
+    },
+    {
+      "id": "dairy",
+      "name": "Dairy",
+      "items": [
+        { "id": "unsalted-butter", "name": "Butter" },
+        { "id": "whole-milk", "name": "Milk" },
+        { "id": "heavy-cream", "name": "Heavy Cream" },
+        { "id": "half-and-half", "name": "Half and Half" },
+        { "id": "parmesan-cheese", "name": "Parmesan Cheese" },
+        { "id": "shredded-mozzarella", "name": "Shredded Mozzarella" },
+        { "id": "shredded-cheddar", "name": "Shredded Cheddar" },
+        { "id": "cream-cheese", "name": "Cream Cheese" },
+        { "id": "feta-cheese", "name": "Feta Cheese" },
+        { "id": "ricotta-cheese", "name": "Ricotta Cheese" },
+        { "id": "sour-cream", "name": "Sour Cream" },
+        { "id": "greek-yogurt", "name": "Greek Yogurt" },
+        { "id": "cottage-cheese", "name": "Cottage Cheese" },
+        { "id": "evaporated-milk", "name": "Evaporated Milk" },
+        { "id": "american-cheese-slices", "name": "American Cheese Slices" }
+      ]
+    },
+    {
+      "id": "produce",
+      "name": "Produce",
+      "items": [
+        { "id": "yellow-onion", "name": "Yellow Onion" },
+        { "id": "garlic", "name": "Garlic" },
+        { "id": "green-onions", "name": "Green Onions" },
+        { "id": "fresh-ginger", "name": "Fresh Ginger" },
+        { "id": "lemon", "name": "Lemon" },
+        { "id": "lime", "name": "Lime" },
+        { "id": "cherry-tomatoes", "name": "Cherry Tomatoes" },
+        { "id": "avocado", "name": "Avocado" },
+        { "id": "red-bell-pepper", "name": "Red Bell Pepper" },
+        { "id": "jalapeno", "name": "Jalapeño" },
+        { "id": "broccoli", "name": "Broccoli" },
+        { "id": "white-mushrooms", "name": "White Mushrooms" },
+        { "id": "baby-spinach", "name": "Baby Spinach" },
+        { "id": "romaine-lettuce", "name": "Romaine Lettuce" },
+        { "id": "carrots", "name": "Carrots" },
+        { "id": "celery", "name": "Celery" },
+        { "id": "russet-potatoes", "name": "Russet Potatoes" },
+        { "id": "sweet-potatoes", "name": "Sweet Potatoes" }
+      ]
+    },
+    {
+      "id": "grains-and-starches",
+      "name": "Grains & Starches",
+      "items": [
+        { "id": "all-purpose-flour", "name": "All-Purpose Flour" },
+        { "id": "whole-wheat-flour", "name": "Whole Wheat Flour" },
+        { "id": "white-rice", "name": "White Rice" },
+        { "id": "brown-rice", "name": "Brown Rice" },
+        { "id": "quinoa", "name": "Quinoa" },
+        { "id": "rolled-oats", "name": "Rolled Oats" },
+        { "id": "spaghetti", "name": "Spaghetti" },
+        { "id": "penne-pasta", "name": "Penne Pasta" },
+        { "id": "egg-noodles", "name": "Egg Noodles" },
+        { "id": "sandwich-bread", "name": "Sandwich Bread" },
+        { "id": "flour-tortillas", "name": "Flour Tortillas" },
+        { "id": "corn-tortillas", "name": "Corn Tortillas" },
+        { "id": "plain-breadcrumbs", "name": "Plain Breadcrumbs" },
+        { "id": "panko-breadcrumbs", "name": "Panko Breadcrumbs" },
+        { "id": "couscous", "name": "Couscous" },
+        { "id": "cornmeal", "name": "Cornmeal" }
+      ]
+    },
+    {
+      "id": "pantry-and-canned-goods",
+      "name": "Pantry & Canned Goods",
+      "items": [
+        { "id": "extra-virgin-olive-oil", "name": "Olive Oil" },
+        { "id": "vegetable-oil", "name": "Vegetable Oil" },
+        { "id": "cooking-spray", "name": "Cooking Spray" },
+        { "id": "canned-diced-tomatoes", "name": "Canned Diced Tomatoes" },
+        { "id": "tomato-paste", "name": "Tomato Paste" },
+        { "id": "jarred-marinara-sauce", "name": "Jarred Marinara Sauce" },
+        { "id": "chicken-broth", "name": "Chicken Broth" },
+        { "id": "beef-broth", "name": "Beef Broth" },
+        { "id": "vegetable-broth", "name": "Vegetable Broth" },
+        { "id": "coconut-milk", "name": "Coconut Milk" },
+        { "id": "canned-black-beans", "name": "Canned Black Beans" },
+        { "id": "soy-sauce", "name": "Soy Sauce" },
+        { "id": "sesame-oil", "name": "Sesame Oil" },
+        { "id": "honey", "name": "Honey" },
+        { "id": "maple-syrup", "name": "Maple Syrup" },
+        { "id": "peanut-butter", "name": "Peanut Butter" },
+        { "id": "almonds", "name": "Almonds" },
+        { "id": "walnuts", "name": "Walnuts" }
+      ]
+    },
+    {
+      "id": "condiments-and-acids",
+      "name": "Condiments & Acids",
+      "items": [
+        { "id": "ketchup", "name": "Ketchup" },
+        { "id": "mayonnaise", "name": "Mayonnaise" },
+        { "id": "dijon-mustard", "name": "Dijon Mustard" },
+        { "id": "yellow-mustard", "name": "Yellow Mustard" },
+        { "id": "bbq-sauce", "name": "BBQ Sauce" },
+        { "id": "hot-sauce", "name": "Hot Sauce" },
+        { "id": "sriracha", "name": "Sriracha" },
+        { "id": "teriyaki-sauce", "name": "Teriyaki Sauce" },
+        { "id": "hoisin-sauce", "name": "Hoisin Sauce" },
+        { "id": "salsa", "name": "Salsa" },
+        { "id": "worcestershire-sauce", "name": "Worcestershire Sauce" },
+        { "id": "apple-cider-vinegar", "name": "Apple Cider Vinegar" },
+        { "id": "red-wine-vinegar", "name": "Red Wine Vinegar" },
+        { "id": "balsamic-vinegar", "name": "Balsamic Vinegar" },
+        { "id": "rice-vinegar", "name": "Rice Vinegar" }
+      ]
+    },
+    {
+      "id": "baking",
+      "name": "Baking",
+      "items": [
+        { "id": "baking-powder", "name": "Baking Powder" },
+        { "id": "baking-soda", "name": "Baking Soda" },
+        { "id": "active-dry-yeast", "name": "Active Dry Yeast" },
+        { "id": "cornstarch", "name": "Cornstarch" },
+        { "id": "cream-of-tartar", "name": "Cream of Tartar" },
+        { "id": "white-sugar", "name": "White Sugar" },
+        { "id": "brown-sugar", "name": "Brown Sugar" },
+        { "id": "powdered-sugar", "name": "Powdered Sugar" },
+        { "id": "molasses", "name": "Molasses" },
+        { "id": "sweetened-condensed-milk", "name": "Sweetened Condensed Milk" },
+        { "id": "vanilla-extract", "name": "Vanilla Extract" },
+        { "id": "almond-extract", "name": "Almond Extract" },
+        { "id": "cocoa-powder", "name": "Cocoa Powder" },
+        { "id": "chocolate-chips", "name": "Chocolate Chips" },
+        { "id": "vegetable-shortening", "name": "Vegetable Shortening" }
+      ]
+    },
+    {
+      "id": "spices-and-herbs",
+      "name": "Spices & Herbs",
+      "items": [
+        { "id": "kosher-salt", "name": "Kosher Salt" },
+        { "id": "black-pepper", "name": "Black Pepper" },
+        { "id": "red-pepper-flakes", "name": "Red Pepper Flakes" },
+        { "id": "cayenne-pepper", "name": "Cayenne Pepper" },
+        { "id": "garlic-powder", "name": "Garlic Powder" },
+        { "id": "onion-powder", "name": "Onion Powder" },
+        { "id": "paprika", "name": "Paprika" },
+        { "id": "smoked-paprika", "name": "Smoked Paprika" },
+        { "id": "cumin", "name": "Cumin" },
+        { "id": "chili-powder", "name": "Chili Powder" },
+        { "id": "curry-powder", "name": "Curry Powder" },
+        { "id": "turmeric", "name": "Turmeric" },
+        { "id": "ground-ginger", "name": "Ground Ginger" },
+        { "id": "cinnamon", "name": "Cinnamon" },
+        { "id": "nutmeg", "name": "Nutmeg" },
+        { "id": "dried-oregano", "name": "Dried Oregano" },
+        { "id": "dried-thyme", "name": "Dried Thyme" },
+        { "id": "dried-rosemary", "name": "Dried Rosemary" },
+        { "id": "italian-seasoning", "name": "Italian Seasoning" },
+        { "id": "bay-leaves", "name": "Bay Leaves" }
+      ]
+    },
+    {
+      "id": "frozen",
+      "name": "Frozen",
+      "items": [
+        { "id": "frozen-chicken-breast", "name": "Frozen Chicken Breast" },
+        { "id": "frozen-shrimp", "name": "Frozen Shrimp" },
+        { "id": "frozen-fish-fillets", "name": "Frozen Fish Fillets" },
+        { "id": "frozen-peas", "name": "Frozen Peas" },
+        { "id": "frozen-corn", "name": "Frozen Corn" },
+        { "id": "frozen-broccoli", "name": "Frozen Broccoli" },
+        { "id": "frozen-spinach", "name": "Frozen Spinach" },
+        { "id": "frozen-edamame", "name": "Frozen Edamame" },
+        { "id": "frozen-mixed-vegetables", "name": "Frozen Mixed Vegetables" },
+        { "id": "frozen-blueberries", "name": "Frozen Blueberries" }
+      ]
+    },
+    {
+      "id": "fresh-herbs",
+      "name": "Fresh Herbs",
+      "items": [
+        { "id": "fresh-parsley", "name": "Fresh Parsley" },
+        { "id": "fresh-cilantro", "name": "Fresh Cilantro" },
+        { "id": "fresh-basil", "name": "Fresh Basil" },
+        { "id": "fresh-thyme", "name": "Fresh Thyme" },
+        { "id": "fresh-rosemary", "name": "Fresh Rosemary" },
+        { "id": "fresh-mint", "name": "Fresh Mint" }
+      ]
+    },
+    {
+      "id": "international-pantry",
+      "name": "International Pantry",
+      "items": [
+        { "id": "soy-sauce", "name": "Soy Sauce" },
+        { "id": "fish-sauce", "name": "Fish Sauce" },
+        { "id": "oyster-sauce", "name": "Oyster Sauce" },
+        { "id": "hoisin-sauce", "name": "Hoisin Sauce" },
+        { "id": "mirin", "name": "Mirin" },
+        { "id": "white-miso", "name": "White Miso" },
+        { "id": "gochujang", "name": "Gochujang" },
+        { "id": "green-curry-paste", "name": "Green Curry Paste" },
+        { "id": "tamarind-paste", "name": "Tamarind Paste" },
+        { "id": "five-spice-powder", "name": "Five-Spice Powder" }
+      ]
+    }
+  ]
+}

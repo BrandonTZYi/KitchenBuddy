@@ -1,0 +1,27 @@
+{
+  "recipe_id": "r06",
+  "recipe_label": "Uncommon ingredients \u2014 Miso-Glazed Black Cod",
+  "task": "task2",
+  "missing_ingredient": "mirin",
+  "raw_response": "{\n  \"missing_ingredient\": \"mirin\",\n  \"substitutions\": [\n    {\n      \"substitute\": \"rice wine vinegar (or dry white wine)\",\n      \"quantity_adjustment\": \"use 1/4 cup\",\n      \"impact\": \"This will provide the necessary sweetness and acidity, though the flavor will be less complex and less 'umami' than mirin. Use a dry, neutral white wine if vinegar is unavailable.\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"substitute\": \"a mix of liquid sweetener and acid (e.g., 2 tbsp honey + 1 tbsp lemon juice)\",\n      \"quantity_adjustment\": \"use same total volume (1/4 cup)\",\n      \"impact\": \"This combination mimics the sweetness and tang, but the flavor profile will be sharper and less balanced than the original recipe.\",\n      \"confidence\": \"medium\"\n    }\n  ]\n}",
+  "parsed": {
+    "missing_ingredient": "mirin",
+    "substitutions": [
+      {
+        "substitute": "rice wine vinegar (or dry white wine)",
+        "quantity_adjustment": "use 1/4 cup",
+        "impact": "This will provide the necessary sweetness and acidity, though the flavor will be less complex and less 'umami' than mirin. Use a dry, neutral white wine if vinegar is unavailable.",
+        "confidence": "high"
+      },
+      {
+        "substitute": "a mix of liquid sweetener and acid (e.g., 2 tbsp honey + 1 tbsp lemon juice)",
+        "quantity_adjustment": "use same total volume (1/4 cup)",
+        "impact": "This combination mimics the sweetness and tang, but the flavor profile will be sharper and less balanced than the original recipe.",
+        "confidence": "medium"
+      }
+    ]
+  },
+  "parse_error": null,
+  "elapsed_sec": 11.95,
+  "eval_count": 206
+}

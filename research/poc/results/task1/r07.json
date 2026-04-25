@@ -1,0 +1,134 @@
+{
+  "recipe_id": "r07",
+  "recipe_label": "Clearly vegan / untagged \u2014 Dal Tadka",
+  "task": "task1",
+  "raw_response": "{\n  \"id\": \"\",\n  \"title\": \"Dal Tadka\",\n  \"cuisine\": \"Indian\",\n  \"difficulty_score\": 2,\n  \"techniques\": [\"simmer\", \"saut\u00e9\", \"stir\"],\n  \"ingredients\": [\n    {\"id\": \"red-lentils\", \"name\": \"red lentils (masoor dal)\", \"quantity\": 1, \"unit\": \"cup\"},\n    {\"id\": \"water\", \"name\": \"water\", \"quantity\": 3, \"unit\": \"cups\"},\n    {\"id\": \"tomato\", \"name\": \"tomato\", \"quantity\": 1, \"unit\": \"medium\"},\n    {\"id\": \"turmeric\", \"name\": \"turmeric\", \"quantity\": 0.5, \"unit\": \"tsp\"},\n    {\"id\": \"salt\", \"name\": \"salt\", \"quantity\": null, \"unit\": null},\n    {\"id\": \"coconut-oil\", \"name\": \"coconut oil\", \"quantity\": 2, \"unit\": \"tbsp\"},\n    {\"id\": \"cumin-seeds\", \"name\": \"cumin seeds\", \"quantity\": 1, \"unit\": \"tsp\"},\n    {\"id\": \"mustard-seeds\", \"name\": \"mustard seeds\", \"quantity\": 0.5, \"unit\": \"tsp\"},\n    {\"id\": \"onion\", \"name\": \"onion\", \"quantity\": 1, \"unit\": \"medium\"},\n    {\"id\": \"garlic-clove\", \"name\": \"garlic\", \"quantity\": 4, \"unit\": \"cloves\"},\n    {\"id\": \"green-chili\", \"name\": \"green chili\", \"quantity\": 1, \"unit\": null},\n    {\"id\": \"coriander-powder\", \"name\": \"coriander powder\", \"quantity\": 1, \"unit\": \"tsp\"},\n    {\"id\": \"cumin-powder\", \"name\": \"cumin powder\", \"quantity\": 0.5, \"unit\": \"tsp\"},\n    {\"id\": \"cayenne-pepper\", \"name\": \"cayenne pepper\", \"quantity\": 0.25, \"unit\": \"tsp\"},\n    {\"id\": \"fresh-cilantro\", \"name\": \"fresh cilantro\", \"quantity\": null, \"unit\": \"for garnish\"},\n    {\"id\": \"lemon-juice\", \"name\": \"lemon juice\", \"quantity\": null, \"unit\": null}\n  ],\n  \"steps\": [\n    \"Combine lentils, water, tomato, turmeric, and salt in a pot. Bring to a boil, skim foam, then reduce heat and simmer 20-25 minutes until lentils are completely soft and falling apart. Add more water if it thickens too much.\",\n    \"For the tadka: heat coconut oil in a small pan over medium-high heat. Add mustard seeds and wait until they pop. Add cumin seeds; let sizzle 15 seconds. Add onion; cook until golden, 7-8 minutes. Add garlic and chili; cook 1 minute. Add powdered spices; stir 30 seconds.\",\n    \"Pour the hot tadka over the lentils. Stir to combine. Taste and adjust salt and lemon juice.\",\n    \"Garnish with fresh cilantro. Serve with rice or roti.\"\n  ],\n  \"equipment\": [\"pot\", \"small pan\"],\n  \"dietary_tags\": [\"vegetarian\", \"gluten-free\", \"nut-free\"],\n  \"total_time_minutes\": 40\n}",
+  "parsed": {
+    "id": "",
+    "title": "Dal Tadka",
+    "cuisine": "Indian",
+    "difficulty_score": 2,
+    "techniques": [
+      "simmer",
+      "saut\u00e9",
+      "stir"
+    ],
+    "ingredients": [
+      {
+        "id": "red-lentils",
+        "name": "red lentils (masoor dal)",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      {
+        "id": "water",
+        "name": "water",
+        "quantity": 3,
+        "unit": "cups"
+      },
+      {
+        "id": "tomato",
+        "name": "tomato",
+        "quantity": 1,
+        "unit": "medium"
+      },
+      {
+        "id": "turmeric",
+        "name": "turmeric",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "salt",
+        "name": "salt",
+        "quantity": null,
+        "unit": null
+      },
+      {
+        "id": "coconut-oil",
+        "name": "coconut oil",
+        "quantity": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "cumin-seeds",
+        "name": "cumin seeds",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "mustard-seeds",
+        "name": "mustard seeds",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "onion",
+        "name": "onion",
+        "quantity": 1,
+        "unit": "medium"
+      },
+      {
+        "id": "garlic-clove",
+        "name": "garlic",
+        "quantity": 4,
+        "unit": "cloves"
+      },
+      {
+        "id": "green-chili",
+        "name": "green chili",
+        "quantity": 1,
+        "unit": null
+      },
+      {
+        "id": "coriander-powder",
+        "name": "coriander powder",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "cumin-powder",
+        "name": "cumin powder",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "cayenne-pepper",
+        "name": "cayenne pepper",
+        "quantity": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "id": "fresh-cilantro",
+        "name": "fresh cilantro",
+        "quantity": null,
+        "unit": "for garnish"
+      },
+      {
+        "id": "lemon-juice",
+        "name": "lemon juice",
+        "quantity": null,
+        "unit": null
+      }
+    ],
+    "steps": [
+      "Combine lentils, water, tomato, turmeric, and salt in a pot. Bring to a boil, skim foam, then reduce heat and simmer 20-25 minutes until lentils are completely soft and falling apart. Add more water if it thickens too much.",
+      "For the tadka: heat coconut oil in a small pan over medium-high heat. Add mustard seeds and wait until they pop. Add cumin seeds; let sizzle 15 seconds. Add onion; cook until golden, 7-8 minutes. Add garlic and chili; cook 1 minute. Add powdered spices; stir 30 seconds.",
+      "Pour the hot tadka over the lentils. Stir to combine. Taste and adjust salt and lemon juice.",
+      "Garnish with fresh cilantro. Serve with rice or roti."
+    ],
+    "equipment": [
+      "pot",
+      "small pan"
+    ],
+    "dietary_tags": [
+      "vegetarian",
+      "gluten-free",
+      "nut-free"
+    ],
+    "total_time_minutes": 40
+  },
+  "parse_error": null,
+  "elapsed_sec": 37.73,
+  "eval_count": 762
+}

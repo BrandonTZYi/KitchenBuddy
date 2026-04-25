@@ -1,0 +1,87 @@
+{
+  "recipe_id": "r08",
+  "recipe_label": "Equipment-heavy \u2014 Sous Vide Steak",
+  "task": "task3",
+  "substitution_applied": "dried thyme",
+  "raw_response": "{\n  \"substitution_notes\": \"Fresh thyme was replaced with dried thyme. The quantity was adjusted to 1/2 to 1 teaspoon, and the usage was updated in both the vacuum sealing and searing steps to reflect the change in form and concentration.\",\n  \"id\": \"\",\n  \"title\": \"Sous Vide Ribeye Steak\",\n  \"cuisine\": \"American\",\n  \"difficulty_score\": 3,\n  \"techniques\": [\n    \"marinate\",\n    \"sear\",\n    \"baste\"\n  ],\n  \"ingredients\": [\n    {\n      \"id\": \"ribeye-steak\",\n      \"name\": \"ribeye steaks\",\n      \"quantity\": 2,\n      \"unit\": \"whole\"\n    },\n    {\n      \"id\": \"kosher-salt\",\n      \"name\": \"kosher salt\",\n      \"quantity\": 2,\n      \"unit\": \"tsp\"\n    },\n    {\n      \"id\": \"black-pepper\",\n      \"name\": \"black pepper\",\n      \"quantity\": 1,\n      \"unit\": \"tsp\"\n    },\n    {\n      \"id\": \"dried-thyme\",\n      \"name\": \"dried thyme\",\n      \"quantity\": \"1/2 to 1\",\n      \"unit\": \"tsp\"\n    },\n    {\n      \"id\": \"garlic-clove\",\n      \"name\": \"garlic\",\n      \"quantity\": 2,\n      \"unit\": \"cloves\"\n    },\n    {\n      \"id\": \"unsalted-butter\",\n      \"name\": \"unsalted butter\",\n      \"quantity\": 2,\n      \"unit\": \"tbsp\"\n    },\n    {\n      \"id\": \"neutral-oil\",\n      \"name\": \"neutral oil\",\n      \"quantity\": 1,\n      \"unit\": \"tbsp\"\n    }\n  ],\n  \"steps\": [\n    \"Season steaks generously with salt and pepper on both sides at least 45 minutes before cooking (or up to overnight in the fridge uncovered).\",\n    \"Set sous vide circulator to 130\\u00b0F (54\\u00b0C) for medium-rare. Preheat your water bath.\",\n    \"Place each steak in a vacuum seal bag with a pinch of dried thyme and a clove of garlic. Vacuum seal.\",\n    \"Submerge bags in water bath. Cook 1 to 4 hours (1 hour minimum for 1.5-inch steaks).\",\n    \"Remove steaks from bags and pat completely dry with paper towels. Moisture is the enemy of a good sear.\",\n    \"Heat a cast iron skillet over the highest heat possible until smoking. Add neutral oil.\",\n    \"Sear steaks 45-60 seconds per side until a deep brown crust forms. Add butter, dried thyme, and garlic during the last 30 seconds; baste continuously.\",\n    \"Rest 5 minutes before serving.\"\n  ],\n  \"equipment\": [\n    \"sous vide circulator\",\n    \"vacuum sealer\",\n    \"cast iron skillet\",\n    \"paper towels\"\n  ],\n  \"dietary_tags\": [\n    \"gluten-free\",\n    \"nut-free\"\n  ],\n  \"total_time_minutes\": 300\n}",
+  "parsed": {
+    "substitution_notes": "Fresh thyme was replaced with dried thyme. The quantity was adjusted to 1/2 to 1 teaspoon, and the usage was updated in both the vacuum sealing and searing steps to reflect the change in form and concentration.",
+    "id": "",
+    "title": "Sous Vide Ribeye Steak",
+    "cuisine": "American",
+    "difficulty_score": 3,
+    "techniques": [
+      "marinate",
+      "sear",
+      "baste"
+    ],
+    "ingredients": [
+      {
+        "id": "ribeye-steak",
+        "name": "ribeye steaks",
+        "quantity": 2,
+        "unit": "whole"
+      },
+      {
+        "id": "kosher-salt",
+        "name": "kosher salt",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "id": "black-pepper",
+        "name": "black pepper",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "dried-thyme",
+        "name": "dried thyme",
+        "quantity": "1/2 to 1",
+        "unit": "tsp"
+      },
+      {
+        "id": "garlic-clove",
+        "name": "garlic",
+        "quantity": 2,
+        "unit": "cloves"
+      },
+      {
+        "id": "unsalted-butter",
+        "name": "unsalted butter",
+        "quantity": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "neutral-oil",
+        "name": "neutral oil",
+        "quantity": 1,
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      "Season steaks generously with salt and pepper on both sides at least 45 minutes before cooking (or up to overnight in the fridge uncovered).",
+      "Set sous vide circulator to 130\u00b0F (54\u00b0C) for medium-rare. Preheat your water bath.",
+      "Place each steak in a vacuum seal bag with a pinch of dried thyme and a clove of garlic. Vacuum seal.",
+      "Submerge bags in water bath. Cook 1 to 4 hours (1 hour minimum for 1.5-inch steaks).",
+      "Remove steaks from bags and pat completely dry with paper towels. Moisture is the enemy of a good sear.",
+      "Heat a cast iron skillet over the highest heat possible until smoking. Add neutral oil.",
+      "Sear steaks 45-60 seconds per side until a deep brown crust forms. Add butter, dried thyme, and garlic during the last 30 seconds; baste continuously.",
+      "Rest 5 minutes before serving."
+    ],
+    "equipment": [
+      "sous vide circulator",
+      "vacuum sealer",
+      "cast iron skillet",
+      "paper towels"
+    ],
+    "dietary_tags": [
+      "gluten-free",
+      "nut-free"
+    ],
+    "total_time_minutes": 300
+  },
+  "parse_error": null,
+  "elapsed_sec": 37.56,
+  "eval_count": 740
+}

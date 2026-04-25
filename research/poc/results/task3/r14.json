@@ -1,0 +1,133 @@
+{
+  "recipe_id": "r14",
+  "recipe_label": "Mexican / layered steps \u2014 Chicken Enchiladas",
+  "task": "task3",
+  "substitution_applied": "Greek yogurt (plain, full-fat)",
+  "raw_response": "{\n  \"substitution_notes\": \"Sour cream was replaced with Greek yogurt (plain, full-fat). The quantity remains 0.5 cup, and the technique notes emphasize using full-fat yogurt to maintain richness and prevent curdling.\",\n  \"id\": \"\",\n  \"title\": \"Chicken Enchiladas with Red Sauce\",\n  \"cuisine\": \"Mexican\",\n  \"difficulty_score\": 3,\n  \"techniques\": [\n    \"whisk\",\n    \"simmer\",\n    \"bake\"\n  ],\n  \"ingredients\": [\n    {\n      \"id\": \"neutral-oil\",\n      \"name\": \"neutral oil\",\n      \"quantity\": 3,\n      \"unit\": \"tbsp\"\n    },\n    {\n      \"id\": \"all-purpose-flour\",\n      \"name\": \"all-purpose flour\",\n      \"quantity\": 3,\n      \"unit\": \"tbsp\"\n    },\n    {\n      \"id\": \"chili-powder\",\n      \"name\": \"chili powder\",\n      \"quantity\": 3,\n      \"unit\": \"tbsp\"\n    },\n    {\n      \"id\": \"cumin\",\n      \"name\": \"cumin\",\n      \"quantity\": 1,\n      \"unit\": \"tsp\"\n    },\n    {\n      \"id\": \"garlic-powder\",\n      \"name\": \"garlic powder\",\n      \"quantity\": 0.5,\n      \"unit\": \"tsp\"\n    },\n    {\n      \"id\": \"chicken-stock\",\n      \"name\": \"chicken stock\",\n      \"quantity\": 2,\n      \"unit\": \"cups\"\n    },\n    {\n      \"id\": \"salt\",\n      \"name\": \"salt\",\n      \"quantity\": 0.5,\n      \"unit\": \"tsp\"\n    },\n    {\n      \"id\": \"shredded-cooked-chicken\",\n      \"name\": \"shredded cooked chicken\",\n      \"quantity\": 2,\n      \"unit\": \"cups\"\n    },\n    {\n      \"id\": \"mexican-cheese-blend\",\n      \"name\": \"Mexican cheese blend\",\n      \"quantity\": 1,\n      \"unit\": \"cup\"\n    },\n    {\n      \"id\": \"greek-yogurt-plain-full-fat\",\n      \"name\": \"Greek yogurt (plain, full-fat)\",\n      \"quantity\": 0.5,\n      \"unit\": \"cup\"\n    },\n    {\n      \"id\": \"green-onions\",\n      \"name\": \"green onions\",\n      \"quantity\": 0.25,\n      \"unit\": \"cup\"\n    },\n    {\n      \"id\": \"flour-tortillas\",\n      \"name\": \"flour tortillas\",\n      \"quantity\": 8,\n      \"unit\": \"whole\"\n    },\n    {\n      \"id\": \"avocado\",\n      \"name\": \"avocado\",\n      \"quantity\": null,\n      \"unit\": null\n    },\n    {\n      \"id\": \"fresh-cilantro\",\n      \"name\": \"fresh cilantro\",\n      \"quantity\": null,\n      \"unit\": null\n    },\n    {\n      \"id\": \"lime-wedges\",\n      \"name\": \"lime wedges\",\n      \"quantity\": null,\n      \"unit\": null\n    }\n  ],\n  \"steps\": [\n    \"Make the sauce: heat oil in a saucepan over medium heat. Whisk in flour and cook 1-2 minutes. Add chili powder, cumin, garlic powder; cook 30 seconds. Whisk in stock gradually until smooth. Simmer 5-7 minutes until slightly thickened. Season with salt.\",\n    \"Make the filling: combine chicken, 1 cup cheese, Greek yogurt (plain, full-fat), and green onions. Season.\",\n    \"Preheat oven to 375\\u00b0F. Spread 1/2 cup enchilada sauce on the bottom of a 9x13 baking dish.\",\n    \"Dip each tortilla briefly in the remaining sauce. Place about 1/3 cup filling down the center, roll tightly, place seam-side down in the dish.\",\n    \"Pour remaining sauce over the enchiladas. Top with remaining cheese.\",\n    \"Cover with foil and bake 20 minutes. Uncover and bake another 10 minutes until cheese is bubbly.\",\n    \"Let cool 5 minutes before serving with toppings.\"\n  ],\n  \"equipment\": [\n    \"saucepan\",\n    \"9x13 baking dish\"\n  ],\n  \"dietary_tags\": [\n    \"vegetarian\",\n    \"gluten-free\",\n    \"nut-free\"\n  ],\n  \"total_time_minutes\": 50\n}",
+  "parsed": {
+    "substitution_notes": "Sour cream was replaced with Greek yogurt (plain, full-fat). The quantity remains 0.5 cup, and the technique notes emphasize using full-fat yogurt to maintain richness and prevent curdling.",
+    "id": "",
+    "title": "Chicken Enchiladas with Red Sauce",
+    "cuisine": "Mexican",
+    "difficulty_score": 3,
+    "techniques": [
+      "whisk",
+      "simmer",
+      "bake"
+    ],
+    "ingredients": [
+      {
+        "id": "neutral-oil",
+        "name": "neutral oil",
+        "quantity": 3,
+        "unit": "tbsp"
+      },
+      {
+        "id": "all-purpose-flour",
+        "name": "all-purpose flour",
+        "quantity": 3,
+        "unit": "tbsp"
+      },
+      {
+        "id": "chili-powder",
+        "name": "chili powder",
+        "quantity": 3,
+        "unit": "tbsp"
+      },
+      {
+        "id": "cumin",
+        "name": "cumin",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "garlic-powder",
+        "name": "garlic powder",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "chicken-stock",
+        "name": "chicken stock",
+        "quantity": 2,
+        "unit": "cups"
+      },
+      {
+        "id": "salt",
+        "name": "salt",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "shredded-cooked-chicken",
+        "name": "shredded cooked chicken",
+        "quantity": 2,
+        "unit": "cups"
+      },
+      {
+        "id": "mexican-cheese-blend",
+        "name": "Mexican cheese blend",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      {
+        "id": "greek-yogurt-plain-full-fat",
+        "name": "Greek yogurt (plain, full-fat)",
+        "quantity": 0.5,
+        "unit": "cup"
+      },
+      {
+        "id": "green-onions",
+        "name": "green onions",
+        "quantity": 0.25,
+        "unit": "cup"
+      },
+      {
+        "id": "flour-tortillas",
+        "name": "flour tortillas",
+        "quantity": 8,
+        "unit": "whole"
+      },
+      {
+        "id": "avocado",
+        "name": "avocado",
+        "quantity": null,
+        "unit": null
+      },
+      {
+        "id": "fresh-cilantro",
+        "name": "fresh cilantro",
+        "quantity": null,
+        "unit": null
+      },
+      {
+        "id": "lime-wedges",
+        "name": "lime wedges",
+        "quantity": null,
+        "unit": null
+      }
+    ],
+    "steps": [
+      "Make the sauce: heat oil in a saucepan over medium heat. Whisk in flour and cook 1-2 minutes. Add chili powder, cumin, garlic powder; cook 30 seconds. Whisk in stock gradually until smooth. Simmer 5-7 minutes until slightly thickened. Season with salt.",
+      "Make the filling: combine chicken, 1 cup cheese, Greek yogurt (plain, full-fat), and green onions. Season.",
+      "Preheat oven to 375\u00b0F. Spread 1/2 cup enchilada sauce on the bottom of a 9x13 baking dish.",
+      "Dip each tortilla briefly in the remaining sauce. Place about 1/3 cup filling down the center, roll tightly, place seam-side down in the dish.",
+      "Pour remaining sauce over the enchiladas. Top with remaining cheese.",
+      "Cover with foil and bake 20 minutes. Uncover and bake another 10 minutes until cheese is bubbly.",
+      "Let cool 5 minutes before serving with toppings."
+    ],
+    "equipment": [
+      "saucepan",
+      "9x13 baking dish"
+    ],
+    "dietary_tags": [
+      "vegetarian",
+      "gluten-free",
+      "nut-free"
+    ],
+    "total_time_minutes": 50
+  },
+  "parse_error": null,
+  "elapsed_sec": 56.4,
+  "eval_count": 1085
+}

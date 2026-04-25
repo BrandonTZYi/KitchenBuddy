@@ -1,0 +1,33 @@
+{
+  "recipe_id": "r13",
+  "recipe_label": "Dessert / temperature-sensitive \u2014 Creme Brulee",
+  "task": "task2",
+  "missing_ingredient": "heavy cream",
+  "raw_response": "{\n  \"missing_ingredient\": \"heavy cream\",\n  \"substitutions\": [\n    {\n      \"substitute\": \"whole milk\",\n      \"quantity_adjustment\": \"use 1 cup (240ml) and add 1/2 cup (120ml) of sour cream or half-and-half\",\n      \"impact\": \"The flavor will be slightly lighter and tangier, but the texture will remain creamy and rich enough for a good custard.\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"substitute\": \"half-and-half (or creamer)\",\n      \"quantity_adjustment\": \"use same amount (480ml)\",\n      \"impact\": \"This is the closest substitute for richness and body, providing a smooth, creamy texture similar to heavy cream.\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"substitute\": \"coconut milk (full-fat)\",\n      \"quantity_adjustment\": \"use same amount (480ml)\",\n      \"impact\": \"The custard will take on a noticeable tropical flavor. Use vanilla extract to help balance the coconut notes.\",\n      \"confidence\": \"medium\"\n    }\n  ]\n}",
+  "parsed": {
+    "missing_ingredient": "heavy cream",
+    "substitutions": [
+      {
+        "substitute": "whole milk",
+        "quantity_adjustment": "use 1 cup (240ml) and add 1/2 cup (120ml) of sour cream or half-and-half",
+        "impact": "The flavor will be slightly lighter and tangier, but the texture will remain creamy and rich enough for a good custard.",
+        "confidence": "high"
+      },
+      {
+        "substitute": "half-and-half (or creamer)",
+        "quantity_adjustment": "use same amount (480ml)",
+        "impact": "This is the closest substitute for richness and body, providing a smooth, creamy texture similar to heavy cream.",
+        "confidence": "high"
+      },
+      {
+        "substitute": "coconut milk (full-fat)",
+        "quantity_adjustment": "use same amount (480ml)",
+        "impact": "The custard will take on a noticeable tropical flavor. Use vanilla extract to help balance the coconut notes.",
+        "confidence": "medium"
+      }
+    ]
+  },
+  "parse_error": null,
+  "elapsed_sec": 16.35,
+  "eval_count": 267
+}

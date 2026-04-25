@@ -1,0 +1,82 @@
+{
+  "recipe_id": "r13",
+  "recipe_label": "Dessert / temperature-sensitive \u2014 Creme Brulee",
+  "task": "task1",
+  "raw_response": "{\n  \"id\": \"\",\n  \"title\": \"Classic Cr\u00e8me Br\u00fbl\u00e9e\",\n  \"cuisine\": \"French\",\n  \"difficulty_score\": 3,\n  \"techniques\": [\"whisk\", \"temper\", \"bake\", \"caramelize\"],\n  \"ingredients\": [\n    {\"id\": \"heavy-cream\", \"name\": \"heavy cream\", \"quantity\": 2, \"unit\": \"cups\"},\n    {\"id\": \"vanilla-bean\", \"name\": \"vanilla bean\", \"quantity\": 1, \"unit\": \"whole\"},\n    {\"id\": \"large-egg-yolk\", \"name\": \"large egg yolks\", \"quantity\": 5, \"unit\": null},\n    {\"id\": \"granulated-sugar\", \"name\": \"granulated sugar\", \"quantity\": 0.5, \"unit\": \"cup\"},\n    {\"id\": \"salt\", \"name\": \"salt\", \"quantity\": null, \"unit\": \"pinch\"},\n    {\"id\": \"granulated-sugar\", \"name\": \"granulated sugar\", \"quantity\": 4, \"unit\": \"tsp\"}\n  ],\n  \"steps\": [\n    \"Preheat oven to 325\u00b0F (165\u00b0C). Place 4-6 ramekins in a deep baking dish.\",\n    \"Heat cream with vanilla bean and scraped seeds in a saucepan over medium heat until steaming \u2014 do not boil. Remove from heat, let steep 15 minutes. Discard vanilla pod.\",\n    \"Whisk egg yolks with 1/4 cup of the sugar and salt until pale and slightly thickened.\",\n    \"Slowly pour the warm cream into the yolk mixture in a thin stream, whisking constantly \u2014 this is tempering. If you add it too fast the eggs will scramble.\",\n    \"Strain custard through a fine mesh sieve. Skim any foam from the surface.\",\n    \"Pour custard into ramekins, filling about 3/4 full. Pour enough hot water into the baking dish to reach halfway up the sides of the ramekins (bain-marie).\",\n    \"Bake 30-40 minutes until custard is just set \u2014 it should jiggle like Jell-O in the center when you shake the pan. The edges should not be puffed or cracked.\",\n    \"Remove ramekins from water bath. Cool to room temperature, then refrigerate at least 4 hours, up to 2 days.\",\n    \"When ready to serve: sprinkle 1 tsp sugar evenly over each custard. Using a kitchen torch, caramelize the sugar in a circular motion until deep amber. Serve immediately.\"\n  ],\n  \"equipment\": [\"ramekins\", \"deep baking dish\", \"fine mesh sieve\", \"kitchen torch\"],\n  \"dietary_tags\": [\"vegetarian\", \"gluten-free\", \"nut-free\"],\n  \"total_time_minutes\": 240\n}",
+  "parsed": {
+    "id": "",
+    "title": "Classic Cr\u00e8me Br\u00fbl\u00e9e",
+    "cuisine": "French",
+    "difficulty_score": 3,
+    "techniques": [
+      "whisk",
+      "temper",
+      "bake",
+      "caramelize"
+    ],
+    "ingredients": [
+      {
+        "id": "heavy-cream",
+        "name": "heavy cream",
+        "quantity": 2,
+        "unit": "cups"
+      },
+      {
+        "id": "vanilla-bean",
+        "name": "vanilla bean",
+        "quantity": 1,
+        "unit": "whole"
+      },
+      {
+        "id": "large-egg-yolk",
+        "name": "large egg yolks",
+        "quantity": 5,
+        "unit": null
+      },
+      {
+        "id": "granulated-sugar",
+        "name": "granulated sugar",
+        "quantity": 0.5,
+        "unit": "cup"
+      },
+      {
+        "id": "salt",
+        "name": "salt",
+        "quantity": null,
+        "unit": "pinch"
+      },
+      {
+        "id": "granulated-sugar",
+        "name": "granulated sugar",
+        "quantity": 4,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      "Preheat oven to 325\u00b0F (165\u00b0C). Place 4-6 ramekins in a deep baking dish.",
+      "Heat cream with vanilla bean and scraped seeds in a saucepan over medium heat until steaming \u2014 do not boil. Remove from heat, let steep 15 minutes. Discard vanilla pod.",
+      "Whisk egg yolks with 1/4 cup of the sugar and salt until pale and slightly thickened.",
+      "Slowly pour the warm cream into the yolk mixture in a thin stream, whisking constantly \u2014 this is tempering. If you add it too fast the eggs will scramble.",
+      "Strain custard through a fine mesh sieve. Skim any foam from the surface.",
+      "Pour custard into ramekins, filling about 3/4 full. Pour enough hot water into the baking dish to reach halfway up the sides of the ramekins (bain-marie).",
+      "Bake 30-40 minutes until custard is just set \u2014 it should jiggle like Jell-O in the center when you shake the pan. The edges should not be puffed or cracked.",
+      "Remove ramekins from water bath. Cool to room temperature, then refrigerate at least 4 hours, up to 2 days.",
+      "When ready to serve: sprinkle 1 tsp sugar evenly over each custard. Using a kitchen torch, caramelize the sugar in a circular motion until deep amber. Serve immediately."
+    ],
+    "equipment": [
+      "ramekins",
+      "deep baking dish",
+      "fine mesh sieve",
+      "kitchen torch"
+    ],
+    "dietary_tags": [
+      "vegetarian",
+      "gluten-free",
+      "nut-free"
+    ],
+    "total_time_minutes": 240
+  },
+  "parse_error": null,
+  "elapsed_sec": 34.36,
+  "eval_count": 625
+}

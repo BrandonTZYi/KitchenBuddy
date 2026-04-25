@@ -1,0 +1,27 @@
+{
+  "recipe_id": "r07",
+  "recipe_label": "Clearly vegan / untagged \u2014 Dal Tadka",
+  "task": "task2",
+  "missing_ingredient": "coconut oil",
+  "raw_response": "{\n  \"missing_ingredient\": \"coconut oil\",\n  \"substitutions\": [\n    {\n      \"substitute\": \"vegetable oil or ghee\",\n      \"quantity_adjustment\": \"use same amount (2 tbsp)\",\n      \"impact\": \"These oils will provide a similar neutral base for the tempering process. Ghee will add a richer, nutty flavor.\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"substitute\": \"avocado oil\",\n      \"quantity_adjustment\": \"use same amount (2 tbsp)\",\n      \"impact\": \"This is a neutral-flavored option that works well for saut\u00e9ing spices and aromatics without overpowering the dal.\",\n      \"confidence\": \"high\"\n    }\n  ]\n}",
+  "parsed": {
+    "missing_ingredient": "coconut oil",
+    "substitutions": [
+      {
+        "substitute": "vegetable oil or ghee",
+        "quantity_adjustment": "use same amount (2 tbsp)",
+        "impact": "These oils will provide a similar neutral base for the tempering process. Ghee will add a richer, nutty flavor.",
+        "confidence": "high"
+      },
+      {
+        "substitute": "avocado oil",
+        "quantity_adjustment": "use same amount (2 tbsp)",
+        "impact": "This is a neutral-flavored option that works well for saut\u00e9ing spices and aromatics without overpowering the dal.",
+        "confidence": "high"
+      }
+    ]
+  },
+  "parse_error": null,
+  "elapsed_sec": 10.66,
+  "eval_count": 165
+}

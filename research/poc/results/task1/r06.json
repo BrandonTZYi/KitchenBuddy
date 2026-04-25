@@ -1,0 +1,81 @@
+{
+  "recipe_id": "r06",
+  "recipe_label": "Uncommon ingredients \u2014 Miso-Glazed Black Cod",
+  "task": "task1",
+  "raw_response": "{\n  \"id\": \"\",\n  \"title\": \"Miso-Glazed Black Cod (Sablefish)\",\n  \"cuisine\": \"Japanese\",\n  \"difficulty_score\": 2,\n  \"techniques\": [\"simmer\", \"marinate\", \"broil\"],\n  \"ingredients\": [\n    {\"id\": \"black-cod-fillets\", \"name\": \"black cod fillets\", \"quantity\": 4, \"unit\": null},\n    {\"id\": \"white-miso\", \"name\": \"white miso\", \"quantity\": 0.5, \"unit\": \"cup\"},\n    {\"id\": \"mirin\", \"name\": \"mirin\", \"quantity\": 0.25, \"unit\": \"cup\"},\n    {\"id\": \"sake\", \"name\": \"sake\", \"quantity\": 0.25, \"unit\": \"cup\"},\n    {\"id\": \"sugar\", \"name\": \"sugar\", \"quantity\": 3, \"unit\": \"tbsp\"},\n    {\"id\": \"pickled-ginger\", \"name\": \"pickled ginger\", \"quantity\": null, \"unit\": \"for serving\"},\n    {\"id\": \"rice\", \"name\": \"steamed rice\", \"quantity\": null, \"unit\": \"for serving\"}\n  ],\n  \"steps\": [\n    \"Make the marinade: combine miso, mirin, sake, and sugar in a small saucepan. Heat over medium-low, stirring, until sugar dissolves (2-3 minutes). Do not boil. Cool completely.\",\n    \"Pat cod fillets dry. Place in a shallow dish or zip-lock bag. Pour cooled marinade over fish. Marinate in refrigerator for 2-3 days for best results (minimum 24 hours).\",\n    \"When ready to cook, remove cod from marinade and scrape off excess (do not rinse). The miso will burn if too thick.\",\n    \"Set oven to broil. Place fillets on a foil-lined, lightly oiled baking sheet.\",\n    \"Broil 6-8 inches from heat source for 6-8 minutes until fish is caramelized and just cooked through. Watch carefully \u2014 miso burns fast.\",\n    \"Serve immediately with pickled ginger and rice.\"\n  ],\n  \"equipment\": [\"small saucepan\", \"baking sheet\"],\n  \"dietary_tags\": [\"gluten-free\", \"nut-free\"],\n  \"total_time_minutes\": 30\n}",
+  "parsed": {
+    "id": "",
+    "title": "Miso-Glazed Black Cod (Sablefish)",
+    "cuisine": "Japanese",
+    "difficulty_score": 2,
+    "techniques": [
+      "simmer",
+      "marinate",
+      "broil"
+    ],
+    "ingredients": [
+      {
+        "id": "black-cod-fillets",
+        "name": "black cod fillets",
+        "quantity": 4,
+        "unit": null
+      },
+      {
+        "id": "white-miso",
+        "name": "white miso",
+        "quantity": 0.5,
+        "unit": "cup"
+      },
+      {
+        "id": "mirin",
+        "name": "mirin",
+        "quantity": 0.25,
+        "unit": "cup"
+      },
+      {
+        "id": "sake",
+        "name": "sake",
+        "quantity": 0.25,
+        "unit": "cup"
+      },
+      {
+        "id": "sugar",
+        "name": "sugar",
+        "quantity": 3,
+        "unit": "tbsp"
+      },
+      {
+        "id": "pickled-ginger",
+        "name": "pickled ginger",
+        "quantity": null,
+        "unit": "for serving"
+      },
+      {
+        "id": "rice",
+        "name": "steamed rice",
+        "quantity": null,
+        "unit": "for serving"
+      }
+    ],
+    "steps": [
+      "Make the marinade: combine miso, mirin, sake, and sugar in a small saucepan. Heat over medium-low, stirring, until sugar dissolves (2-3 minutes). Do not boil. Cool completely.",
+      "Pat cod fillets dry. Place in a shallow dish or zip-lock bag. Pour cooled marinade over fish. Marinate in refrigerator for 2-3 days for best results (minimum 24 hours).",
+      "When ready to cook, remove cod from marinade and scrape off excess (do not rinse). The miso will burn if too thick.",
+      "Set oven to broil. Place fillets on a foil-lined, lightly oiled baking sheet.",
+      "Broil 6-8 inches from heat source for 6-8 minutes until fish is caramelized and just cooked through. Watch carefully \u2014 miso burns fast.",
+      "Serve immediately with pickled ginger and rice."
+    ],
+    "equipment": [
+      "small saucepan",
+      "baking sheet"
+    ],
+    "dietary_tags": [
+      "gluten-free",
+      "nut-free"
+    ],
+    "total_time_minutes": 30
+  },
+  "parse_error": null,
+  "elapsed_sec": 27.29,
+  "eval_count": 526
+}

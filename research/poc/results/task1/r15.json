@@ -1,0 +1,73 @@
+{
+  "recipe_id": "r15",
+  "recipe_label": "Fermented / long process \u2014 Classic Sourdough Bread",
+  "task": "task1",
+  "raw_response": "{\n  \"id\": \"\",\n  \"title\": \"Classic Sourdough Bread\",\n  \"cuisine\": \"American\",\n  \"difficulty_score\": 4,\n  \"techniques\": [\"knead\", \"fold\", \"bake\", \"score\"],\n  \"ingredients\": [\n    {\"id\": \"bread-flour\", \"name\": \"bread flour\", \"quantity\": 450, \"unit\": \"g\"},\n    {\"id\": \"water\", \"name\": \"water\", \"quantity\": 325, \"unit\": \"g\"},\n    {\"id\": \"sourdough-starter\", \"name\": \"active sourdough starter\", \"quantity\": 100, \"unit\": \"g\"},\n    {\"id\": \"sea-salt\", \"name\": \"fine sea salt\", \"quantity\": 9, \"unit\": \"g\"}\n  ],\n  \"steps\": [\n    \"Mix 300g water and starter together. Add flour and mix until no dry flour remains. Cover and rest 30-60 minutes (autolyse).\",\n    \"Dissolve salt in remaining 25g water. Add to dough and incorporate by squeezing through your fingers until fully absorbed.\",\n    \"Over the next 4 hours, perform 4 sets of stretch and folds, 45 minutes apart. Each set: grab one side of the dough, stretch it up, fold over. Rotate bowl 90 degrees and repeat \u2014 4 folds per set.\",\n    \"After the final fold, let dough rise until it has grown about 50-75% and looks airy. (Timing varies \u2014 3-5 hours total at 75\u00b0F depending on your starter activity).\",\n    \"Shape: turn dough onto an unfloured surface. Pre-shape into a round, rest 20 minutes. Then do a final shape (batard or boule), building surface tension.\",\n    \"Place seam-side up in a floured banneton or a bowl lined with a well-floured kitchen towel. Cover and refrigerate overnight (8-16 hours).\",\n    \"Place a Dutch oven in your oven. Preheat to 500\u00b0F (260\u00b0C) for at least 1 hour.\",\n    \"Turn dough onto parchment paper. Score the top with a lame or sharp razor blade at a 30-45 degree angle.\",\n    \"Carefully lower dough (on parchment) into the screaming-hot Dutch oven. Cover and bake 20 minutes.\",\n    \"Remove lid, reduce oven to 450\u00b0F, bake another 20-25 minutes until deep mahogany crust forms. Internal temperature should reach 205-210\u00b0F.\",\n    \"Cool on a wire rack at least 1 hour before cutting. The inside continues to cook as it cools.\"\n  ],\n  \"equipment\": [\"Dutch oven\", \"banneton or bowl\", \"bench scraper\", \"lame or razor blade\", \"kitchen thermometer\"],\n  \"dietary_tags\": [\"vegetarian\", \"gluten-free\", \"nut-free\"],\n  \"total_time_minutes\": 1440\n}",
+  "parsed": {
+    "id": "",
+    "title": "Classic Sourdough Bread",
+    "cuisine": "American",
+    "difficulty_score": 4,
+    "techniques": [
+      "knead",
+      "fold",
+      "bake",
+      "score"
+    ],
+    "ingredients": [
+      {
+        "id": "bread-flour",
+        "name": "bread flour",
+        "quantity": 450,
+        "unit": "g"
+      },
+      {
+        "id": "water",
+        "name": "water",
+        "quantity": 325,
+        "unit": "g"
+      },
+      {
+        "id": "sourdough-starter",
+        "name": "active sourdough starter",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "id": "sea-salt",
+        "name": "fine sea salt",
+        "quantity": 9,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Mix 300g water and starter together. Add flour and mix until no dry flour remains. Cover and rest 30-60 minutes (autolyse).",
+      "Dissolve salt in remaining 25g water. Add to dough and incorporate by squeezing through your fingers until fully absorbed.",
+      "Over the next 4 hours, perform 4 sets of stretch and folds, 45 minutes apart. Each set: grab one side of the dough, stretch it up, fold over. Rotate bowl 90 degrees and repeat \u2014 4 folds per set.",
+      "After the final fold, let dough rise until it has grown about 50-75% and looks airy. (Timing varies \u2014 3-5 hours total at 75\u00b0F depending on your starter activity).",
+      "Shape: turn dough onto an unfloured surface. Pre-shape into a round, rest 20 minutes. Then do a final shape (batard or boule), building surface tension.",
+      "Place seam-side up in a floured banneton or a bowl lined with a well-floured kitchen towel. Cover and refrigerate overnight (8-16 hours).",
+      "Place a Dutch oven in your oven. Preheat to 500\u00b0F (260\u00b0C) for at least 1 hour.",
+      "Turn dough onto parchment paper. Score the top with a lame or sharp razor blade at a 30-45 degree angle.",
+      "Carefully lower dough (on parchment) into the screaming-hot Dutch oven. Cover and bake 20 minutes.",
+      "Remove lid, reduce oven to 450\u00b0F, bake another 20-25 minutes until deep mahogany crust forms. Internal temperature should reach 205-210\u00b0F.",
+      "Cool on a wire rack at least 1 hour before cutting. The inside continues to cook as it cools."
+    ],
+    "equipment": [
+      "Dutch oven",
+      "banneton or bowl",
+      "bench scraper",
+      "lame or razor blade",
+      "kitchen thermometer"
+    ],
+    "dietary_tags": [
+      "vegetarian",
+      "gluten-free",
+      "nut-free"
+    ],
+    "total_time_minutes": 1440
+  },
+  "parse_error": null,
+  "elapsed_sec": 38.69,
+  "eval_count": 683
+}

@@ -1,0 +1,33 @@
+{
+  "recipe_id": "r02",
+  "recipe_label": "Blog-style rambling \u2014 Chicken Tikka Masala",
+  "task": "task2",
+  "missing_ingredient": "heavy cream",
+  "raw_response": "{\n  \"missing_ingredient\": \"heavy cream\",\n  \"substitutions\": [\n    {\n      \"substitute\": \"full-fat coconut milk\",\n      \"quantity_adjustment\": \"use 1 cup\",\n      \"impact\": \"This is the closest substitute, providing richness and creaminess while complementing the Indian spices. It will give the dish a slightly tropical flavor note.\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"substitute\": \"cashew cream (soaked cashews blended with water)\",\n      \"quantity_adjustment\": \"use 1 cup\",\n      \"impact\": \"This creates a rich, neutral, and thick sauce base that mimics the mouthfeel of heavy cream without dairy. It requires soaking cashews beforehand.\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"substitute\": \"plain yogurt (full-fat)\",\n      \"quantity_adjustment\": \"use 3/4 cup\",\n      \"impact\": \"This will add tanginess and thickness, but you must temper it by stirring it into the simmering sauce off the heat to prevent curdling.\",\n      \"confidence\": \"medium\"\n    }\n  ]\n}",
+  "parsed": {
+    "missing_ingredient": "heavy cream",
+    "substitutions": [
+      {
+        "substitute": "full-fat coconut milk",
+        "quantity_adjustment": "use 1 cup",
+        "impact": "This is the closest substitute, providing richness and creaminess while complementing the Indian spices. It will give the dish a slightly tropical flavor note.",
+        "confidence": "high"
+      },
+      {
+        "substitute": "cashew cream (soaked cashews blended with water)",
+        "quantity_adjustment": "use 1 cup",
+        "impact": "This creates a rich, neutral, and thick sauce base that mimics the mouthfeel of heavy cream without dairy. It requires soaking cashews beforehand.",
+        "confidence": "high"
+      },
+      {
+        "substitute": "plain yogurt (full-fat)",
+        "quantity_adjustment": "use 3/4 cup",
+        "impact": "This will add tanginess and thickness, but you must temper it by stirring it into the simmering sauce off the heat to prevent curdling.",
+        "confidence": "medium"
+      }
+    ]
+  },
+  "parse_error": null,
+  "elapsed_sec": 10.98,
+  "eval_count": 257
+}

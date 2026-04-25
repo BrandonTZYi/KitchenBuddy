@@ -1,0 +1,94 @@
+{
+  "recipe_id": "r03",
+  "recipe_label": "Vague quantities \u2014 Grandma's Tomato Soup",
+  "task": "task1",
+  "raw_response": "{\n  \"id\": \"\",\n  \"title\": \"Grandma's Tomato Soup\",\n  \"cuisine\": \"American\",\n  \"difficulty_score\": 2,\n  \"techniques\": [\"roast\", \"caramelize\", \"blend\"],\n  \"ingredients\": [\n    {\"id\": \"ripe-tomatoes\", \"name\": \"ripe tomatoes\", \"quantity\": \"a couple pounds\", \"unit\": null},\n    {\"id\": \"large-onion\", \"name\": \"big onion\", \"quantity\": 1, \"unit\": null},\n    {\"id\": \"garlic-clove\", \"name\": \"garlic\", \"quantity\": \"a few\", \"unit\": \"cloves\"},\n    {\"id\": \"olive-oil\", \"name\": \"olive oil\", \"quantity\": null, \"unit\": null},\n    {\"id\": \"fresh-basil\", \"name\": \"fresh basil\", \"quantity\": \"a handful\", \"unit\": null},\n    {\"id\": \"heavy-cream\", \"name\": \"cream\", \"quantity\": null, \"unit\": \"splash\"},\n    {\"id\": \"salt\", \"name\": \"salt\", \"quantity\": null, \"unit\": null},\n    {\"id\": \"black-pepper\", \"name\": \"black pepper\", \"quantity\": null, \"unit\": null},\n    {\"id\": \"sugar\", \"name\": \"sugar\", \"quantity\": \"a pinch\", \"unit\": null}\n  ],\n  \"steps\": [\n    \"Preheat oven to 400 degrees.\",\n    \"Toss the tomatoes (halved), onion halves, and garlic (skin on is fine) with olive oil, salt, and a generous pinch of salt. Roast until everything is soft and slightly caramelized (35-40 minutes).\",\n    \"Squeeze the garlic out of its skins.\",\n    \"Blend everything together, adding the basil, and blend again.\",\n    \"Taste and adjust salt.\",\n    \"Add a splash of cream and a pinch of sugar if needed. Heat through and serve.\"\n  ],\n  \"equipment\": [\"oven\", \"blender\"],\n  \"dietary_tags\": [\"vegetarian\", \"gluten-free\", \"nut-free\"],\n  \"total_time_minutes\": 50\n}",
+  "parsed": {
+    "id": "",
+    "title": "Grandma's Tomato Soup",
+    "cuisine": "American",
+    "difficulty_score": 2,
+    "techniques": [
+      "roast",
+      "caramelize",
+      "blend"
+    ],
+    "ingredients": [
+      {
+        "id": "ripe-tomatoes",
+        "name": "ripe tomatoes",
+        "quantity": "a couple pounds",
+        "unit": null
+      },
+      {
+        "id": "large-onion",
+        "name": "big onion",
+        "quantity": 1,
+        "unit": null
+      },
+      {
+        "id": "garlic-clove",
+        "name": "garlic",
+        "quantity": "a few",
+        "unit": "cloves"
+      },
+      {
+        "id": "olive-oil",
+        "name": "olive oil",
+        "quantity": null,
+        "unit": null
+      },
+      {
+        "id": "fresh-basil",
+        "name": "fresh basil",
+        "quantity": "a handful",
+        "unit": null
+      },
+      {
+        "id": "heavy-cream",
+        "name": "cream",
+        "quantity": null,
+        "unit": "splash"
+      },
+      {
+        "id": "salt",
+        "name": "salt",
+        "quantity": null,
+        "unit": null
+      },
+      {
+        "id": "black-pepper",
+        "name": "black pepper",
+        "quantity": null,
+        "unit": null
+      },
+      {
+        "id": "sugar",
+        "name": "sugar",
+        "quantity": "a pinch",
+        "unit": null
+      }
+    ],
+    "steps": [
+      "Preheat oven to 400 degrees.",
+      "Toss the tomatoes (halved), onion halves, and garlic (skin on is fine) with olive oil, salt, and a generous pinch of salt. Roast until everything is soft and slightly caramelized (35-40 minutes).",
+      "Squeeze the garlic out of its skins.",
+      "Blend everything together, adding the basil, and blend again.",
+      "Taste and adjust salt.",
+      "Add a splash of cream and a pinch of sugar if needed. Heat through and serve."
+    ],
+    "equipment": [
+      "oven",
+      "blender"
+    ],
+    "dietary_tags": [
+      "vegetarian",
+      "gluten-free",
+      "nut-free"
+    ],
+    "total_time_minutes": 50
+  },
+  "parse_error": null,
+  "elapsed_sec": 20.0,
+  "eval_count": 495
+}

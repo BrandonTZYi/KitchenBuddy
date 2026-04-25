@@ -1,0 +1,93 @@
+{
+  "recipe_id": "r12",
+  "recipe_label": "Gluten-free / clearly tagged \u2014 Lemon Herb Baked Salmon",
+  "task": "task3",
+  "substitution_applied": "dried dill weed",
+  "raw_response": "{\n  \"substitution_notes\": \"Fresh dill was replaced with dried dill weed. Since dried herbs are more potent, the quantity was reduced from 2 tbsp to 1/2 to 1 teaspoon to maintain the desired aromatic balance.\",\n  \"id\": \"\",\n  \"title\": \"Lemon Herb Baked Salmon\",\n  \"cuisine\": \"American\",\n  \"difficulty_score\": 2,\n  \"techniques\": [\n    \"bake\"\n  ],\n  \"ingredients\": [\n    {\n      \"id\": \"salmon-fillet\",\n      \"name\": \"salmon fillets\",\n      \"quantity\": 4,\n      \"unit\": \"whole\"\n    },\n    {\n      \"id\": \"olive-oil\",\n      \"name\": \"olive oil\",\n      \"quantity\": 3,\n      \"unit\": \"tbsp\"\n    },\n    {\n      \"id\": \"garlic-clove\",\n      \"name\": \"garlic\",\n      \"quantity\": 3,\n      \"unit\": \"clove\"\n    },\n    {\n      \"id\": \"lemon-zest\",\n      \"name\": \"lemon zest\",\n      \"quantity\": null,\n      \"unit\": \"whole\"\n    },\n    {\n      \"id\": \"lemon-juice\",\n      \"name\": \"lemon juice\",\n      \"quantity\": null,\n      \"unit\": \"whole\"\n    },\n    {\n      \"id\": \"dried-dill-weed\",\n      \"name\": \"dried dill weed\",\n      \"quantity\": \"1/2 to 1\",\n      \"unit\": \"teaspoon\"\n    },\n    {\n      \"id\": \"fresh-parsley\",\n      \"name\": \"fresh parsley\",\n      \"quantity\": 2,\n      \"unit\": \"tbsp\"\n    },\n    {\n      \"id\": \"salt\",\n      \"name\": \"salt\",\n      \"quantity\": 0.5,\n      \"unit\": \"tsp\"\n    },\n    {\n      \"id\": \"black-pepper\",\n      \"name\": \"black pepper\",\n      \"quantity\": 0.25,\n      \"unit\": \"tsp\"\n    }\n  ],\n  \"steps\": [\n    \"Preheat oven to 400\\u00b0F (200\\u00b0C). Line a baking sheet with parchment paper or foil.\",\n    \"Mix olive oil, garlic, lemon zest, lemon juice, dried dill weed, parsley, salt, and pepper together in a small bowl.\",\n    \"Place salmon fillets skin-side down on the prepared baking sheet. Spoon the herb mixture over each fillet.\",\n    \"Bake 12-15 minutes until salmon flakes easily with a fork. Internal temperature should read 145\\u00b0F.\",\n    \"Serve immediately with lemon wedges and your choice of sides.\"\n  ],\n  \"equipment\": [\n    \"baking sheet\",\n    \"small bowl\"\n  ],\n  \"dietary_tags\": [\n    \"gluten-free\",\n    \"dairy-free\",\n    \"nut-free\"\n  ],\n  \"total_time_minutes\": 25\n}",
+  "parsed": {
+    "substitution_notes": "Fresh dill was replaced with dried dill weed. Since dried herbs are more potent, the quantity was reduced from 2 tbsp to 1/2 to 1 teaspoon to maintain the desired aromatic balance.",
+    "id": "",
+    "title": "Lemon Herb Baked Salmon",
+    "cuisine": "American",
+    "difficulty_score": 2,
+    "techniques": [
+      "bake"
+    ],
+    "ingredients": [
+      {
+        "id": "salmon-fillet",
+        "name": "salmon fillets",
+        "quantity": 4,
+        "unit": "whole"
+      },
+      {
+        "id": "olive-oil",
+        "name": "olive oil",
+        "quantity": 3,
+        "unit": "tbsp"
+      },
+      {
+        "id": "garlic-clove",
+        "name": "garlic",
+        "quantity": 3,
+        "unit": "clove"
+      },
+      {
+        "id": "lemon-zest",
+        "name": "lemon zest",
+        "quantity": null,
+        "unit": "whole"
+      },
+      {
+        "id": "lemon-juice",
+        "name": "lemon juice",
+        "quantity": null,
+        "unit": "whole"
+      },
+      {
+        "id": "dried-dill-weed",
+        "name": "dried dill weed",
+        "quantity": "1/2 to 1",
+        "unit": "teaspoon"
+      },
+      {
+        "id": "fresh-parsley",
+        "name": "fresh parsley",
+        "quantity": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "salt",
+        "name": "salt",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "black-pepper",
+        "name": "black pepper",
+        "quantity": 0.25,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      "Preheat oven to 400\u00b0F (200\u00b0C). Line a baking sheet with parchment paper or foil.",
+      "Mix olive oil, garlic, lemon zest, lemon juice, dried dill weed, parsley, salt, and pepper together in a small bowl.",
+      "Place salmon fillets skin-side down on the prepared baking sheet. Spoon the herb mixture over each fillet.",
+      "Bake 12-15 minutes until salmon flakes easily with a fork. Internal temperature should read 145\u00b0F.",
+      "Serve immediately with lemon wedges and your choice of sides."
+    ],
+    "equipment": [
+      "baking sheet",
+      "small bowl"
+    ],
+    "dietary_tags": [
+      "gluten-free",
+      "dairy-free",
+      "nut-free"
+    ],
+    "total_time_minutes": 25
+  },
+  "parse_error": null,
+  "elapsed_sec": 36.53,
+  "eval_count": 719
+}

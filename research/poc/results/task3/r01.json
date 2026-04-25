@@ -1,0 +1,95 @@
+{
+  "recipe_id": "r01",
+  "recipe_label": "Simple / well-structured \u2014 Garlic Butter Pasta",
+  "task": "task3",
+  "substitution_applied": "olive oil (plus a pinch of salt)",
+  "raw_response": "{\n  \"substitution_notes\": \"Unsalted butter was replaced with 3 tbsp of olive oil to maintain the sauce's richness and flavor. A pinch of salt was added to the oil to help compensate for the change in fat composition.\",\n  \"id\": \"\",\n  \"title\": \"Garlic Butter Pasta\",\n  \"cuisine\": \"Italian\",\n  \"difficulty_score\": 2,\n  \"techniques\": [\n    \"boil\",\n    \"saut\\u00e9\",\n    \"toss\"\n  ],\n  \"ingredients\": [\n    {\n      \"id\": \"spaghetti\",\n      \"name\": \"spaghetti\",\n      \"quantity\": 200,\n      \"unit\": \"g\"\n    },\n    {\n      \"id\": \"garlic-clove\",\n      \"name\": \"garlic\",\n      \"quantity\": 4,\n      \"unit\": \"cloves\"\n    },\n    {\n      \"id\": \"unsalted-butter\",\n      \"name\": \"unsalted butter\",\n      \"quantity\": 3,\n      \"unit\": \"tbsp\"\n    },\n    {\n      \"id\": \"olive-oil\",\n      \"name\": \"olive oil\",\n      \"quantity\": 2,\n      \"unit\": \"tbsp\"\n    },\n    {\n      \"id\": \"red-pepper-flakes\",\n      \"name\": \"red pepper flakes\",\n      \"quantity\": 0.25,\n      \"unit\": \"tsp\"\n    },\n    {\n      \"id\": \"salt\",\n      \"name\": \"salt\",\n      \"quantity\": null,\n      \"unit\": null\n    },\n    {\n      \"id\": \"black-pepper\",\n      \"name\": \"black pepper\",\n      \"quantity\": null,\n      \"unit\": null\n    },\n    {\n      \"id\": \"fresh-parsley\",\n      \"name\": \"fresh parsley\",\n      \"quantity\": null,\n      \"unit\": \"handful\"\n    },\n    {\n      \"id\": \"parmesan-cheese\",\n      \"name\": \"parmesan cheese\",\n      \"quantity\": null,\n      \"unit\": \"grated\"\n    }\n  ],\n  \"steps\": [\n    \"Bring a large pot of salted water to a boil. Cook spaghetti according to package directions until al dente. Reserve 1/2 cup pasta water before draining.\",\n    \"While pasta cooks, heat olive oil in a large skillet over medium heat. Add garlic and red pepper flakes; cook 1-2 minutes until fragrant, stirring constantly. Do not let garlic brown.\",\n    \"Add 3 tbsp of olive oil and a pinch of salt to the skillet and let it warm through.\",\n    \"Add drained pasta to the skillet. Toss to coat, adding pasta water a splash at a time to loosen the sauce.\",\n    \"Season with salt and pepper. Serve topped with parsley and Parmesan.\"\n  ],\n  \"equipment\": [\n    \"large pot\",\n    \"large skillet\"\n  ],\n  \"dietary_tags\": [\n    \"vegetarian\",\n    \"gluten-free\",\n    \"nut-free\"\n  ],\n  \"total_time_minutes\": 20\n}",
+  "parsed": {
+    "substitution_notes": "Unsalted butter was replaced with 3 tbsp of olive oil to maintain the sauce's richness and flavor. A pinch of salt was added to the oil to help compensate for the change in fat composition.",
+    "id": "",
+    "title": "Garlic Butter Pasta",
+    "cuisine": "Italian",
+    "difficulty_score": 2,
+    "techniques": [
+      "boil",
+      "saut\u00e9",
+      "toss"
+    ],
+    "ingredients": [
+      {
+        "id": "spaghetti",
+        "name": "spaghetti",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "id": "garlic-clove",
+        "name": "garlic",
+        "quantity": 4,
+        "unit": "cloves"
+      },
+      {
+        "id": "unsalted-butter",
+        "name": "unsalted butter",
+        "quantity": 3,
+        "unit": "tbsp"
+      },
+      {
+        "id": "olive-oil",
+        "name": "olive oil",
+        "quantity": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "red-pepper-flakes",
+        "name": "red pepper flakes",
+        "quantity": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "id": "salt",
+        "name": "salt",
+        "quantity": null,
+        "unit": null
+      },
+      {
+        "id": "black-pepper",
+        "name": "black pepper",
+        "quantity": null,
+        "unit": null
+      },
+      {
+        "id": "fresh-parsley",
+        "name": "fresh parsley",
+        "quantity": null,
+        "unit": "handful"
+      },
+      {
+        "id": "parmesan-cheese",
+        "name": "parmesan cheese",
+        "quantity": null,
+        "unit": "grated"
+      }
+    ],
+    "steps": [
+      "Bring a large pot of salted water to a boil. Cook spaghetti according to package directions until al dente. Reserve 1/2 cup pasta water before draining.",
+      "While pasta cooks, heat olive oil in a large skillet over medium heat. Add garlic and red pepper flakes; cook 1-2 minutes until fragrant, stirring constantly. Do not let garlic brown.",
+      "Add 3 tbsp of olive oil and a pinch of salt to the skillet and let it warm through.",
+      "Add drained pasta to the skillet. Toss to coat, adding pasta water a splash at a time to loosen the sauce.",
+      "Season with salt and pepper. Serve topped with parsley and Parmesan."
+    ],
+    "equipment": [
+      "large pot",
+      "large skillet"
+    ],
+    "dietary_tags": [
+      "vegetarian",
+      "gluten-free",
+      "nut-free"
+    ],
+    "total_time_minutes": 20
+  },
+  "parse_error": null,
+  "elapsed_sec": 24.63,
+  "eval_count": 728
+}

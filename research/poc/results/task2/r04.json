@@ -1,0 +1,27 @@
+{
+  "recipe_id": "r04",
+  "recipe_label": "Multi-component / advanced \u2014 Beef Bourguignon",
+  "task": "task2",
+  "missing_ingredient": "Burgundy wine",
+  "raw_response": "{\n  \"missing_ingredient\": \"Burgundy wine\",\n  \"substitutions\": [\n    {\n      \"substitute\": \"any dry red wine (Merlot, Cabernet, C\u00f4tes du Rh\u00f4ne)\",\n      \"quantity_adjustment\": \"use same amount (750ml)\",\n      \"impact\": \"Minimal difference \u2014 any dry, full-bodied red wine works well in a braise. Avoid sweet or light reds.\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"substitute\": \"a mix of beef stock and red wine vinegar\",\n      \"quantity_adjustment\": \"use same total volume (750ml)\",\n      \"impact\": \"The dish will be less complex and rich, missing the wine's tannins and fruit. The vinegar adds necessary acidity to balance the flavors.\",\n      \"confidence\": \"medium\"\n    }\n  ]\n}",
+  "parsed": {
+    "missing_ingredient": "Burgundy wine",
+    "substitutions": [
+      {
+        "substitute": "any dry red wine (Merlot, Cabernet, C\u00f4tes du Rh\u00f4ne)",
+        "quantity_adjustment": "use same amount (750ml)",
+        "impact": "Minimal difference \u2014 any dry, full-bodied red wine works well in a braise. Avoid sweet or light reds.",
+        "confidence": "high"
+      },
+      {
+        "substitute": "a mix of beef stock and red wine vinegar",
+        "quantity_adjustment": "use same total volume (750ml)",
+        "impact": "The dish will be less complex and rich, missing the wine's tannins and fruit. The vinegar adds necessary acidity to balance the flavors.",
+        "confidence": "medium"
+      }
+    ]
+  },
+  "parse_error": null,
+  "elapsed_sec": 11.31,
+  "eval_count": 193
+}

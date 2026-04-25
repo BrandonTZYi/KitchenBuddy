@@ -1,0 +1,33 @@
+{
+  "recipe_id": "r12",
+  "recipe_label": "Gluten-free / clearly tagged \u2014 Lemon Herb Baked Salmon",
+  "task": "task2",
+  "missing_ingredient": "fresh dill",
+  "raw_response": "{\n  \"missing_ingredient\": \"fresh dill\",\n  \"substitutions\": [\n    {\n      \"substitute\": \"dried dill weed\",\n      \"quantity_adjustment\": \"use 1/2 to 1 teaspoon\",\n      \"impact\": \"The flavor will be slightly more concentrated and potent than fresh, but it will provide the necessary aromatic lift. Use sparingly.\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"substitute\": \"tarragon\",\n      \"quantity_adjustment\": \"use 1 tablespoon, chopped\",\n      \"impact\": \"Tarragon has a similar delicate, slightly anise-like flavor profile to dill and pairs wonderfully with lemon and salmon.\",\n      \"confidence\": \"medium\"\n    },\n    {\n      \"substitute\": \"chives\",\n      \"quantity_adjustment\": \"use 2 tablespoons, chopped\",\n      \"impact\": \"Chives will provide a milder, onion-like freshness. While not identical, they will still add a pleasant, herbaceous note.\",\n      \"confidence\": \"medium\"\n    }\n  ]\n}",
+  "parsed": {
+    "missing_ingredient": "fresh dill",
+    "substitutions": [
+      {
+        "substitute": "dried dill weed",
+        "quantity_adjustment": "use 1/2 to 1 teaspoon",
+        "impact": "The flavor will be slightly more concentrated and potent than fresh, but it will provide the necessary aromatic lift. Use sparingly.",
+        "confidence": "high"
+      },
+      {
+        "substitute": "tarragon",
+        "quantity_adjustment": "use 1 tablespoon, chopped",
+        "impact": "Tarragon has a similar delicate, slightly anise-like flavor profile to dill and pairs wonderfully with lemon and salmon.",
+        "confidence": "medium"
+      },
+      {
+        "substitute": "chives",
+        "quantity_adjustment": "use 2 tablespoons, chopped",
+        "impact": "Chives will provide a milder, onion-like freshness. While not identical, they will still add a pleasant, herbaceous note.",
+        "confidence": "medium"
+      }
+    ]
+  },
+  "parse_error": null,
+  "elapsed_sec": 14.15,
+  "eval_count": 240
+}

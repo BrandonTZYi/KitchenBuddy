@@ -1,0 +1,33 @@
+{
+  "recipe_id": "r08",
+  "recipe_label": "Equipment-heavy \u2014 Sous Vide Steak",
+  "task": "task2",
+  "missing_ingredient": "fresh thyme",
+  "raw_response": "{\n  \"missing_ingredient\": \"fresh thyme\",\n  \"substitutions\": [\n    {\n      \"substitute\": \"dried thyme\",\n      \"quantity_adjustment\": \"use 1/2 to 1 teaspoon\",\n      \"impact\": \"The flavor will be slightly more concentrated and earthy. Add it during the vacuum sealing step (Step 3) and the searing step (Step 7).\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"substitute\": \"fresh rosemary\",\n      \"quantity_adjustment\": \"use 1 sprig\",\n      \"impact\": \"Rosemary has a stronger, pine-like flavor. Use it sparingly, as it can overpower the delicate flavor of the steak.\",\n      \"confidence\": \"medium\"\n    },\n    {\n      \"substitute\": \"bay leaf\",\n      \"quantity_adjustment\": \"use 1 leaf\",\n      \"impact\": \"Bay leaves impart a more subtle, herbal, and slightly floral note. Use it during the sous vide cooking process.\",\n      \"confidence\": \"medium\"\n    }\n  ]\n}",
+  "parsed": {
+    "missing_ingredient": "fresh thyme",
+    "substitutions": [
+      {
+        "substitute": "dried thyme",
+        "quantity_adjustment": "use 1/2 to 1 teaspoon",
+        "impact": "The flavor will be slightly more concentrated and earthy. Add it during the vacuum sealing step (Step 3) and the searing step (Step 7).",
+        "confidence": "high"
+      },
+      {
+        "substitute": "fresh rosemary",
+        "quantity_adjustment": "use 1 sprig",
+        "impact": "Rosemary has a stronger, pine-like flavor. Use it sparingly, as it can overpower the delicate flavor of the steak.",
+        "confidence": "medium"
+      },
+      {
+        "substitute": "bay leaf",
+        "quantity_adjustment": "use 1 leaf",
+        "impact": "Bay leaves impart a more subtle, herbal, and slightly floral note. Use it during the sous vide cooking process.",
+        "confidence": "medium"
+      }
+    ]
+  },
+  "parse_error": null,
+  "elapsed_sec": 14.98,
+  "eval_count": 242
+}

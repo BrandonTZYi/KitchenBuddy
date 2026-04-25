@@ -1,0 +1,27 @@
+{
+  "recipe_id": "r01",
+  "recipe_label": "Simple / well-structured \u2014 Garlic Butter Pasta",
+  "task": "task2",
+  "missing_ingredient": "unsalted butter",
+  "raw_response": "{\n  \"missing_ingredient\": \"unsalted butter\",\n  \"substitutions\": [\n    {\n      \"substitute\": \"olive oil (plus a pinch of salt)\",\n      \"quantity_adjustment\": \"use 3 tbsp\",\n      \"impact\": \"The sauce will be slightly less rich and creamy, but the flavor profile remains excellent. The salt helps compensate for the missing richness.\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"substitute\": \"cream cheese or mascarpone\",\n      \"quantity_adjustment\": \"use 3 tbsp\",\n      \"impact\": \"This will make the sauce much creamier and richer, giving it a slight tang. It works well with garlic and pasta.\",\n      \"confidence\": \"medium\"\n    }\n  ]\n}",
+  "parsed": {
+    "missing_ingredient": "unsalted butter",
+    "substitutions": [
+      {
+        "substitute": "olive oil (plus a pinch of salt)",
+        "quantity_adjustment": "use 3 tbsp",
+        "impact": "The sauce will be slightly less rich and creamy, but the flavor profile remains excellent. The salt helps compensate for the missing richness.",
+        "confidence": "high"
+      },
+      {
+        "substitute": "cream cheese or mascarpone",
+        "quantity_adjustment": "use 3 tbsp",
+        "impact": "This will make the sauce much creamier and richer, giving it a slight tang. It works well with garlic and pasta.",
+        "confidence": "medium"
+      }
+    ]
+  },
+  "parse_error": null,
+  "elapsed_sec": 7.81,
+  "eval_count": 173
+}

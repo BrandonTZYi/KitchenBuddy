@@ -1,0 +1,33 @@
+{
+  "recipe_id": "r15",
+  "recipe_label": "Fermented / long process \u2014 Classic Sourdough Bread",
+  "task": "task2",
+  "missing_ingredient": "active sourdough starter",
+  "raw_response": "{\n  \"missing_ingredient\": \"active sourdough starter\",\n  \"substitutions\": [\n    {\n      \"substitute\": \"commercial yeast (e.g., instant or active dry)\",\n      \"quantity_adjustment\": \"use 1.5 to 2 teaspoons\",\n      \"impact\": \"The bread will lose the characteristic tangy, complex flavor of sourdough, resulting in a more neutral, yeasty taste. The texture will be similar, but the flavor profile will change significantly.\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"substitute\": \"pre-made bulk fermentation discard (discarded starter)\",\n      \"quantity_adjustment\": \"use 100g\",\n      \"impact\": \"This is the closest substitute, as it still contains wild yeast and lactic acid bacteria. The flavor and rise will be very similar to using a fresh starter.\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"substitute\": \"baking soda and vinegar mixture\",\n      \"quantity_adjustment\": \"use 1 tsp baking soda and 1 tbsp vinegar\",\n      \"impact\": \"This will provide some lift and acidity, but it is a chemical reaction, not a living culture. The flavor will be much weaker and the rise less predictable.\",\n      \"confidence\": \"low\"\n    }\n  ]\n}",
+  "parsed": {
+    "missing_ingredient": "active sourdough starter",
+    "substitutions": [
+      {
+        "substitute": "commercial yeast (e.g., instant or active dry)",
+        "quantity_adjustment": "use 1.5 to 2 teaspoons",
+        "impact": "The bread will lose the characteristic tangy, complex flavor of sourdough, resulting in a more neutral, yeasty taste. The texture will be similar, but the flavor profile will change significantly.",
+        "confidence": "high"
+      },
+      {
+        "substitute": "pre-made bulk fermentation discard (discarded starter)",
+        "quantity_adjustment": "use 100g",
+        "impact": "This is the closest substitute, as it still contains wild yeast and lactic acid bacteria. The flavor and rise will be very similar to using a fresh starter.",
+        "confidence": "high"
+      },
+      {
+        "substitute": "baking soda and vinegar mixture",
+        "quantity_adjustment": "use 1 tsp baking soda and 1 tbsp vinegar",
+        "impact": "This will provide some lift and acidity, but it is a chemical reaction, not a living culture. The flavor will be much weaker and the rise less predictable.",
+        "confidence": "low"
+      }
+    ]
+  },
+  "parse_error": null,
+  "elapsed_sec": 18.45,
+  "eval_count": 291
+}

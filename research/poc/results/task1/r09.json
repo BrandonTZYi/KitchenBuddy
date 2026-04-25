@@ -1,0 +1,98 @@
+{
+  "recipe_id": "r09",
+  "recipe_label": "Simple / fast \u2014 Avocado Toast",
+  "task": "task1",
+  "raw_response": "{\n  \"id\": \"\",\n  \"title\": \"Avocado Toast\",\n  \"cuisine\": \"American\",\n  \"difficulty_score\": 1,\n  \"techniques\": [\"bake\", \"whisk\"],\n  \"ingredients\": [\n    {\"id\": \"sourdough-bread\", \"name\": \"sourdough bread\", \"quantity\": 2, \"unit\": \"slices\"},\n    {\"id\": \"avocado\", \"name\": \"ripe avocado\", \"quantity\": 1, \"unit\": \"whole\"},\n    {\"id\": \"lemon-juice\", \"name\": \"lemon juice\", \"quantity\": 0.5, \"unit\": \"whole\"},\n    {\"id\": \"red-pepper-flakes\", \"name\": \"red pepper flakes\", \"quantity\": 0.25, \"unit\": \"tsp\"},\n    {\"id\": \"flaky-sea-salt\", \"name\": \"flaky sea salt\", \"quantity\": null, \"unit\": null},\n    {\"id\": \"black-pepper\", \"name\": \"black pepper\", \"quantity\": null, \"unit\": null},\n    {\"id\": \"soft-boiled-egg\", \"name\": \"soft-boiled eggs\", \"quantity\": 2, \"unit\": \"whole\"},\n    {\"id\": \"everything-bagel-seasoning\", \"name\": \"everything bagel seasoning\", \"quantity\": null, \"unit\": null},\n    {\"id\": \"cherry-tomatoes\", \"name\": \"cherry tomatoes\", \"quantity\": null, \"unit\": null},\n    {\"id\": \"microgreens\", \"name\": \"microgreens\", \"quantity\": null, \"unit\": null}\n  ],\n  \"steps\": [\n    \"Toast the bread until golden and crispy.\",\n    \"Halve the avocado, remove the pit, and scoop the flesh into a bowl. Add lemon juice, a pinch of flaky salt, and black pepper. Mash to your preferred texture \u2014 chunky or smooth.\",\n    \"Spread mashed avocado generously over the toast.\",\n    \"Top with red pepper flakes, a pinch of flaky salt, and any optional toppings.\",\n    \"Serve immediately.\"\n  ],\n  \"equipment\": [\"toaster\", \"mixing bowl\"],\n  \"dietary_tags\": [\"vegetarian\", \"gluten-free\", \"nut-free\"],\n  \"total_time_minutes\": 5\n}",
+  "parsed": {
+    "id": "",
+    "title": "Avocado Toast",
+    "cuisine": "American",
+    "difficulty_score": 1,
+    "techniques": [
+      "bake",
+      "whisk"
+    ],
+    "ingredients": [
+      {
+        "id": "sourdough-bread",
+        "name": "sourdough bread",
+        "quantity": 2,
+        "unit": "slices"
+      },
+      {
+        "id": "avocado",
+        "name": "ripe avocado",
+        "quantity": 1,
+        "unit": "whole"
+      },
+      {
+        "id": "lemon-juice",
+        "name": "lemon juice",
+        "quantity": 0.5,
+        "unit": "whole"
+      },
+      {
+        "id": "red-pepper-flakes",
+        "name": "red pepper flakes",
+        "quantity": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "id": "flaky-sea-salt",
+        "name": "flaky sea salt",
+        "quantity": null,
+        "unit": null
+      },
+      {
+        "id": "black-pepper",
+        "name": "black pepper",
+        "quantity": null,
+        "unit": null
+      },
+      {
+        "id": "soft-boiled-egg",
+        "name": "soft-boiled eggs",
+        "quantity": 2,
+        "unit": "whole"
+      },
+      {
+        "id": "everything-bagel-seasoning",
+        "name": "everything bagel seasoning",
+        "quantity": null,
+        "unit": null
+      },
+      {
+        "id": "cherry-tomatoes",
+        "name": "cherry tomatoes",
+        "quantity": null,
+        "unit": null
+      },
+      {
+        "id": "microgreens",
+        "name": "microgreens",
+        "quantity": null,
+        "unit": null
+      }
+    ],
+    "steps": [
+      "Toast the bread until golden and crispy.",
+      "Halve the avocado, remove the pit, and scoop the flesh into a bowl. Add lemon juice, a pinch of flaky salt, and black pepper. Mash to your preferred texture \u2014 chunky or smooth.",
+      "Spread mashed avocado generously over the toast.",
+      "Top with red pepper flakes, a pinch of flaky salt, and any optional toppings.",
+      "Serve immediately."
+    ],
+    "equipment": [
+      "toaster",
+      "mixing bowl"
+    ],
+    "dietary_tags": [
+      "vegetarian",
+      "gluten-free",
+      "nut-free"
+    ],
+    "total_time_minutes": 5
+  },
+  "parse_error": null,
+  "elapsed_sec": 27.2,
+  "eval_count": 509
+}

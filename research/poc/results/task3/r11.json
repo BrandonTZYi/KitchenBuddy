@@ -1,0 +1,137 @@
+{
+  "recipe_id": "r11",
+  "recipe_label": "Asian / stir-fry technique \u2014 Kung Pao Chicken",
+  "task": "task3",
+  "substitution_applied": "dry sherry or dry cooking wine (e.g., dry vermouth)",
+  "raw_response": "{\n  \"substitution_notes\": \"Shaoxing wine was replaced with dry sherry or dry cooking wine (e.g., dry vermouth). The quantity remains 1 tbsp, as this substitute maintains a similar depth and complexity to the original wine.\",\n  \"id\": \"\",\n  \"title\": \"Kung Pao Chicken\",\n  \"cuisine\": \"Chinese\",\n  \"difficulty_score\": 3,\n  \"techniques\": [\n    \"marinate\",\n    \"stir-fry\"\n  ],\n  \"ingredients\": [\n    {\n      \"id\": \"boneless-skinless-chicken-thigh\",\n      \"name\": \"boneless skinless chicken thighs\",\n      \"quantity\": 1,\n      \"unit\": \"lb\"\n    },\n    {\n      \"id\": \"soy-sauce\",\n      \"name\": \"soy sauce\",\n      \"quantity\": 3,\n      \"unit\": \"tbsp\"\n    },\n    {\n      \"id\": \"dry-sherry-or-cooking-wine\",\n      \"name\": \"dry sherry or dry cooking wine (e.g., dry vermouth)\",\n      \"quantity\": 1,\n      \"unit\": \"tbsp\"\n    },\n    {\n      \"id\": \"cornstarch\",\n      \"name\": \"cornstarch\",\n      \"quantity\": 2,\n      \"unit\": \"tsp\"\n    },\n    {\n      \"id\": \"sesame-oil\",\n      \"name\": \"sesame oil\",\n      \"quantity\": 1,\n      \"unit\": \"tsp\"\n    },\n    {\n      \"id\": \"dark-soy-sauce\",\n      \"name\": \"dark soy sauce\",\n      \"quantity\": 1,\n      \"unit\": \"tbsp\"\n    },\n    {\n      \"id\": \"chinkiang-black-vinegar\",\n      \"name\": \"Chinkiang black vinegar\",\n      \"quantity\": 1,\n      \"unit\": \"tbsp\"\n    },\n    {\n      \"id\": \"sugar\",\n      \"name\": \"sugar\",\n      \"quantity\": 1,\n      \"unit\": \"tbsp\"\n    },\n    {\n      \"id\": \"water\",\n      \"name\": \"water\",\n      \"quantity\": 2,\n      \"unit\": \"tbsp\"\n    },\n    {\n      \"id\": \"neutral-oil\",\n      \"name\": \"neutral oil\",\n      \"quantity\": 3,\n      \"unit\": \"tbsp\"\n    },\n    {\n      \"id\": \"dried-sichuan-chilies\",\n      \"name\": \"dried Sichuan chilies\",\n      \"quantity\": 8,\n      \"unit\": \"whole\"\n    },\n    {\n      \"id\": \"sichuan-peppercorns\",\n      \"name\": \"Sichuan peppercorns\",\n      \"quantity\": 1,\n      \"unit\": \"tsp\"\n    },\n    {\n      \"id\": \"garlic-clove\",\n      \"name\": \"garlic\",\n      \"quantity\": 4,\n      \"unit\": \"cloves\"\n    },\n    {\n      \"id\": \"ginger\",\n      \"name\": \"ginger\",\n      \"quantity\": 1,\n      \"unit\": \"inch\"\n    },\n    {\n      \"id\": \"scallions\",\n      \"name\": \"scallions\",\n      \"quantity\": 3,\n      \"unit\": \"whole\"\n    },\n    {\n      \"id\": \"roasted-peanuts\",\n      \"name\": \"roasted peanuts\",\n      \"quantity\": 0.5,\n      \"unit\": \"cup\"\n    }\n  ],\n  \"steps\": [\n    \"Marinate chicken in soy sauce, dry sherry or dry cooking wine (e.g., dry vermouth), cornstarch, and sesame oil for 15 minutes.\",\n    \"Mix all sauce ingredients together in a small bowl. Set aside.\",\n    \"Heat wok over highest heat until smoking. Add 2 tbsp oil. Sear chicken in a single layer without stirring for 1 minute, then stir-fry until cooked through, 2-3 more minutes. Remove from wok.\",\n    \"Add remaining 1 tbsp oil to wok. Add dried chilies and Sichuan peppercorns; stir-fry 15-20 seconds until fragrant and darkened (not burnt). Add garlic, ginger, and white parts of scallions; stir-fry 30 seconds.\",\n    \"Return chicken to wok. Pour sauce over everything. Toss until sauce thickens and coats the chicken, 30-60 seconds.\",\n    \"Add peanuts and green scallion parts. Toss once. Serve immediately over steamed rice.\"\n  ],\n  \"equipment\": [\n    \"wok\",\n    \"small bowl\"\n  ],\n  \"dietary_tags\": [\n    \"vegetarian\",\n    \"gluten-free\",\n    \"nut-free\"\n  ],\n  \"total_time_minutes\": 30\n}",
+  "parsed": {
+    "substitution_notes": "Shaoxing wine was replaced with dry sherry or dry cooking wine (e.g., dry vermouth). The quantity remains 1 tbsp, as this substitute maintains a similar depth and complexity to the original wine.",
+    "id": "",
+    "title": "Kung Pao Chicken",
+    "cuisine": "Chinese",
+    "difficulty_score": 3,
+    "techniques": [
+      "marinate",
+      "stir-fry"
+    ],
+    "ingredients": [
+      {
+        "id": "boneless-skinless-chicken-thigh",
+        "name": "boneless skinless chicken thighs",
+        "quantity": 1,
+        "unit": "lb"
+      },
+      {
+        "id": "soy-sauce",
+        "name": "soy sauce",
+        "quantity": 3,
+        "unit": "tbsp"
+      },
+      {
+        "id": "dry-sherry-or-cooking-wine",
+        "name": "dry sherry or dry cooking wine (e.g., dry vermouth)",
+        "quantity": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "cornstarch",
+        "name": "cornstarch",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "id": "sesame-oil",
+        "name": "sesame oil",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "dark-soy-sauce",
+        "name": "dark soy sauce",
+        "quantity": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "chinkiang-black-vinegar",
+        "name": "Chinkiang black vinegar",
+        "quantity": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "sugar",
+        "name": "sugar",
+        "quantity": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "water",
+        "name": "water",
+        "quantity": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "neutral-oil",
+        "name": "neutral oil",
+        "quantity": 3,
+        "unit": "tbsp"
+      },
+      {
+        "id": "dried-sichuan-chilies",
+        "name": "dried Sichuan chilies",
+        "quantity": 8,
+        "unit": "whole"
+      },
+      {
+        "id": "sichuan-peppercorns",
+        "name": "Sichuan peppercorns",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "garlic-clove",
+        "name": "garlic",
+        "quantity": 4,
+        "unit": "cloves"
+      },
+      {
+        "id": "ginger",
+        "name": "ginger",
+        "quantity": 1,
+        "unit": "inch"
+      },
+      {
+        "id": "scallions",
+        "name": "scallions",
+        "quantity": 3,
+        "unit": "whole"
+      },
+      {
+        "id": "roasted-peanuts",
+        "name": "roasted peanuts",
+        "quantity": 0.5,
+        "unit": "cup"
+      }
+    ],
+    "steps": [
+      "Marinate chicken in soy sauce, dry sherry or dry cooking wine (e.g., dry vermouth), cornstarch, and sesame oil for 15 minutes.",
+      "Mix all sauce ingredients together in a small bowl. Set aside.",
+      "Heat wok over highest heat until smoking. Add 2 tbsp oil. Sear chicken in a single layer without stirring for 1 minute, then stir-fry until cooked through, 2-3 more minutes. Remove from wok.",
+      "Add remaining 1 tbsp oil to wok. Add dried chilies and Sichuan peppercorns; stir-fry 15-20 seconds until fragrant and darkened (not burnt). Add garlic, ginger, and white parts of scallions; stir-fry 30 seconds.",
+      "Return chicken to wok. Pour sauce over everything. Toss until sauce thickens and coats the chicken, 30-60 seconds.",
+      "Add peanuts and green scallion parts. Toss once. Serve immediately over steamed rice."
+    ],
+    "equipment": [
+      "wok",
+      "small bowl"
+    ],
+    "dietary_tags": [
+      "vegetarian",
+      "gluten-free",
+      "nut-free"
+    ],
+    "total_time_minutes": 30
+  },
+  "parse_error": null,
+  "elapsed_sec": 55.9,
+  "eval_count": 1126
+}
